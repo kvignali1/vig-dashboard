@@ -142,6 +142,33 @@ td.num { font-variant-numeric: tabular-nums; }
 .askbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .askbtn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .chartbtn { margin-top: 6px; width: 100%; justify-content: center; }
+.tlbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 16px; }
+.chip { font: inherit; font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--surface); border-color: var(--text); }
+.tlbar select { font: inherit; font-size: 12.5px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.perf { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-bottom: 22px; }
+.pc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; min-width: 0; }
+.pc .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.pc .tk { font-weight: 700; }
+.pc .grp { font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: .04em; }
+.pc .chg { font-size: 22px; font-weight: 700; margin-top: 4px; }
+.pc .chg.up { color: var(--opp); }
+.pc .chg.down { color: var(--res); }
+.pc .chg.na { color: var(--text-3); font-size: 15px; }
+.pc .sub2 { font-size: 12px; color: var(--text-2); margin-top: 2px; }
+.pc .verdict { font-size: 12.5px; margin-top: 8px; padding: 6px 8px; border-radius: 8px; background: var(--neutral-bg); color: var(--text); }
+.pc svg.spark { width: 100%; height: 38px; margin-top: 6px; display: block; }
+.events { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid var(--border); }
+.events li { position: relative; padding: 0 0 14px 16px; }
+.events li::before { content: ''; position: absolute; left: -7px; top: 4px; width: 8px; height: 8px; border-radius: 50%; background: var(--surface); border: 2px solid var(--text-3); }
+.events li.t-decision::before { border-color: var(--accent); }
+.events li.t-improvement::before { border-color: #8a5cd6; }
+.events li.t-price::before { border-color: var(--opp); }
+.events li.t-catalyst::before { border-color: #d68a1a; }
+.events .ed { font-size: 12px; color: var(--text-3); }
+.events .et { font-size: 14px; font-weight: 600; color: var(--text); }
+.events .ex { font-size: 13px; color: var(--text-2); }
+.events .tg { font-size: 11px; color: var(--text-3); margin-left: 6px; text-transform: uppercase; letter-spacing: .04em; }
 .chartmodal { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,0.5); }
 .chartmodal.open { display: flex; }
 .chartbox { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; width: min(1000px, 100%); height: min(640px, calc(100vh - 32px)); display: flex; flex-direction: column; overflow: hidden; }
@@ -236,6 +263,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     <a href="#prices" role="tab" data-tab="prices">Stock prices</a>
     <a href="#engine" role="tab" data-tab="engine">Dual Decision Engine</a>
     <a href="#improvement" role="tab" data-tab="improvement">Firm Improvement</a>
+    <a href="#timeline" role="tab" data-tab="timeline">Timeline</a>
   </nav>
 
   <main id="app"><p class="muted">Loading…</p></main>
@@ -594,7 +622,80 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
       </div>`;
   }
 
-  const renderers = { cases: renderCases, opportunities: renderOpps, prices: renderPrices, engine: renderEngine, improvement: renderDemitri };
+  const TL = { filter: 'all', ticker: '' };
+  const TLTYPES = { all: 'All', tracking: 'Tracking and opportunities', prices: 'Prices since discovery', improvement: 'Improvement decisions' };
+  const pct = (a, b) => (b - a) / a * 100;
+  const fmtPct = (x) => (x >= 0 ? '+' : '') + x.toFixed(1) + '%';
+  const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+  function spark(marks, base) {
+    const pts = marks.filter(m => m.price != null);
+    if (pts.length < 2) return '';
+    const vals = pts.map(m => m.price).concat(base != null ? [base] : []);
+    const lo = Math.min(...vals), hi = Math.max(...vals), rng = hi - lo || 1;
+    const t0 = Date.parse(pts[0].date), t1 = Date.parse(pts[pts.length - 1].date), tr = t1 - t0 || 1;
+    const xy = pts.map(m => [((Date.parse(m.date) - t0) / tr) * 196 + 2, 36 - ((m.price - lo) / rng) * 32]);
+    const last = pts[pts.length - 1].price, up = base == null || last >= base;
+    const by = base != null ? 36 - ((base - lo) / rng) * 32 : null;
+    return `<svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none" aria-hidden="true">${by != null ? `<line x1="0" x2="200" y1="${by}" y2="${by}" stroke="var(--border)" stroke-dasharray="3 3"/>` : ''}<polyline fill="none" stroke="${up ? 'var(--opp)' : 'var(--res)'}" stroke-width="2" vector-effect="non-scaling-stroke" points="${xy.map(p => p.join(',')).join(' ')}"/></svg>`;
+  }
+  function perfCard(t) {
+    const sym = (DATA.prices.symbols || {})[t.ticker];
+    const marks = (t.marks || []).filter(m => m.price != null);
+    const last = marks[marks.length - 1];
+    const grpLabel = { case: 'Tracked case', watch: 'Watchlist', candidate: 'Candidate', passed: 'Passed' }[t.group] || t.group;
+    let chg = '<div class="chg na">No price recorded yet</div>', sub = esc(t.since_label), verdict = '';
+    if (t.since_price != null && last) {
+      const c = pct(t.since_price, last.price);
+      chg = marks.length > 1 ? `<div class="chg ${c >= 0 ? 'up' : 'down'}">${fmtPct(c)}</div>` : '<div class="chg na">Only one price so far</div>';
+      sub = marks.length > 1 ? `$${t.since_price.toFixed(2)} → $${last.price.toFixed(2)} (${fmtDate(last.date)}, ${esc(last.src)}). ${esc(t.since_label)}.` : `$${last.price.toFixed(2)} on ${fmtDate(last.date)} (${esc(last.src)}). ${esc(t.since_label)}.`;
+    }
+    if (t.decision) {
+      const dp = t.decision.price;
+      const after = marks.filter(m => m.date > t.decision.date);
+      if (dp != null && after.length) {
+        const lastAfter = after[after.length - 1];
+        const c = pct(dp, lastAfter.price), n = daysBetween(t.decision.date, lastAfter.date);
+        verdict = `<div class="verdict"><b>Since you passed (${n} days):</b> ${fmtPct(c)}. ${c > 0 ? 'Missed upside so far.' : 'Avoided a decline so far.'} Early readings are noisy.</div>`;
+      } else {
+        verdict = `<div class="verdict"><b>${esc(t.decision.type)} on ${fmtDate(t.decision.date)}.</b> No price recorded since the decision yet. The daily run adds one each trading day.</div>`;
+      }
+    }
+    return `<div class="pc"><div class="top"><span class="tk">${esc(t.ticker)}</span><span class="grp">${grpLabel}</span></div><div class="sub2">${esc(t.name)}</div>${chg}<div class="sub2">${sub}</div>${spark(marks, t.since_price)}${verdict}${sym ? `<button type="button" class="askbtn chartbtn" data-chart="${esc(sym)}" data-t="${esc(t.ticker)}"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 7"/></svg>Price chart</button>` : ''}</div>`;
+  }
+  function timelineBody() {
+    const tl = DATA.timeline || { tracked: [], events: [] };
+    const f = TL.filter, tk = TL.ticker;
+    const match = (t) => !tk || t === tk;
+    let html = '';
+    if (f === 'all' || f === 'prices') {
+      const order = { passed: 0, case: 1, watch: 2, candidate: 3 };
+      const cards = tl.tracked.filter(t => match(t.ticker)).sort((a, b) => (order[a.group] - order[b.group]));
+      html += `<div class="label" style="margin-bottom:6px">Price since VIG discovered it</div>${cards.length ? `<div class="perf">${cards.map(perfCard).join('')}</div>` : '<p class="note">Nothing for this filter.</p>'}`;
+    }
+    if (f !== 'prices') {
+      const want = { all: null, tracking: ['tracking', 'decision', 'price', 'catalyst', 'score'], improvement: ['improvement'] }[f];
+      const ev = tl.events.filter(e => (!want || want.includes(e.type)) && match(e.ticker)).sort((a, b) => b.date.localeCompare(a.date));
+      const tag = { tracking: 'Tracking', decision: 'CEO decision', price: 'Price', catalyst: 'Catalyst', score: 'Engine', improvement: 'Improvement' };
+      html += `<div class="label" style="margin-bottom:8px">Events, newest first</div>${ev.length ? `<ul class="events">${ev.map(e => `<li class="t-${esc(e.type)}"><div class="ed">${fmtDate(e.date)}${e.ticker ? ' · ' + esc(e.ticker) : ''}<span class="tg">${tag[e.type] || esc(e.type)}</span></div><div class="et">${esc(e.title)}</div>${e.detail ? `<div class="ex">${esc(e.detail)}</div>` : ''}</li>`).join('')}</ul>` : '<p class="note">No events for this filter.</p>'}`;
+    }
+    return html;
+  }
+  function renderTimeline() {
+    const tl = DATA.timeline || { tracked: [], events: [] };
+    const tickers = [...new Set(tl.tracked.map(t => t.ticker))].sort();
+    return `<h2>Timeline</h2><p class="lede">What VIG tracked, recommended and decided, and how each stock has moved since VIG found it. Passed opportunities stay here so you can see whether passing was a miss or a good call.</p>
+      <div class="tlbar">${Object.entries(TLTYPES).map(([k, v]) => `<button type="button" class="chip" data-tlf="${k}" aria-pressed="${TL.filter === k}">${v}</button>`).join('')}
+        <select id="tlticker" aria-label="Filter by stock"><option value="">All stocks</option>${tickers.map(t => `<option>${esc(t)}</option>`).join('')}</select></div>
+      <div id="tlbody">${timelineBody()}</div><p class="note">${esc(tl.note || '')}</p>`;
+  }
+  function refreshTimeline() {
+    const b = document.getElementById('tlbody'); if (b) b.innerHTML = timelineBody();
+    document.querySelectorAll('[data-tlf]').forEach(x => x.setAttribute('aria-pressed', x.dataset.tlf === TL.filter ? 'true' : 'false'));
+  }
+  document.addEventListener('click', (e) => { const c = e.target.closest('[data-tlf]'); if (c) { TL.filter = c.dataset.tlf; refreshTimeline(); } });
+  document.addEventListener('change', (e) => { if (e.target.id === 'tlticker') { TL.ticker = e.target.value; refreshTimeline(); } });
+
+  const renderers = { cases: renderCases, opportunities: renderOpps, prices: renderPrices, engine: renderEngine, improvement: renderDemitri, timeline: renderTimeline };
 
   function show(tab) {
     if (tab === 'demitri') tab = 'improvement';

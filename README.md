@@ -74,3 +74,22 @@ decided items no longer show buttons. The **VIG Monthly Firm Improvement & Growt
 items with Demitri, comments on and closes the issues, and adds the month's
 new proposals here, tagged `category` "Operational fix" or "Growth
 proposition". The daily Discovery run skips them.
+
+## Timeline
+
+The **Timeline** tab reads `timeline` in `data/vig.json`:
+
+- `timeline.tracked[]`: one entry per stock VIG has tracked, watched, proposed
+  or passed on: `ticker`, `name`, `group` (`case` | `watch` | `candidate` |
+  `passed`), `since` (date VIG found it), `since_price`, `since_label`,
+  optional `decision` (`type`, `date`, `price`, `label`) and `marks[]`
+  (`date`, `price`, `src` such as `close`, `half-day` or `intraday`). Change
+  is price only, from `since_price` to the latest mark. For a decision, the
+  card also shows the change from `decision.price` to the latest mark after
+  `decision.date`.
+- `timeline.events[]`: `date`, `type` (`tracking` | `decision` | `price` |
+  `catalyst` | `score` | `improvement`), `ticker` (or null), `title`, `detail`.
+
+Never delete a tracked entry: when the CEO passes on a stock, set `group` to
+`passed` and add `decision`, so the outcome stays measurable. Append marks
+only from timestamped quotes; never estimate.
