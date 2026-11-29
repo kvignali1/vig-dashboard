@@ -1183,6 +1183,22 @@
         "date": "2026-11-27",
         "detail": "The GitHub vault stopped at Nov 5; Drive is authoritative. A sync rule would keep this dashboard and the vault current.",
         "id": "IMP-006"
+      },
+      {
+        "id": "IMP-007",
+        "category": "Growth proposition",
+        "title": "Seasonal and calendar catalyst lens",
+        "status": "PROPOSED",
+        "date": "2026-11-29",
+        "detail": "CEO noted Nov 29 that VIG said nothing about Amazon's holiday-season pattern. Backtest Q4/holiday-window returns for AMZN and every tracked case over 10+ years (hit rate, average and worst case), then add a calendar lens to case monitoring and discovery, flagged weeks before the window rather than after."
+      },
+      {
+        "id": "IMP-008",
+        "category": "Operational fix",
+        "title": "Earlier momentum detection and a missed-opportunity log",
+        "status": "PROPOSED",
+        "date": "2026-11-29",
+        "detail": "CAH ran from about $180 to $283 in 2026 and VIG first flagged it Nov 27, three weeks after its earnings jump. Screen for estimate revisions, 52-week-high breakouts and pre-earnings setups, and keep a dated log of moves VIG missed or caught late (CAH is entry one), reviewed monthly by Demitri."
       }
     ],
     "deferred": [
@@ -1543,6 +1559,13 @@
         "ticker": "CAH",
         "title": "CEO passes on CAH",
         "detail": "Reason given: equal dual-engine scores, mid-tier risk, and the stock being down. Outcome tracked below."
+      },
+      {
+        "date": "2026-11-29",
+        "type": "improvement",
+        "ticker": null,
+        "title": "CEO flags two gaps: AMZN holiday seasonality and CAH caught late",
+        "detail": "Proposed as IMP-007 (seasonal lens) and IMP-008 (earlier momentum detection and missed-opportunity log)."
       }
     ]
   }
