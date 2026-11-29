@@ -147,6 +147,36 @@
   ],
   "opportunities": [
     {
+      "record": "VIG-OD-20261129-001",
+      "ticker": "MRVL",
+      "exchange": "NASDAQ",
+      "name": "Marvell Technology",
+      "lane": "Tactical",
+      "first_seen": "2026-11-29",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical): pre-earnings setup, not promoted",
+      "thesis": "Custom AI silicon and optical networking supplier down about 28% in November and 47% over two months, while analysts made 26 upward and 1 downward estimate revisions in 30 days (reported). Fiscal Q3 results land Dec 1 after the close; the stock rebounded 15% last week.",
+      "bull": "Q3 meets the $3.15B / $1.10 guide and the Q4 outlook confirms the data-center ramp; a deeply oversold stock re-rates toward about 25x forward earnings",
+      "bear": "Shares fell on average after each of the last seven beats; the reported all-stock Lumentum deal (about 33% dilution, unverified) and hyperscaler concentration cap the upside; implied move about 16%",
+      "levels": "Nov 27 close $140.54 (reported); Nov 25 low $117.80 is the invalidation reference; Nov 23 high near $150 is the first resistance. Observation only, not an entry plan.",
+      "next": "2026-12-02"
+    },
+    {
+      "record": "VIG-OD-20261129-002",
+      "ticker": "REGN",
+      "exchange": "NASDAQ",
+      "name": "Regeneron Pharmaceuticals",
+      "lane": "Long-term",
+      "first_seen": "2026-11-29",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "PROMOTE FOR CEO REVIEW: approve as research case only, no entry",
+      "thesis": "Q3 2026 revenue +36% to $5.12B and adjusted EPS +70% to $20.07 on record Dupixent, Eylea HD and Libtayo sales. New 52-week highs on Nov 27 after a Bank of America target raise, yet the stock trades near 22x trailing earnings with almost no debt.",
+      "bull": "Full share of Sanofi partnership profits, Dupixent growth and new approvals (reported gMG approval) keep double-digit earnings growth going; the multiple stays near 20x on higher earnings",
+      "bear": "Eylea keeps declining against cheaper rivals; Q3 was flattered by Sanofi collaboration revenue (+68%) and Q4 books a one-time $1B upfront; the stock is extended, about 30% above its 200-day average",
+      "levels": "Nov 27 mid-day $987.48; 12-month high $991.83. 50-day average about $841 is the first support reference; the Oct 30 breakout close near $928 is the level to hold. Observation only, not an entry plan.",
+      "next": "2026-12-06"
+    },
+    {
       "record": "VIG-OD-20261128-001",
       "ticker": "NVT",
       "exchange": "NYSE",
@@ -242,9 +272,9 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 266.66,
-        "as_of": "2026-11-13 close (stale)",
-        "source": "FourWeekMBA market data"
+        "price": 254.12,
+        "as_of": "2026-11-27 1:00 PM ET (half-day session)",
+        "source": "financialcontent.com"
       },
       {
         "ticker": "NVDA",
@@ -254,9 +284,9 @@
       },
       {
         "ticker": "AGLT",
-        "price": 11.51,
-        "as_of": "2026-11-05 close (stale)",
-        "source": "stockanalysis.com history"
+        "price": 6.65,
+        "as_of": "2026-11-27 1:00 PM ET (half-day session)",
+        "source": "financialcontent.com"
       },
       {
         "ticker": "DLTR",
@@ -278,9 +308,9 @@
       },
       {
         "ticker": "WCC",
-        "price": 307.98,
-        "as_of": "2026-11-23 11:28 ET intraday",
-        "source": "Yahoo Finance"
+        "price": 302.6,
+        "as_of": "2026-11-27 official close (half-day session)",
+        "source": "financialcontent.com"
       },
       {
         "ticker": "ORA",
@@ -299,6 +329,24 @@
         "price": 107.47,
         "as_of": "2026-11-27 official close (half-day session)",
         "source": "financialcontent.com"
+      },
+      {
+        "ticker": "DKS",
+        "price": 164.41,
+        "as_of": "2026-11-27 official close (half-day session)",
+        "source": "financialcontent.com"
+      },
+      {
+        "ticker": "MRVL",
+        "price": 140.54,
+        "as_of": "2026-11-27 close (half-day session, as reported Nov 28)",
+        "source": "SSBCrack News / 24/7 Wall St quote widget"
+      },
+      {
+        "ticker": "REGN",
+        "price": 987.48,
+        "as_of": "2026-11-27 mid-day (half-day session)",
+        "source": "MarketBeat"
       }
     ],
     "symbols": {
@@ -311,7 +359,10 @@
       "WCC": "NYSE:WCC",
       "ORA": "NYSE:ORA",
       "IESC": "NASDAQ:IESC",
-      "NVT": "NYSE:NVT"
+      "NVT": "NYSE:NVT",
+      "DKS": "NYSE:DKS",
+      "MRVL": "NASDAQ:MRVL",
+      "REGN": "NASDAQ:REGN"
     }
   },
   "engine": {
@@ -1065,6 +1116,138 @@
         "two_sided": "Risk of acting: chasing without verified support. Risk of waiting: missing a trough recovery.",
         "action": "WATCH (tactical). Not promoted.",
         "price_used": "UNVERIFIED (Nov 27 quote labels conflict: 158.59 / 164.60)"
+      },
+      {
+        "ticker": "MRVL",
+        "o": 4,
+        "o_unknown": 2,
+        "r": 3,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-11-29",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Q2 FY27 revenue +36.5%, data center +46% (Aug 27 report, reported)."
+          },
+          {
+            "v": 1,
+            "e": "Custom ASIC and optical programs; FY28 revenue target about $18B (reported)."
+          },
+          {
+            "v": null,
+            "e": "Moat versus Broadcom and in-house chips not assessed."
+          },
+          {
+            "v": 1,
+            "e": "About 25x forward after a ~47% two-month drop (reported)."
+          },
+          {
+            "v": 1,
+            "e": "26 up / 1 down estimate revisions in 30 days; earnings Dec 1 (issuer date)."
+          },
+          {
+            "v": null,
+            "e": "No base yet; volatile swings."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "Reported all-stock Lumentum acquisition, about 33% dilution (UNVERIFIED)."
+          },
+          {
+            "v": null,
+            "e": "Integration not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Multiple compressed."
+          },
+          {
+            "v": 1,
+            "e": "+18% and -11% sessions in the week of Nov 20."
+          },
+          {
+            "v": null,
+            "e": "China trade restrictions not quantified."
+          },
+          {
+            "v": 1,
+            "e": "Shares fell after most recent beats; deal terms unverified."
+          }
+        ],
+        "catalyst": "Confirmed: Q3 FY27 results Dec 1, 2026, call 1:30 PM PT (issuer release Nov 6).",
+        "two_sided": "Risk of acting: binary event days after a 15% bounce. Risk of waiting: missing a re-rating if the guide confirms the ramp.",
+        "action": "WATCH (tactical). Not promoted.",
+        "price_used": "140.54 (Nov 27 close as reported)"
+      },
+      {
+        "ticker": "REGN",
+        "o": 4,
+        "o_unknown": 1,
+        "r": 2,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-11-29",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Q3 revenue +36%, adjusted EPS +70%; third straight double-digit quarter."
+          },
+          {
+            "v": 1,
+            "e": "New gMG approval reported (Livsayis); Libtayo Phase 3 survival data."
+          },
+          {
+            "v": null,
+            "e": "Dupixent strength versus Eylea erosion not weighed."
+          },
+          {
+            "v": 1,
+            "e": "About 22x trailing P/E; debt-to-equity 0.06."
+          },
+          {
+            "v": 1,
+            "e": "52-week high Nov 27; BofA target raised to $1,104."
+          },
+          {
+            "v": 0,
+            "e": "Extended: about 30% above 200-day average after +22% in a month."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Debt-to-equity 0.06; current ratio 3.35."
+          },
+          {
+            "v": null,
+            "e": "Pipeline and launch execution not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Multiple near sector average."
+          },
+          {
+            "v": 0,
+            "e": "Beta about 0.1; liquid large-cap."
+          },
+          {
+            "v": 1,
+            "e": "Drug pricing and Eylea biosimilar competition."
+          },
+          {
+            "v": 1,
+            "e": "Q3 helped by Sanofi collaboration revenue; Q4 one-time $1B upfront."
+          }
+        ],
+        "catalyst": "Confirmed: Q3 beat Oct 30 (reported figures). Reported: gMG approval; BofA target raise Nov 27.",
+        "two_sided": "Risk of acting: buying at a fresh high. Risk of waiting: missing a durable earnings re-rate.",
+        "action": "PROMOTE FOR CEO REVIEW (research case, no entry).",
+        "price_used": "987.48 (Nov 27 mid-day)"
       }
     ]
   },
@@ -1228,6 +1411,11 @@
             "date": "2026-11-13",
             "price": 266.66,
             "src": "close"
+          },
+          {
+            "date": "2026-11-27",
+            "price": 254.12,
+            "src": "half-day"
           }
         ]
       },
@@ -1258,6 +1446,11 @@
             "date": "2026-11-05",
             "price": 11.51,
             "src": "close"
+          },
+          {
+            "date": "2026-11-27",
+            "price": 6.65,
+            "src": "half-day"
           }
         ]
       },
@@ -1313,6 +1506,11 @@
             "date": "2026-11-23",
             "price": 307.98,
             "src": "intraday"
+          },
+          {
+            "date": "2026-11-27",
+            "price": 302.6,
+            "src": "close"
           }
         ]
       },
@@ -1386,9 +1584,15 @@
         "name": "DICK'S Sporting Goods",
         "group": "candidate",
         "since": "2026-11-28",
-        "since_price": null,
-        "since_label": "Discovered Nov 28 (quote unverified)",
-        "marks": []
+        "since_price": 164.41,
+        "since_label": "Discovered Nov 28 (Nov 27 close, verified Nov 29)",
+        "marks": [
+          {
+            "date": "2026-11-27",
+            "price": 164.41,
+            "src": "close"
+          }
+        ]
       },
       {
         "ticker": "CAH",
@@ -1408,6 +1612,36 @@
             "date": "2026-11-25",
             "price": 282.91,
             "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "MRVL",
+        "name": "Marvell Technology",
+        "group": "candidate",
+        "since": "2026-11-29",
+        "since_price": 140.54,
+        "since_label": "Discovered Nov 29 (Nov 27 close)",
+        "marks": [
+          {
+            "date": "2026-11-27",
+            "price": 140.54,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "REGN",
+        "name": "Regeneron Pharmaceuticals",
+        "group": "candidate",
+        "since": "2026-11-29",
+        "since_price": 987.48,
+        "since_label": "Discovered Nov 29 (Nov 27 mid-day)",
+        "marks": [
+          {
+            "date": "2026-11-27",
+            "price": 987.48,
+            "src": "intraday"
           }
         ]
       }
@@ -1573,6 +1807,27 @@
         "ticker": null,
         "title": "CEO approves IMP-007 and IMP-008; VIG accuracy score starts",
         "detail": "Every engine score is now a scored call (11 so far), plus your CAH pass, all judged against the S&P 500. The first resolve around Dec 27 (30-day tactical calls)."
+      },
+      {
+        "date": "2026-11-29",
+        "type": "tracking",
+        "ticker": "MRVL",
+        "title": "VIG proposes MRVL (watch)",
+        "detail": "Pre-earnings setup: estimates rising while the stock fell 28% in November. Results Dec 1."
+      },
+      {
+        "date": "2026-11-29",
+        "type": "tracking",
+        "ticker": "REGN",
+        "title": "VIG proposes REGN for your review",
+        "detail": "52-week-high breakout on +36% revenue growth at about 22x earnings."
+      },
+      {
+        "date": "2026-11-29",
+        "type": "price",
+        "ticker": "AGLT",
+        "title": "AGLT about 42% below last recorded mark",
+        "detail": "Nov 27 half-day quote $6.65 vs $11.51 recorded Nov 5. Flagged for the next case review."
       }
     ],
     "accuracy": {
@@ -1740,6 +1995,32 @@
           "horizon_days": 90,
           "start_price": 282.91,
           "note": "Start price is the last verified close (Nov 25)."
+        },
+        {
+          "id": "VIG-012",
+          "source": "VIG",
+          "ticker": "MRVL",
+          "date": "2026-11-29",
+          "call": "Bullish (engine O4 / R3)",
+          "direction": "up",
+          "horizon_days": 30,
+          "start_price": 140.54,
+          "o": 4,
+          "r": 3,
+          "note": "Start price is the Nov 27 close as reported."
+        },
+        {
+          "id": "VIG-013",
+          "source": "VIG",
+          "ticker": "REGN",
+          "date": "2026-11-29",
+          "call": "Bullish (engine O4 / R2)",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 987.48,
+          "o": 4,
+          "r": 2,
+          "note": "Start price is the Nov 27 mid-day quote."
         }
       ]
     },
@@ -1747,7 +2028,13 @@
       "ticker": "SPY",
       "symbol": "AMEX:SPY",
       "name": "S&P 500 (SPY)",
-      "marks": []
+      "marks": [
+        {
+          "date": "2026-11-27",
+          "price": 728.32,
+          "src": "close"
+        }
+      ]
     }
   }
 }
