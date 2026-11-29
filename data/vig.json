@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -174,21 +174,6 @@
       "bull": "Foot Locker turnaround plus buybacks drive a trough-to-recovery re-rating",
       "bear": "Non-GAAP EPS down 6%, cash down 43%, about $1B of new notes funding buybacks, Foot Locker still loss-making",
       "levels": "UNVERIFIED. Nov 27 quote data conflicts (158.59 vs 164.60); needs clean daily history. First check: hold above the Nov 27 day low of $157.00 (single intraday source).",
-      "next": "2026-12-04"
-    },
-    {
-      "record": "VIG-OD-20261127-001",
-      "ticker": "CAH",
-      "exchange": "NYSE",
-      "name": "Cardinal Health",
-      "lane": "Long-term / tactical secondary",
-      "first_seen": "2026-11-27",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "Approve as research case only, no entry",
-      "thesis": "Pharma and medical distribution with raised FY27 guidance (adjusted EPS $12.80–13.00, +17–19%) and $500M of buybacks. Scale and distribution reliability may form a moat.",
-      "bull": "Durable specialty distribution and cash conversion",
-      "bear": "Thin margins, customer losses, reimbursement pressure, multiple compression",
-      "levels": "Tactical breakout only above $286.29 after volume and retest confirmation; a break below $269.30 undermines the near-term setup. Illustrative 18–20x valuation review $232.20–258.00 (not fair value).",
       "next": "2026-12-04"
     },
     {
@@ -693,7 +678,7 @@
         "r_unknown": 1,
         "complete": false,
         "as_of": "2026-11-27",
-        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE. CEO passed on CAH Nov 29; score kept for the record.",
         "o_categories": [
           {
             "v": 1,
@@ -748,7 +733,7 @@
         ],
         "catalyst": "Confirmed: guidance raise Nov 5, CVS extension Oct 1. No new catalyst found since the Nov 27 discovery record.",
         "two_sided": "Risk of acting: paying near highs. Risk of waiting: missing steady compounding.",
-        "action": "AWAITING CEO DECISION. Recommend approving as a research case only, no entry.",
+        "action": "PASSED (CEO 2026-11-29). No further monitoring unless the CEO reopens it.",
         "price_used": "$282.91 (Nov 25 close, VIG record)"
       },
       {

@@ -141,6 +141,16 @@ td.num { font-variant-numeric: tabular-nums; }
 .askbtn:hover { border-color: var(--accent); }
 .askbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .askbtn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.chartbtn { margin-top: 6px; width: 100%; justify-content: center; }
+.chartmodal { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,0.5); }
+.chartmodal.open { display: flex; }
+.chartbox { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; width: min(1000px, 100%); height: min(640px, calc(100vh - 32px)); display: flex; flex-direction: column; overflow: hidden; }
+.charthead { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px; border-bottom: 1px solid var(--border); font-weight: 600; }
+.charthead .acts { display: flex; gap: 8px; align-items: center; font-weight: 400; font-size: 12.5px; }
+.charthead a { color: var(--text-2); }
+.chartclose { font: inherit; font-size: 20px; line-height: 1; background: transparent; border: 0; color: var(--text-2); cursor: pointer; padding: 2px 6px; }
+.chartbody { flex: 1; min-height: 0; }
+.chartbody .tradingview-widget-container, .chartbody .tradingview-widget-container__widget { height: 100%; width: 100%; }
 #toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%) translateY(20px); background: var(--text); color: var(--bg); padding: 10px 14px; border-radius: 10px; font-size: 13.5px; max-width: min(92vw, 520px); opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; z-index: 20; }
 #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 /* Division panels (Investment / Adversarial) */
@@ -389,7 +399,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     try { const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (e) { return false; }
   }
   document.addEventListener('click', async e => {
-    const b = e.target.closest('.askbtn'); if (!b) return;
+    const b = e.target.closest('.askbtn:not(.chartbtn)'); if (!b) return;
     const win = window.open(DATA.meta.ask.url, '_blank');
     if (win) { try { win.opener = null; } catch (err) {} }
     const ok = await copyText(askPrompt(b.dataset.kind, b.dataset.t));
@@ -421,14 +431,35 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
   function renderPrices() {
     const p = DATA.prices;
     const order = Object.keys(p.symbols);
-    const quotes = order.map(t => `<div class="quote"><div class="qh"><span>${esc(t)}</span><a href="https://www.tradingview.com/symbols/${esc(p.symbols[t].replace(':','-'))}/" target="_blank" rel="noopener" style="color:inherit">open quote ↗</a></div><div class="tv" data-symbol="${esc(p.symbols[t])}"></div></div>`).join('');
+    const quotes = order.map(t => `<div class="quote"><div class="qh"><span>${esc(t)}</span><a href="https://www.tradingview.com/symbols/${esc(p.symbols[t].replace(':','-'))}/" target="_blank" rel="noopener" style="color:inherit">open quote ↗</a></div><div class="tv" data-symbol="${esc(p.symbols[t])}"></div><button type="button" class="askbtn chartbtn" data-chart="${esc(p.symbols[t])}" data-t="${esc(t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 7"/></svg>Price chart</button></div>`).join('');
     const rows = p.snapshot.map(s => `<tr><td><b>${esc(s.ticker)}</b></td><td class="num">${s.price == null ? '<span class="pill pending">PENDING</span>' : '$' + s.price.toFixed(2)}</td><td>${esc(s.as_of || '—')}</td><td class="muted">${esc(s.source || 'No recorded quote')}</td></tr>`).join('');
-    return `<h2>Stock prices</h2><p class="lede">Live delayed quotes load in your browser from TradingView. Below them are the dated prices VIG recorded in its research, which are history, not current.</p>
+    return `<h2>Stock prices</h2><p class="lede">Live delayed quotes load in your browser from TradingView. Use Price chart on any quote for a daily line chart (12 months by default; switch ranges at the bottom). Below them are the dated prices VIG recorded in its research, which are history, not current.</p>
       <div class="quotes" id="quotes">${quotes}</div>
       <div class="label" style="margin-bottom:6px">Research snapshot</div>
       <div class="tablewrap"><table><thead><tr><th>Ticker</th><th>Price</th><th>As of</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="note">${esc(p.note)}</p>`;
   }
+
+  function openChart(symbol, ticker) {
+    const m = document.getElementById('chartmodal');
+    const dark = document.documentElement.dataset.theme === 'dark' || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+    m.querySelector('.ct').textContent = ticker + ' price chart';
+    m.querySelector('.ext').href = 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(symbol);
+    const body = m.querySelector('.chartbody'); body.innerHTML = '';
+    const c = document.createElement('div'); c.className = 'tradingview-widget-container';
+    const w = document.createElement('div'); w.className = 'tradingview-widget-container__widget'; c.appendChild(w);
+    const sc = document.createElement('script');
+    sc.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js'; sc.async = true;
+    sc.textContent = JSON.stringify({ autosize: true, symbol: symbol, interval: 'D', range: '12M', style: '2', theme: dark ? 'dark' : 'light', locale: 'en', timezone: 'America/Los_Angeles', allow_symbol_change: false, hide_side_toolbar: true, withdateranges: true, save_image: false, calendar: false, support_host: 'https://www.tradingview.com' });
+    c.appendChild(sc); body.appendChild(c);
+    m.classList.add('open'); m.querySelector('.chartclose').focus();
+  }
+  function closeChart() { const m = document.getElementById('chartmodal'); m.classList.remove('open'); m.querySelector('.chartbody').innerHTML = ''; }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-chart]'); if (b) { openChart(b.dataset.chart, b.dataset.t); return; }
+    if (e.target.id === 'chartmodal' || e.target.closest('.chartclose')) closeChart();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeChart(); });
 
   function loadQuotes() {
     const dark = document.documentElement.dataset.theme === 'dark' || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -623,5 +654,6 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     });
 })();
 </script>
+<div class="chartmodal" id="chartmodal" role="dialog" aria-modal="true" aria-label="Price chart"><div class="chartbox"><div class="charthead"><span class="ct">Price chart</span><span class="acts"><a class="ext" href="#" target="_blank" rel="noopener">Open on TradingView ↗</a><button type="button" class="chartclose" aria-label="Close">×</button></span></div><div class="chartbody"></div></div></div>
 </body>
 </html>
