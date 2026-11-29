@@ -93,11 +93,12 @@ The **Timeline** tab reads `timeline` in `data/vig.json`:
 - `timeline.benchmark`: `{ticker: "SPY", symbol, name, marks[]}`, same mark
   format. Add one SPY mark per completed session.
 - `timeline.accuracy.predictions[]`: one scored call each: `id` (`VIG-###` or
-  `CEO-###`), `source` (`VIG` | `CEO`), `ticker`, `date`, `call`, `direction`
-  (`up` for promote/track/entry/accumulation calls, `down` for
-  pass/reject/no-entry, `hold`), `horizon_days` (30 tactical, 90 long-term),
-  `start_price` (or null to use the first mark on or after `date`), `note`.
-  Watch-only listings are not scored. The page resolves each call against
+  `CEO-###`), `source` (`VIG` | `CEO`), `ticker`, `date`, `call`, `direction`,
+  `horizon_days` (30 tactical, 90 long-term), `start_price` (or null to use
+  the first mark on or after `date`), `o`, `r`, `note`. Every new or changed
+  Dual Decision Engine score adds a VIG call: `up` if O > R, `down` if R > O,
+  `mixed` if equal. Every CEO decision on a stock adds a CEO call (`up` for
+  TRACK, `down` for PASS; WATCH is not scored). The page resolves each call against
   SPY with the ±`threshold_pct` rule in `timeline.accuracy.method`; never
   edit or delete a prediction after it is made.
 

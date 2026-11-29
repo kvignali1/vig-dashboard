@@ -701,6 +701,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     let state;
     if (p.direction === 'up') state = rel > thr ? 'right' : rel < -thr ? 'wrong' : 'flat';
     else if (p.direction === 'down') state = rel < -thr ? 'right' : rel > thr ? 'wrong' : 'flat';
+    else if (p.direction === 'mixed') state = Math.abs(rel) <= thr ? 'right' : 'wrong';
     else state = rel < -thr ? 'wrong' : 'right';
     return { state, due, rel };
   }
