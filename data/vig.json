@@ -1188,7 +1188,7 @@
         "id": "IMP-007",
         "category": "Growth proposition",
         "title": "Seasonal and calendar catalyst lens",
-        "status": "PROPOSED",
+        "status": "APPROVED (CEO 2026-11-29)",
         "date": "2026-11-29",
         "detail": "CEO noted Nov 29 that VIG said nothing about Amazon's holiday-season pattern. Backtest Q4/holiday-window returns for AMZN and every tracked case over 10+ years (hit rate, average and worst case), then add a calendar lens to case monitoring and discovery, flagged weeks before the window rather than after."
       },
@@ -1196,7 +1196,7 @@
         "id": "IMP-008",
         "category": "Operational fix",
         "title": "Earlier momentum detection and a missed-opportunity log",
-        "status": "PROPOSED",
+        "status": "APPROVED (CEO 2026-11-29)",
         "date": "2026-11-29",
         "detail": "CAH ran from about $180 to $283 in 2026 and VIG first flagged it Nov 27, three weeks after its earnings jump. Screen for estimate revisions, 52-week-high breakouts and pre-earnings setups, and keep a dated log of moves VIG missed or caught late (CAH is entry one), reviewed monthly by Demitri."
       }
@@ -1566,7 +1566,111 @@
         "ticker": null,
         "title": "CEO flags two gaps: AMZN holiday seasonality and CAH caught late",
         "detail": "Proposed as IMP-007 (seasonal lens) and IMP-008 (earlier momentum detection and missed-opportunity log)."
+      },
+      {
+        "date": "2026-11-29",
+        "type": "improvement",
+        "ticker": null,
+        "title": "CEO approves IMP-007 and IMP-008; VIG accuracy score starts",
+        "detail": "Seven calls are now being scored against the S&P 500. The first resolves around Dec 25 (DLTR, 30 days)."
       }
-    ]
+    ],
+    "accuracy": {
+      "method": [
+        "Every scored call is one possible point. A call is checked once its horizon passes: 30 days for tactical calls, 90 days for long-term calls.",
+        "Calls are judged against the S&P 500 (SPY) over the same window, so a rising market does not make every bullish call look right.",
+        "Bullish calls (promote, track, entry or accumulation watch) earn the point if the stock beats SPY by more than 2 percentage points and lose it if it trails by more than 2.",
+        "Pass, reject and no-entry calls earn the point if the stock trails SPY by more than 2 points and lose it if it beats SPY by more than 2.",
+        "Hold calls earn the point unless the stock trails SPY by more than 2 points.",
+        "Results within 2 points either way in a bullish or pass call count as no edge and are left out of the percentage.",
+        "Accuracy = points earned ÷ calls resolved. Watch-only listings are not scored. Prices come from the dated marks in timeline.tracked and timeline.benchmark."
+      ],
+      "threshold_pct": 2,
+      "predictions": [
+        {
+          "id": "VIG-001",
+          "source": "VIG",
+          "ticker": "DLTR",
+          "date": "2026-11-25",
+          "call": "Conditional entry watch (tactical)",
+          "direction": "up",
+          "horizon_days": 30,
+          "start_price": 154.65,
+          "note": "Promoted with the CEO Nov 25."
+        },
+        {
+          "id": "VIG-002",
+          "source": "VIG",
+          "ticker": "A",
+          "date": "2026-11-25",
+          "call": "Conditional accumulation watch (long-term)",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 183.52,
+          "note": "Promoted with the CEO Nov 25."
+        },
+        {
+          "id": "VIG-003",
+          "source": "VIG",
+          "ticker": "NVDA",
+          "date": "2026-11-27",
+          "call": "HOLD",
+          "direction": "hold",
+          "horizon_days": 90,
+          "start_price": 149.52,
+          "note": "Nov 27 shadow assessment."
+        },
+        {
+          "id": "VIG-004",
+          "source": "VIG",
+          "ticker": "AMZN",
+          "date": "2026-11-27",
+          "call": "HOLD",
+          "direction": "hold",
+          "horizon_days": 90,
+          "start_price": null,
+          "note": "Start price is the first recorded close on or after Nov 27."
+        },
+        {
+          "id": "VIG-005",
+          "source": "VIG",
+          "ticker": "AGLT",
+          "date": "2026-11-27",
+          "call": "MONITOR / NO ENTRY",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": null,
+          "note": "Start price is the first recorded close on or after Nov 27."
+        },
+        {
+          "id": "VIG-006",
+          "source": "VIG",
+          "ticker": "NVT",
+          "date": "2026-11-28",
+          "call": "Promote for CEO review (long-term)",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 107.47,
+          "note": "Nov 27 close."
+        },
+        {
+          "id": "CEO-001",
+          "source": "CEO",
+          "ticker": "CAH",
+          "date": "2026-11-29",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": 282.91,
+          "note": "Start price is the last verified close (Nov 25)."
+        }
+      ]
+    },
+    "benchmark": {
+      "ticker": "SPY",
+      "symbol": "AMEX:SPY",
+      "name": "S&P 500 (SPY)",
+      "marks": []
+    }
   }
 }

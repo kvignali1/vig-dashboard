@@ -90,6 +90,17 @@ The **Timeline** tab reads `timeline` in `data/vig.json`:
 - `timeline.events[]`: `date`, `type` (`tracking` | `decision` | `price` |
   `catalyst` | `score` | `improvement`), `ticker` (or null), `title`, `detail`.
 
+- `timeline.benchmark`: `{ticker: "SPY", symbol, name, marks[]}`, same mark
+  format. Add one SPY mark per completed session.
+- `timeline.accuracy.predictions[]`: one scored call each: `id` (`VIG-###` or
+  `CEO-###`), `source` (`VIG` | `CEO`), `ticker`, `date`, `call`, `direction`
+  (`up` for promote/track/entry/accumulation calls, `down` for
+  pass/reject/no-entry, `hold`), `horizon_days` (30 tactical, 90 long-term),
+  `start_price` (or null to use the first mark on or after `date`), `note`.
+  Watch-only listings are not scored. The page resolves each call against
+  SPY with the ±`threshold_pct` rule in `timeline.accuracy.method`; never
+  edit or delete a prediction after it is made.
+
 Never delete a tracked entry: when the CEO passes on a stock, set `group` to
 `passed` and add `decision`, so the outcome stays measurable. Append marks
 only from timestamped quotes; never estimate.

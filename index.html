@@ -142,6 +142,12 @@ td.num { font-variant-numeric: tabular-nums; }
 .askbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .askbtn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .chartbtn { margin-top: 6px; width: 100%; justify-content: center; }
+.accrow { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 14px; }
+.acc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.acc .al { font-size: 12px; color: var(--text-3); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+.acc .ab { font-size: 40px; font-weight: 750; line-height: 1.1; margin-top: 4px; }
+.acc .ab.up { color: var(--opp); } .acc .ab.down { color: var(--res); } .acc .ab.na { color: var(--text-3); }
+.acc .as { font-size: 12.5px; color: var(--text-2); margin-top: 4px; }
 .tlbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 16px; }
 .chip { font: inherit; font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--text); color: var(--surface); border-color: var(--text); }
@@ -680,10 +686,50 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     }
     return html;
   }
+  function addDays(iso, n) { const t = new Date(iso + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); }
+  function markOnOrAfter(marks, iso) { return (marks || []).filter(m => m.price != null && m.date >= iso).sort((a, b) => a.date.localeCompare(b.date))[0]; }
+  function resolveCall(p, tl) {
+    const thr = (tl.accuracy && tl.accuracy.threshold_pct) || 2;
+    const tr = (tl.tracked || []).find(t => t.ticker === p.ticker) || { marks: [] };
+    const bm = (tl.benchmark && tl.benchmark.marks) || [];
+    const due = addDays(p.date, p.horizon_days);
+    const s0 = p.start_price != null ? { price: p.start_price } : markOnOrAfter(tr.marks, p.date);
+    const s1 = markOnOrAfter(tr.marks, due);
+    const b0 = markOnOrAfter(bm, p.date), b1 = markOnOrAfter(bm, due);
+    if (!s0 || !s1 || !b0 || !b1) return { state: 'open', due };
+    const rel = pct(s0.price, s1.price) - pct(b0.price, b1.price);
+    let state;
+    if (p.direction === 'up') state = rel > thr ? 'right' : rel < -thr ? 'wrong' : 'flat';
+    else if (p.direction === 'down') state = rel < -thr ? 'right' : rel > thr ? 'wrong' : 'flat';
+    else state = rel < -thr ? 'wrong' : 'right';
+    return { state, due, rel };
+  }
+  function scoreTile(label, calls, tl) {
+    const res = calls.map(p => ({ p, r: resolveCall(p, tl) }));
+    const right = res.filter(x => x.r.state === 'right').length, wrong = res.filter(x => x.r.state === 'wrong').length;
+    const open = res.filter(x => x.r.state === 'open');
+    const n = right + wrong;
+    const next = open.map(x => x.r.due).sort()[0];
+    const big = n ? `${Math.round(right / n * 100)}%` : '—';
+    const sub = n ? `${right} right, ${wrong} wrong of ${n} resolved calls` : 'No calls resolved yet';
+    return `<div class="acc"><div class="al">${esc(label)}</div><div class="ab ${n ? (right / n >= 0.5 ? 'up' : 'down') : 'na'}">${big}</div><div class="as">${sub}. ${open.length} open${next ? `, next check ${fmtDate(next)}` : ''}.</div></div>`;
+  }
+  function accuracyBlock(tl) {
+    const a = tl.accuracy; if (!a) return '';
+    const preds = a.predictions || [];
+    const lbl = { open: 'Open', right: 'Right', wrong: 'Wrong', flat: 'No edge' };
+    const rows = preds.map(p => { const r = resolveCall(p, tl); return `<tr><td><b>${esc(p.ticker)}</b></td><td>${esc(p.source === 'CEO' ? 'You' : 'VIG')}</td><td>${esc(p.call)}</td><td>${fmtDate(p.date)}</td><td>${fmtDate(r.due)}</td><td class="num">${r.rel != null ? fmtPct(r.rel) + ' vs SPY' : '—'}</td><td><span class="pill ${r.state === 'right' ? 'hold' : r.state === 'wrong' ? 'monitor' : 'pending'}">${lbl[r.state]}</span></td></tr>`; }).join('');
+    return `<div class="accrow">${scoreTile('VIG accuracy', preds.filter(p => p.source !== 'CEO'), tl)}${scoreTile('Your decisions', preds.filter(p => p.source === 'CEO'), tl)}</div>
+      <details class="why" style="margin:-6px 0 18px"><summary>How the score works and every call being scored</summary>
+        <ul class="rules" style="margin-top:8px">${(a.method || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th>Stock</th><th>Who</th><th>Call</th><th>Made</th><th>Checked</th><th>Result</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>
+      </details>`;
+  }
   function renderTimeline() {
     const tl = DATA.timeline || { tracked: [], events: [] };
     const tickers = [...new Set(tl.tracked.map(t => t.ticker))].sort();
     return `<h2>Timeline</h2><p class="lede">What VIG tracked, recommended and decided, and how each stock has moved since VIG found it. Passed opportunities stay here so you can see whether passing was a miss or a good call.</p>
+      ${accuracyBlock(tl)}
       <div class="tlbar">${Object.entries(TLTYPES).map(([k, v]) => `<button type="button" class="chip" data-tlf="${k}" aria-pressed="${TL.filter === k}">${v}</button>`).join('')}
         <select id="tlticker" aria-label="Filter by stock"><option value="">All stocks</option>${tickers.map(t => `<option>${esc(t)}</option>`).join('')}</select></div>
       <div id="tlbody">${timelineBody()}</div><p class="note">${esc(tl.note || '')}</p>`;
