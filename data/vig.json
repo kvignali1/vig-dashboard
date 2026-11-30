@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -146,6 +146,21 @@
     }
   ],
   "opportunities": [
+    {
+      "record": "VIG-OD-20261130-001",
+      "ticker": "ACN",
+      "exchange": "NYSE",
+      "name": "Accenture",
+      "lane": "Long-term",
+      "first_seen": "2026-11-30",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term): de-rated quality franchise, not promoted",
+      "thesis": "The largest IT services firm fell about half from its January high on AI-disruption fears, then recovered after a fiscal Q4 beat. It still trades near 18x forward earnings versus a 10-year average near 24x, with record free cash flow of $11.6B (reported).",
+      "bull": "AI implementation demand offsets pricing pressure; earnings compound high single digits and the multiple drifts back toward 22-24x",
+      "bear": "Management reports lower pricing in many areas, organic growth is about 3% and FY27 growth leans on about $5B of acquisitions; 18x may be fair, not cheap",
+      "levels": "Nov 20 close $221.17 (latest timestamped quote); June low near $122 is the thesis-failure reference; January high near $280 is the prior peak. Observation only, not an entry plan.",
+      "next": "2026-12-18"
+    },
     {
       "record": "VIG-OD-20261129-001",
       "ticker": "MRVL",
@@ -347,6 +362,12 @@
         "price": 987.48,
         "as_of": "2026-11-27 mid-day (half-day session)",
         "source": "MarketBeat"
+      },
+      {
+        "ticker": "ACN",
+        "price": 221.17,
+        "as_of": "2026-11-20 official close",
+        "source": "financialcontent quote page"
       }
     ],
     "symbols": {
@@ -362,7 +383,8 @@
       "NVT": "NYSE:NVT",
       "DKS": "NYSE:DKS",
       "MRVL": "NASDAQ:MRVL",
-      "REGN": "NASDAQ:REGN"
+      "REGN": "NASDAQ:REGN",
+      "ACN": "NYSE:ACN"
     }
   },
   "engine": {
@@ -1248,6 +1270,72 @@
         "two_sided": "Risk of acting: buying at a fresh high. Risk of waiting: missing a durable earnings re-rate.",
         "action": "PROMOTE FOR CEO REVIEW (research case, no entry).",
         "price_used": "987.48 (Nov 27 mid-day)"
+      },
+      {
+        "ticker": "ACN",
+        "o": 2,
+        "o_unknown": 2,
+        "r": 2,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-11-30",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "FY27 revenue guide +3% to +6%; organic about 3% (reported)."
+          },
+          {
+            "v": null,
+            "e": "AI services bookings not verified."
+          },
+          {
+            "v": 1,
+            "e": "Scale leader; record $11.6B free cash flow in FY26 (reported)."
+          },
+          {
+            "v": 1,
+            "e": "About 18x forward vs 24x 10-year average (reported)."
+          },
+          {
+            "v": null,
+            "e": "Wedbush initiation reported, ratings mixed; Q1 date unverified."
+          },
+          {
+            "v": 0,
+            "e": "Liquid, but roughly doubled off the June low with no base."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Record free cash flow; net buybacks."
+          },
+          {
+            "v": null,
+            "e": "Acquisition integration not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Below the market multiple."
+          },
+          {
+            "v": 1,
+            "e": "About 50% drawdown then 30%+ in a month during 2026."
+          },
+          {
+            "v": null,
+            "e": "Federal contract exposure not assessed."
+          },
+          {
+            "v": 1,
+            "e": "AI price deflation may be structural; growth partly acquired."
+          }
+        ],
+        "catalyst": "Expected: fiscal Q1 FY27 results in December (date unverified). Reported: Wedbush Outperform initiation, $266 target (Nov 25).",
+        "two_sided": "Risk of acting: buying after a near-doubling into a structural debate. Risk of waiting: missing a quality re-rating while sentiment is depressed.",
+        "action": "WATCH (long-term). Not promoted.",
+        "price_used": "221.17 (Nov 20 official close)"
       }
     ]
   },
@@ -1644,6 +1732,21 @@
             "src": "intraday"
           }
         ]
+      },
+      {
+        "ticker": "ACN",
+        "name": "Accenture",
+        "group": "candidate",
+        "since": "2026-11-30",
+        "since_price": 221.17,
+        "since_label": "Discovered Nov 30 (Nov 20 close, latest timestamped quote)",
+        "marks": [
+          {
+            "date": "2026-11-20",
+            "price": 221.17,
+            "src": "close"
+          }
+        ]
       }
     ],
     "events": [
@@ -1828,6 +1931,13 @@
         "ticker": "AGLT",
         "title": "AGLT about 42% below last recorded mark",
         "detail": "Nov 27 half-day quote $6.65 vs $11.51 recorded Nov 5. Flagged for the next case review."
+      },
+      {
+        "date": "2026-11-30",
+        "type": "tracking",
+        "ticker": "ACN",
+        "title": "VIG adds ACN to watch",
+        "detail": "De-rated IT services leader near 18x forward earnings; low growth and AI pricing pressure keep it on watch, not promoted."
       }
     ],
     "accuracy": {
@@ -2021,6 +2131,19 @@
           "o": 4,
           "r": 2,
           "note": "Start price is the Nov 27 mid-day quote."
+        },
+        {
+          "id": "VIG-014",
+          "source": "VIG",
+          "ticker": "ACN",
+          "date": "2026-11-30",
+          "call": "Mixed (engine O2 / R2)",
+          "direction": "mixed",
+          "horizon_days": 90,
+          "start_price": null,
+          "o": 2,
+          "r": 2,
+          "note": "No timestamped Nov 27 quote; resolves from the first mark on or after Nov 30."
         }
       ]
     },
