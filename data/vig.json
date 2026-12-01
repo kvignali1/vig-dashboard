@@ -147,6 +147,36 @@
   ],
   "opportunities": [
     {
+      "record": "VIG-OD-20261201-001",
+      "ticker": "INTU",
+      "exchange": "NASDAQ",
+      "name": "Intuit",
+      "lane": "Long-term",
+      "first_seen": "2026-12-01",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "PROMOTE FOR CEO REVIEW (long-term): growing franchise at a de-rated multiple",
+      "thesis": "Shares are down about 60% from the 52-week high on AI-disruption fears while the business still grows: fiscal Q1 FY27 revenue +12%, Global Business Solutions +15%, non-GAAP EPS +56% (issuer, Nov 19). At the Nov 27 close the stock trades near 12x the FY27 non-GAAP EPS guide of $22.88-$23.12 (VIG arithmetic from issuer guidance).",
+      "bull": "QuickBooks and money/payroll services keep compounding at mid-teens; Mailchimp sale (~$3.7B) funds more buybacks; the multiple recovers as AI fears fade",
+      "bear": "AI agents commoditize tax and bookkeeping software; TurboTax grew only 1% and Consumer is guided +2% to +4%; the stock is still making lows with no base",
+      "levels": "Nov 27 close $271.94 (latest timestamped quote); 52-week range $252.84-$681.20. Low near $253 is the thesis-failure reference. Observation only, not an entry plan.",
+      "next": "2026-12-15"
+    },
+    {
+      "record": "VIG-OD-20261201-002",
+      "ticker": "DIS",
+      "exchange": "NYSE",
+      "name": "Walt Disney",
+      "lane": "Long-term",
+      "first_seen": "2026-12-01",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term): breakout to a multi-year high, wait for a base",
+      "thesis": "Fiscal Q4 beat (revenue about +15% to $25.9B, adjusted EPS $1.77) and an FY27 outlook of double-digit EPS growth, about $11B free cash flow and $9B of buybacks (reported, Nov 17-19). Shares broke out to a 52-week high on Nov 30 at roughly 15x forward earnings (reported).",
+      "bull": "Streaming profits keep scaling, parks hold up and buybacks plus a 33% dividend raise compound per-share value",
+      "bear": "Chasing a stock up about 15% in three months; holiday box office reportedly weak; linear TV decline and parks cyclicality",
+      "levels": "Nov 27 close $127.24; 52-week high $127.48 and low $92.19. A pullback that holds the $122-$125 breakout zone would be the cleaner setup. Observation only.",
+      "next": "2026-12-15"
+    },
+    {
       "record": "VIG-OD-20261130-001",
       "ticker": "ACN",
       "exchange": "NYSE",
@@ -287,21 +317,21 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 254.12,
-        "as_of": "2026-11-27 1:00 PM ET (half-day session)",
-        "source": "financialcontent.com"
+        "price": 258.74,
+        "as_of": "2026-11-30 close (prev close on Dec 1 4:01 AM ET quote)",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "NVDA",
-        "price": 149.52,
-        "as_of": "2026-11-27 1:57 PM ET (half-day session)",
-        "source": "chartexchange.com"
+        "price": 152.55,
+        "as_of": "2026-11-30 close (prev close on Dec 1 9:55 AM ET quote)",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "AGLT",
-        "price": 6.65,
-        "as_of": "2026-11-27 1:00 PM ET (half-day session)",
-        "source": "financialcontent.com"
+        "price": 8.06,
+        "as_of": "2026-11-30 11:16 AM ET (intraday)",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DLTR",
@@ -311,9 +341,9 @@
       },
       {
         "ticker": "A",
-        "price": 180.28,
-        "as_of": "2026-11-27 12:59 PM ET (half-day session)",
-        "source": "chartexchange.com"
+        "price": 181.25,
+        "as_of": "2026-11-30 close (prev close on Dec 1 4:00 AM ET quote)",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "CAH",
@@ -353,9 +383,9 @@
       },
       {
         "ticker": "MRVL",
-        "price": 140.54,
-        "as_of": "2026-11-27 close (half-day session, as reported Nov 28)",
-        "source": "SSBCrack News / 24/7 Wall St quote widget"
+        "price": 144.93,
+        "as_of": "2026-11-30 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "REGN",
@@ -368,6 +398,18 @@
         "price": 221.17,
         "as_of": "2026-11-20 official close",
         "source": "financialcontent quote page"
+      },
+      {
+        "ticker": "INTU",
+        "price": 271.94,
+        "as_of": "2026-11-27 close (half-day session)",
+        "source": "massive.com quote page"
+      },
+      {
+        "ticker": "DIS",
+        "price": 127.24,
+        "as_of": "2026-11-27 close (prev close on Nov 30 8:09 AM ET quote)",
+        "source": "massive.com quote page"
       }
     ],
     "symbols": {
@@ -384,7 +426,9 @@
       "DKS": "NYSE:DKS",
       "MRVL": "NASDAQ:MRVL",
       "REGN": "NASDAQ:REGN",
-      "ACN": "NYSE:ACN"
+      "ACN": "NYSE:ACN",
+      "INTU": "NASDAQ:INTU",
+      "DIS": "NYSE:DIS"
     }
   },
   "engine": {
@@ -1336,6 +1380,138 @@
         "two_sided": "Risk of acting: buying after a near-doubling into a structural debate. Risk of waiting: missing a quality re-rating while sentiment is depressed.",
         "action": "WATCH (long-term). Not promoted.",
         "price_used": "221.17 (Nov 20 official close)"
+      },
+      {
+        "ticker": "INTU",
+        "o": 4,
+        "o_unknown": 1,
+        "r": 2,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-12-01",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Q1 FY27 revenue +12%; FY27 guide +8% to +9% (issuer)."
+          },
+          {
+            "v": 1,
+            "e": "Online Services +21% on money and payroll (issuer)."
+          },
+          {
+            "v": 1,
+            "e": "QuickBooks Online Accounting +19%; GBS +15% (issuer)."
+          },
+          {
+            "v": 1,
+            "e": "About 12x FY27 non-GAAP EPS guide at the Nov 27 close (VIG arithmetic)."
+          },
+          {
+            "v": null,
+            "e": "Mailchimp sale closes early 2027; no near-term dated catalyst verified."
+          },
+          {
+            "v": 0,
+            "e": "Near the 52-week low with no base; liquid."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Cash and investments $5.3B vs debt $6.9B; operating cash flow $1.06B in Q1 (issuer)."
+          },
+          {
+            "v": null,
+            "e": "TurboTax +1% raises execution questions; not assessed."
+          },
+          {
+            "v": 0,
+            "e": "De-rated multiple; limited valuation downside."
+          },
+          {
+            "v": 1,
+            "e": "About 60% drawdown from the 52-week high."
+          },
+          {
+            "v": null,
+            "e": "Tax-filing regulation not assessed."
+          },
+          {
+            "v": 1,
+            "e": "AI disruption of tax and bookkeeping software is unresolved."
+          }
+        ],
+        "catalyst": "Confirmed: Q1 FY27 results and Mailchimp sale to Bending Spoons announced Nov 19 (issuer 8-K). Expected: sale close early 2027, proceeds to buybacks.",
+        "two_sided": "Risk of acting: catching a falling stock while the AI debate is open. Risk of waiting: missing a re-rating of a business still growing double digits at about 12x earnings.",
+        "action": "PROMOTE FOR CEO REVIEW (long-term).",
+        "price_used": "271.94 (Nov 27 close)"
+      },
+      {
+        "ticker": "DIS",
+        "o": 4,
+        "o_unknown": 1,
+        "r": 1,
+        "r_unknown": 3,
+        "complete": false,
+        "as_of": "2026-12-01",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "FY26 revenue +8%, adjusted EPS +18%; FY27 double-digit EPS growth guided (reported)."
+          },
+          {
+            "v": null,
+            "e": "Streaming subscriber growth not verified."
+          },
+          {
+            "v": 1,
+            "e": "Franchise IP; streaming operating income more than doubled to $824M (reported)."
+          },
+          {
+            "v": 1,
+            "e": "About 15x forward earnings (reported)."
+          },
+          {
+            "v": 1,
+            "e": "52-week high Nov 30; Needham and Raymond James raised targets (reported)."
+          },
+          {
+            "v": 0,
+            "e": "Extended after a 15% three-month run; no pullback yet."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": null,
+            "e": "Debt not assessed."
+          },
+          {
+            "v": null,
+            "e": "Leadership transition and cost program not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Below market multiple."
+          },
+          {
+            "v": 0,
+            "e": "Mega-cap, liquid."
+          },
+          {
+            "v": null,
+            "e": "Not assessed."
+          },
+          {
+            "v": 1,
+            "e": "Weak holiday box office reported; linear TV decline."
+          }
+        ],
+        "catalyst": "Reported: fiscal Q4 beat and FY27 outlook (Nov 2026); $9B buyback plan; dividend raised 33%.",
+        "two_sided": "Risk of acting: buying a breakout at the top of a 3-month run. Risk of waiting: a multi-year base breakout can run before it retests.",
+        "action": "WATCH (long-term). Not promoted.",
+        "price_used": "127.24 (Nov 27 close)"
       }
     ]
   },
@@ -1576,6 +1752,11 @@
             "date": "2026-11-27",
             "price": 254.12,
             "src": "half-day"
+          },
+          {
+            "date": "2026-11-30",
+            "price": 258.74,
+            "src": "close"
           }
         ]
       },
@@ -1591,6 +1772,11 @@
             "date": "2026-11-27",
             "price": 149.52,
             "src": "half-day"
+          },
+          {
+            "date": "2026-11-30",
+            "price": 152.55,
+            "src": "close"
           }
         ]
       },
@@ -1611,6 +1797,11 @@
             "date": "2026-11-27",
             "price": 6.65,
             "src": "half-day"
+          },
+          {
+            "date": "2026-11-30",
+            "price": 8.06,
+            "src": "intraday"
           }
         ]
       },
@@ -1651,6 +1842,11 @@
             "date": "2026-11-27",
             "price": 180.28,
             "src": "half-day"
+          },
+          {
+            "date": "2026-11-30",
+            "price": 181.25,
+            "src": "close"
           }
         ]
       },
@@ -1787,6 +1983,11 @@
             "date": "2026-11-27",
             "price": 140.54,
             "src": "close"
+          },
+          {
+            "date": "2026-11-30",
+            "price": 144.93,
+            "src": "close"
           }
         ]
       },
@@ -1816,6 +2017,36 @@
           {
             "date": "2026-11-20",
             "price": 221.17,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "INTU",
+        "name": "Intuit",
+        "group": "candidate",
+        "since": "2026-12-01",
+        "since_price": 271.94,
+        "since_label": "Discovered Dec 1 (Nov 27 close, latest timestamped quote)",
+        "marks": [
+          {
+            "date": "2026-11-27",
+            "price": 271.94,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "DIS",
+        "name": "Walt Disney",
+        "group": "candidate",
+        "since": "2026-12-01",
+        "since_price": 127.24,
+        "since_label": "Discovered Dec 1 (Nov 27 close)",
+        "marks": [
+          {
+            "date": "2026-11-27",
+            "price": 127.24,
             "src": "close"
           }
         ]
@@ -2017,6 +2248,27 @@
         "ticker": null,
         "title": "Monthly review: IMP-001 to IMP-004 approved and planned; seven new proposals",
         "detail": "Dual-force and catalyst pilots, hybrid activation test and numeric case IDs planned. New for your decision: IMP-009 to IMP-015 on the Firm Improvement tab."
+      },
+      {
+        "date": "2026-12-01",
+        "type": "tracking",
+        "ticker": "INTU",
+        "title": "VIG proposes INTU for CEO review",
+        "detail": "Software franchise down about 60% from its high, still growing 12% with an FY27 EPS guide near 12x earnings."
+      },
+      {
+        "date": "2026-12-01",
+        "type": "tracking",
+        "ticker": "DIS",
+        "title": "VIG adds DIS to watch",
+        "detail": "Broke out to a 52-week high after a fiscal Q4 beat; watch for a base rather than chase."
+      },
+      {
+        "date": "2026-11-30",
+        "type": "price",
+        "ticker": "AGLT",
+        "title": "AGLT rebounds about 21% intraday",
+        "detail": "Nov 30 11:16 AM ET quote $8.06 vs $6.65 Nov 27 close. Still well below the $11.51 Nov 5 mark."
       }
     ],
     "accuracy": {
@@ -2223,6 +2475,32 @@
           "o": 2,
           "r": 2,
           "note": "No timestamped Nov 27 quote; resolves from the first mark on or after Nov 30."
+        },
+        {
+          "id": "VIG-015",
+          "source": "VIG",
+          "ticker": "INTU",
+          "date": "2026-12-01",
+          "call": "Bullish (engine O4 / R2)",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 271.94,
+          "o": 4,
+          "r": 2,
+          "note": "Start price is the Nov 27 close."
+        },
+        {
+          "id": "VIG-016",
+          "source": "VIG",
+          "ticker": "DIS",
+          "date": "2026-12-01",
+          "call": "Bullish (engine O4 / R1)",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 127.24,
+          "o": 4,
+          "r": 1,
+          "note": "Start price is the Nov 27 close."
         }
       ]
     },
@@ -2235,6 +2513,11 @@
           "date": "2026-11-27",
           "price": 728.32,
           "src": "close"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 734.64,
+          "src": "intraday"
         }
       ]
     }
