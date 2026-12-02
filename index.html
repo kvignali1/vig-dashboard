@@ -238,11 +238,36 @@ details.why { margin-top: 10px; } details.why summary { cursor: pointer; font-si
 .stack > * + * { margin-top: 14px; }
 .sub { font-size: 12px; color: var(--text-3); }
 #tip { position: fixed; pointer-events: none; z-index: 10; background: var(--text); color: var(--bg); font-size: 12px; padding: 6px 8px; border-radius: 6px; max-width: 260px; opacity: 0; transition: opacity .1s; }
+.queue { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin: 4px 0 18px; }
+.qi { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 12px; }
+.qi .qn { font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+.qi .qt { font-weight: 700; margin-top: 2px; }
+.qi .qd { font-size: 12.5px; color: var(--text-2); margin-top: 2px; }
+.due { font-weight: 600; }
+.due.soon { color: var(--warn); }
+.due.late { color: var(--res); }
+.mix { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; }
+.mixbar { display: flex; height: 12px; border-radius: 6px; overflow: hidden; gap: 2px; margin: 8px 0; }
+.mixbar i { display: block; height: 100%; }
+.mixkey { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--text-2); }
+.mixkey span { display: inline-flex; align-items: center; gap: 6px; }
+.mixkey i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.flag { font-size: 13px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--warn-bg); color: var(--warn); }
+.flag.ok { background: var(--good-bg); color: var(--good); }
+.conds { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; font-size: 13px; }
+.conds div { background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
+.conds b { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); font-weight: 600; }
+.wk { margin-bottom: 18px; }
+.wk h3 { font-size: 13px; margin: 0 0 6px; color: var(--text-2); font-weight: 650; }
+.ctype { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-3); }
+.amend { font-size: 13px; margin-top: 10px; }
+.amend .was { color: var(--text-3); text-decoration: line-through; text-decoration-color: var(--hatch); }
+.amend .now { margin-top: 4px; }
 footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
 .error { padding: 16px; border-radius: 12px; background: var(--warn-bg); color: var(--warn); }
 @media (max-width: 640px) {
   .grid { grid-template-columns: 1fr; }
-  .two, .bb { grid-template-columns: 1fr; }
+  .two, .bb, .conds { grid-template-columns: 1fr; }
   .meter-row { grid-template-columns: 82px 1fr 56px; }
   .dv .big { font-size: 26px; }
 }
@@ -266,6 +291,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
   <nav role="tablist" aria-label="Dashboard sections">
     <a href="#cases" role="tab" data-tab="cases">Case trackers</a>
     <a href="#opportunities" role="tab" data-tab="opportunities">New opportunities</a>
+    <a href="#catalysts" role="tab" data-tab="catalysts">Catalysts</a>
     <a href="#prices" role="tab" data-tab="prices">Stock prices</a>
     <a href="#engine" role="tab" data-tab="engine">Dual Decision Engine</a>
     <a href="#improvement" role="tab" data-tab="improvement">Firm Improvement</a>
@@ -301,6 +327,46 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     return 'pending';
   };
   const pill = (s) => `<span class="pill ${pillClass(s)}">${esc(s || 'PENDING')}</span>`;
+  const todayIso = () => { const t = new Date(); return new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  // IMP-005: one decision vocabulary
+  const VOCAB_CLS = { BUY: 'watch', SELL: 'monitor', HOLD: 'hold', WATCH: 'watch', MORE_EVIDENCE: 'monitor' };
+  function vocabLabel(key) { const v = ((DATA.meta.vocabulary || {}).terms || []).find(x => x.key === key); return v ? v.label : null; }
+  function dispPill(c) {
+    const l = vocabLabel(c.disposition);
+    if (!l) return pill(c.suggestion);
+    const v = DATA.meta.vocabulary.terms.find(x => x.key === c.disposition);
+    return `<span class="pill ${VOCAB_CLS[c.disposition] || 'pending'}" data-tip="${esc(v.meaning)}">${esc(l.toUpperCase())}</span>`;
+  }
+  // IMP-013: decide-by dates
+  function undecided(o) { return !!o.decide_by && /^AWAITING CEO|^RESEARCH/i.test(o.status || ''); }
+  function dueInfo(iso) {
+    const n = Math.round((Date.parse(iso) - Date.parse(todayIso())) / 86400000);
+    if (n < 0) return { n, cls: 'late', txt: `Expired ${fmtDate(iso)} (no decision)` };
+    if (n === 0) return { n, cls: 'soon', txt: 'Decide today' };
+    return { n, cls: n <= 3 ? 'soon' : '', txt: `Decide by ${fmtDate(iso)} (${n} day${n === 1 ? '' : 's'})` };
+  }
+  // IMP-015: theme mix
+  const THEME_COLORS = ['#3b6fd4', '#0e8a43', '#d68a1a', '#8a5cd6', '#c2410c', '#0f8b8d', '#9f1239', '#6b7280'];
+  function activeTickers() {
+    const t = DATA.cases.map(c => c.ticker);
+    DATA.opportunities.forEach(o => { if (!/PROMOTED|PASS|REJECT/i.test(o.status || '') && !(o.decide_by && dueInfo(o.decide_by).n < 0 && undecided(o))) t.push(o.ticker); });
+    return [...new Set(t)];
+  }
+  function themeMix() {
+    const th = DATA.themes; if (!th) return '';
+    const list = activeTickers(), counts = {};
+    list.forEach(t => { const k = th.tags[t] || 'Untagged'; (counts[k] = counts[k] || []).push(t); });
+    const rows = Object.entries(counts).sort((a, b) => b[1].length - a[1].length);
+    const col = {}; rows.forEach(([k], i) => col[k] = k === 'Untagged' ? 'var(--hatch)' : THEME_COLORS[i % THEME_COLORS.length]);
+    const top = rows[0], share = top ? top[1].length / list.length * 100 : 0;
+    const flag = share > th.threshold_pct
+      ? `<div class="flag"><b>Concentrated:</b> ${esc(top[0])} drives ${top[1].length} of ${list.length} active ideas (${Math.round(share)}%). Discovery looks first at ${esc(th.under_covered.join(', '))}, without forcing picks.</div>`
+      : `<div class="flag ok">No single driver is above ${th.threshold_pct}%. Largest: ${esc(top ? top[0] : 'none')}, ${top ? top[1].length : 0} of ${list.length} (${Math.round(share)}%).</div>`;
+    return `<div class="mix"><div class="label" style="margin-top:0">Theme mix of active ideas</div>
+      <div class="mixbar" role="img" aria-label="Theme mix">${rows.map(([k, v]) => `<i style="flex:${v.length};background:${col[k]}" data-tip="${esc(k)}: ${esc(v.join(', '))}"></i>`).join('')}</div>
+      <div class="mixkey">${rows.map(([k, v]) => `<span><i style="background:${col[k]}"></i>${esc(k)} ${v.length} <span class="muted">(${esc(v.join(', '))})</span></span>`).join('')}</div>${flag}
+      <div class="sub" style="margin-top:6px">Cases plus undecided candidates and watch names. ${esc(th.note)}</div></div>`;
+  }
 
   let DATA = null;
   const rendered = {};
@@ -335,10 +401,12 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
       <article class="card">
         <div class="card-head">
           <div><div class="tk">${esc(c.ticker)}</div><div class="nm">${esc(c.name)}${c.id ? ' · Case #' + esc(c.id) : ''}</div></div>
-          ${pill(c.suggestion)}
+          ${dispPill(c)}
         </div>
-        <div class="meta">${esc(c.horizon)} · Last review ${fmtDate(c.last_review) || 'pending'}${c.next_review ? ' · Next ' + fmtDate(c.next_review) : ''}</div>
+        <div class="meta">${esc(c.horizon)}${DATA.themes && DATA.themes.tags[c.ticker] ? ' · ' + esc(DATA.themes.tags[c.ticker]) : ''} · Last review ${fmtDate(c.last_review) || 'pending'}${c.next_review ? ' · Next ' + fmtDate(c.next_review) : ''}</div>
+        ${vocabLabel(c.disposition) && c.suggestion && c.suggestion.toUpperCase() !== vocabLabel(c.disposition).toUpperCase() ? `<div class="sub">Working label: ${esc(c.suggestion)}</div>` : ''}
         <div class="detail">${esc(c.suggestion_detail)}</div>
+        ${'graduation' in c || 'exit' in c ? `<div class="conds"><div><b>Graduates when</b>${c.graduation ? esc(c.graduation) : '<span class="muted">Pending, written at next review</span>'}</div><div><b>Case ends when</b>${c.exit ? esc(c.exit) : '<span class="muted">Pending, written at next review</span>'}</div></div>` : ''}
         ${divisions(c.ticker)}
         <div class="summary">${esc(c.summary)}</div>
         ${c.validation_chain ? `<div class="label">Validation chain</div><div class="chain">${c.validation_chain.map(s => `<span class="${esc(s.state)}" ${s.note ? `data-tip="${esc(s.note)}"` : ''}>${esc(s.stage)}</span>`).join('')}</div>` : ''}
@@ -347,7 +415,8 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
         <ul class="watch">${c.watch.map(w => `<li>${esc(w)}</li>`).join('')}</ul>
         ${askBtn('case', c.ticker)}
       </article>`).join('');
-    return `<h2>Case trackers</h2><p class="lede">Current suggestion for each tracked case. Suggestions only; nothing here is an order or a record of any holding.</p><div class="grid">${cards}</div>`;
+    const vocab = DATA.meta.vocabulary ? `<p class="note" style="margin-top:-8px">Every case uses one of five words: ${DATA.meta.vocabulary.terms.map(t => `<b data-tip="${esc(t.meaning)}">${esc(t.label)}</b>`).join(', ')}. Hover a label for its meaning.</p>` : '';
+    return `<h2>Case trackers</h2><p class="lede">Current suggestion for each tracked case. Suggestions only; nothing here is an order or a record of any holding.</p>${vocab}${themeMix()}<div class="grid">${cards}</div>`;
   }
 
   const DECISIONS = [
@@ -410,7 +479,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     if (kind === 'case') {
       const c = DATA.cases.find(x => x.ticker === t);
       return [`VIG question about tracked case ${c.ticker} (${c.name}${c.id ? ', Case #' + c.id : ''}).`,
-        `Dashboard state as of ${DATA.meta.as_of}: suggestion ${c.suggestion}. ${c.suggestion_detail}`,
+        `Dashboard state as of ${DATA.meta.as_of}: disposition ${vocabLabel(c.disposition) || c.suggestion} (${c.suggestion}). ${c.suggestion_detail}`,
         `Summary: ${c.summary}`, `Thesis: ${c.thesis_direction}. Watching: ${c.watch.join('; ')}.`, sc, '',
         'My question: ', '',
         '(Use the latest Case State in Drive as the authoritative record. Advisory only, no trades.)'].join('\n');
@@ -446,9 +515,10 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
       <article class="card">
         <div class="card-head">
           <div><div class="tk">${esc(o.ticker)}</div><div class="nm">${esc(o.name)}${o.exchange ? ' · ' + esc(o.exchange) : ''}</div></div>
-          ${pill(o.status)}
+          ${undecided(o) && dueInfo(o.decide_by).n < 0 ? '<span class="pill pending">EXPIRED (NO DECISION)</span>' : pill(o.status)}
         </div>
-        <div class="meta">${esc(o.record)} · ${esc(o.lane)} · First seen ${fmtDate(o.first_seen)}${o.next ? ' · Follow-up ' + fmtDate(o.next) : ''}</div>
+        <div class="meta">${esc(o.record)} · ${esc(o.lane)}${DATA.themes && DATA.themes.tags[o.ticker] ? ' · ' + esc(DATA.themes.tags[o.ticker]) : ''} · First seen ${fmtDate(o.first_seen)}${o.next ? ' · Follow-up ' + fmtDate(o.next) : ''}</div>
+        ${undecided(o) ? `<div class="due ${dueInfo(o.decide_by).cls}" style="font-size:13px">${dueInfo(o.decide_by).txt}</div>` : ''}
         <div class="detail"><b>Proposed:</b> ${esc(o.proposed)}</div>
         ${o.thesis ? divisions(o.ticker) : ''}
         ${o.thesis ? `<div class="summary">${esc(o.thesis)}</div>` : ''}
@@ -458,8 +528,22 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
         ${o.thesis ? askBtn('opp', o.ticker) : ''}
       </article>`).join('');
     return `<h2>New opportunities</h2><p class="lede">Candidates from the daily Opportunity Discovery Ledger. Discovery is research, not an entry signal; the CEO decides every promotion.</p>
+      ${queueBlock()}
       <div class="note" style="margin-top:-6px">Decision buttons open a prefilled issue in the private VIG vault. Submit it there to record your decision; it only works when you're signed in to GitHub with access to the vault.</div>
       <div class="grid">${cards}</div>`;
+  }
+
+  function queueBlock() {
+    const lc = DATA.lifecycle; if (!lc) return '';
+    const promote = (o) => /PROMOTE/i.test(o.proposed || '') ? 0 : 1;
+    const open = DATA.opportunities.filter(o => undecided(o) && dueInfo(o.decide_by).n >= 0)
+      .sort((a, b) => a.decide_by.localeCompare(b.decide_by) || promote(a) - promote(b));
+    const q = open.slice(0, lc.queue_max || 3);
+    const expired = DATA.opportunities.filter(o => undecided(o) && dueInfo(o.decide_by).n < 0);
+    const items = q.map((o, i) => { const d = dueInfo(o.decide_by); return `<div class="qi"><div class="qn">Decision ${i + 1} of ${q.length}</div><div class="qt">${esc(o.ticker)} <span class="muted" style="font-weight:400">${esc(o.name)}</span></div><div class="qd">${esc(o.proposed)}</div><div class="qd due ${d.cls}">${d.txt}</div></div>`; }).join('');
+    return `<div class="label" style="margin:0 0 6px">Your decision queue</div>
+      ${q.length ? `<div class="queue">${items}</div>` : '<p class="note">No decisions waiting.</p>'}
+      <p class="note" style="margin-top:-8px">${open.length > q.length ? `${open.length - q.length} more waiting after these. ` : ''}${expired.length ? `Expired without a decision: ${expired.map(o => esc(o.ticker)).join(', ')} (still measured on the Timeline). ` : ''}${esc(lc.note)} A decision you already submitted shows here until the next daily run applies it.</p>`;
   }
 
   function renderPrices() {
@@ -468,10 +552,56 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     const quotes = order.map(t => `<div class="quote"><div class="qh"><span>${esc(t)}</span><a href="https://www.tradingview.com/symbols/${esc(p.symbols[t].replace(':','-'))}/" target="_blank" rel="noopener" style="color:inherit">open quote ↗</a></div><div class="tv" data-symbol="${esc(p.symbols[t])}"></div><button type="button" class="askbtn chartbtn" data-chart="${esc(p.symbols[t])}" data-t="${esc(t)}"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 7"/></svg>Price chart</button></div>`).join('');
     const rows = p.snapshot.map(s => `<tr><td><b>${esc(s.ticker)}</b></td><td class="num">${s.price == null ? '<span class="pill pending">PENDING</span>' : '$' + s.price.toFixed(2)}</td><td>${esc(s.as_of || '—')}</td><td class="muted">${esc(s.source || 'No recorded quote')}</td></tr>`).join('');
     return `<h2>Stock prices</h2><p class="lede">Live delayed quotes load in your browser from TradingView. Use Price chart on any quote for a daily line chart (12 months by default; switch ranges at the bottom). Below them are the dated prices VIG recorded in its research, which are history, not current.</p>
+      ${freshnessBlock()}
       <div class="quotes" id="quotes">${quotes}</div>
       <div class="label" style="margin-bottom:6px">Research snapshot</div>
       <div class="tablewrap"><table><thead><tr><th>Ticker</th><th>Price</th><th>As of</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="note">${esc(p.note)}</p>`;
+  }
+
+  const HOLIDAYS = ['2026-11-26', '2026-12-25', '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24'];
+  function lastSession(beforeIso) {
+    const t = new Date(beforeIso + 'T00:00:00Z');
+    do { t.setUTCDate(t.getUTCDate() - 1); } while (t.getUTCDay() === 0 || t.getUTCDay() === 6 || HOLIDAYS.includes(t.toISOString().slice(0, 10)));
+    return t.toISOString().slice(0, 10);
+  }
+  function freshnessBlock() {
+    const bb = DATA.prices.backbone, tl = DATA.timeline; if (!bb || !tl) return '';
+    const want = lastSession(todayIso());
+    const rows = tl.tracked.map(t => ({ t: t.ticker, g: t.group, m: (t.marks || []).filter(m => m.price != null).slice(-1)[0] }))
+      .concat([{ t: 'SPY', g: 'benchmark', m: (tl.benchmark.marks || []).slice(-1)[0] }]);
+    const fresh = rows.filter(r => r.m && r.m.date >= want);
+    const share = rows.length ? fresh.length / rows.length * 100 : 0;
+    const ok = share >= bb.target_pct;
+    const stale = rows.filter(r => !(r.m && r.m.date >= want)).sort((a, b) => ((a.m || {}).date || '').localeCompare((b.m || {}).date || ''));
+    return `<div class="accrow" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="acc"><div class="al">Fresh closes</div><div class="ab ${ok ? 'up' : 'down'}">${Math.round(share)}%</div><div class="as">${fresh.length} of ${rows.length} stocks (incl. SPY) have a mark for the last completed session, ${fmtDate(want)}. Target ${bb.target_pct}%.</div></div>
+      <div class="acc"><div class="al">Price data backbone pilot</div><div class="as" style="font-size:13.5px;margin-top:8px">${fmtDate(bb.pilot_start)} to ${fmtDate(bb.pilot_end)}. Source: ${bb.data_source ? esc(bb.data_source) : '<span class="muted">recorded by the first pilot run</span>'}.</div><div class="as">${esc(bb.note)}</div></div>
+    </div>
+    ${stale.length ? `<details class="why" style="margin:-6px 0 18px"><summary>${stale.length} stock${stale.length === 1 ? '' : 's'} missing the ${fmtDate(want)} close</summary><div class="tablewrap" style="margin-top:8px"><table><thead><tr><th>Ticker</th><th>Group</th><th>Latest mark</th><th>Trading days behind</th></tr></thead><tbody>${stale.map(r => { let n = 0, d = want; if (r.m) { while (d > r.m.date && n < 60) { d = lastSession(d); n++; } } return `<tr><td><b>${esc(r.t)}</b></td><td>${esc(r.g)}</td><td>${r.m ? fmtDate(r.m.date) + ' (' + esc(r.m.src) + ')' : 'None'}</td><td class="num">${r.m ? n : '—'}</td></tr>`; }).join('')}</tbody></table></div></details>` : ''}`;
+  }
+
+  // IMP-014: forward catalyst calendar
+  function renderCatalysts() {
+    const c = DATA.catalysts || { events: [], window_days: 42 };
+    const today = todayIso(), end = addDays(today, c.window_days || 42), from = addDays(today, -7);
+    const items = (c.events || []).map(e => ({ date: e.date, ticker: e.ticker, kind: e.type, title: e.title, detail: e.watch_for, src: e.source, state: e.state }));
+    DATA.cases.forEach(x => { if (x.next_review) items.push({ date: x.next_review, ticker: x.ticker, kind: 'case review', title: 'Scheduled case review', detail: x.suggestion_detail, src: 'Case tracker' }); });
+    DATA.opportunities.forEach(o => {
+      if (o.next && o.record && !/PROMOTED/i.test(o.status || '')) items.push({ date: o.next, ticker: o.ticker, kind: 'follow-up', title: 'Discovery follow-up', detail: o.proposed, src: o.record });
+      if (undecided(o)) items.push({ date: o.decide_by, ticker: o.ticker, kind: 'decide-by', title: 'Your decision is due', detail: o.proposed, src: 'Decision queue (IMP-013)' });
+    });
+    const inWin = items.filter(i => i.date >= from && i.date <= end).sort((a, b) => a.date.localeCompare(b.date) || a.ticker.localeCompare(b.ticker));
+    const weekOf = (iso) => { const t = new Date(iso + 'T00:00:00Z'); const dow = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - dow); return t.toISOString().slice(0, 10); };
+    const groups = {}; inWin.forEach(i => { const k = i.date < today ? 'past' : weekOf(i.date); (groups[k] = groups[k] || []).push(i); });
+    const keys = Object.keys(groups).sort((a, b) => a === 'past' ? -1 : b === 'past' ? 1 : a.localeCompare(b));
+    const row = (i) => `<tr><td class="num">${fmtDate(i.date)}</td><td><b>${esc(i.ticker)}</b></td><td><span class="ctype">${esc(i.kind)}</span>${i.state ? ` <span class="pill pending" style="font-size:10.5px">${esc(i.state)}</span>` : ''}<div>${esc(i.title)}</div>${i.detail ? `<div class="sub">${esc(i.detail)}</div>` : ''}</td><td class="muted">${esc(i.src || '')}</td></tr>`;
+    const tables = keys.map(k => `<div class="wk"><h3>${k === 'past' ? 'Last 7 days' : 'Week of ' + fmtDate(k)}</h3><div class="tablewrap"><table><thead><tr><th>Date</th><th>Stock</th><th>Event</th><th>Source</th></tr></thead><tbody>${groups[k].map(row).join('')}</tbody></table></div></div>`).join('');
+    const nCat = (c.events || []).filter(e => e.date >= today && e.date <= end).length;
+    return `<h2>Catalyst calendar</h2><p class="lede">The next six weeks of confirmed company events for every case, watch name and candidate, plus VIG's own review and decide-by dates, so setups are flagged before the move rather than after.</p>
+      ${nCat ? '' : '<div class="note" style="margin-top:-6px"><b>No confirmed company events recorded for the next six weeks yet.</b> The daily run fills this list each Monday with confirmed dates and sources. Nothing is estimated.</div>'}
+      ${tables || '<p class="note">Nothing in the window.</p>'}
+      <p class="note">${esc(c.note || '')} Event states follow the catalyst pilot: ${esc((c.states || []).join(', '))}. Watch-worthy is not entry-worthy.</p>`;
   }
 
   function openChart(symbol, ticker) {
@@ -614,7 +744,9 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     const d = DATA.demitri;
     const tracked = d.tracked.map(t => `<tr><td><span class="prio">${esc(t.priority)}</span></td><td><b>${esc(t.title)}</b><div class="sub">${esc(t.detail)}</div></td><td>${pill(t.status)}</td><td class="muted">${esc(t.source)}</td></tr>`).join('');
     const proposed = d.proposed.map(t => `<article class="card"><div class="card-head"><b>${esc(t.title)}</b></div><div class="meta">${pill(t.status)} · ${esc(t.id || '')}${t.category ? ' · ' + esc(t.category) : ''} · ${fmtDate(t.date)}</div><div class="summary">${esc(t.detail)}</div>${impDecisionBlock(t)}</article>`).join('');
-    const gates = d.gates.map(g => `<div class="gate"><span class="n ${esc(g.state)}">${g.n}</span><span>${esc(g.text)}<div class="sub">${g.state === 'met' ? 'Met' : g.state === 'in_progress' ? 'In progress' : 'Open'}</div></span></div>`).join('');
+    const gates = d.gates.map(g => `<div class="gate"><span class="n ${esc(g.state)}">${g.n}</span><span>${esc(g.text)}<div class="sub">${g.state === 'met' ? 'Met' : g.state === 'in_progress' ? 'In progress' : 'Open'}${g.note ? ' · ' + esc(g.note) : ''}</div></span></div>`).join('');
+    const con = d.constitution ? `<div class="card"><h2>Approved constitutional text</h2><div class="meta" style="margin-bottom:0">${pill(d.constitution.status)}</div>${d.constitution.items.map(i => `<div class="amend"><b>${esc(i.name)}</b><div class="was">Current: ${esc(i.current)}</div><div class="now">${esc(i.approved)}</div></div>`).join('')}<p class="note" style="margin-bottom:0">${esc(d.constitution.note)}</p></div>` : '';
+    const voc = DATA.meta.vocabulary ? `<div class="card"><h2>Decision vocabulary</h2><ul class="rules">${DATA.meta.vocabulary.terms.map(t => `<li><b>${esc(t.label)}:</b> ${esc(t.meaning)}</li>`).join('')}</ul><p class="note" style="margin-bottom:0">${esc(DATA.meta.vocabulary.note)}</p></div>` : '';
     return `<h2>Firm Improvement</h2><p class="lede">${esc(d.summary)}</p>
       <div class="stack">
         <div><div class="label" style="margin-bottom:6px">Tracked improvements</div>
@@ -625,6 +757,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
           <div class="card"><h2>Deferred</h2><ul class="watch">${d.deferred.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
             <h2 style="margin-top:14px">Rejected</h2><ul class="watch">${d.rejected.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
         </div>
+        ${con || voc ? `<div class="two">${con}${voc}</div>` : ''}
       </div>`;
   }
 
@@ -719,8 +852,10 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     const a = tl.accuracy; if (!a) return '';
     const preds = a.predictions || [];
     const lbl = { open: 'Open', right: 'Right', wrong: 'Wrong', flat: 'No edge' };
-    const rows = preds.map(p => { const r = resolveCall(p, tl); return `<tr><td><b>${esc(p.ticker)}</b></td><td>${esc(p.source === 'CEO' ? 'You' : 'VIG')}</td><td>${esc(p.call)}</td><td>${fmtDate(p.date)}</td><td>${fmtDate(r.due)}</td><td class="num">${r.rel != null ? fmtPct(r.rel) + ' vs SPY' : '—'}</td><td><span class="pill ${r.state === 'right' ? 'hold' : r.state === 'wrong' ? 'monitor' : 'pending'}">${lbl[r.state]}</span></td></tr>`; }).join('');
-    return `<div class="accrow">${scoreTile('VIG accuracy', preds.filter(p => p.source !== 'CEO'), tl)}${scoreTile('Your decisions', preds.filter(p => p.source === 'CEO'), tl)}</div>
+    const basis = (p) => p.source === 'CEO' ? 'Decision' : `${p.basis === 'explicit' ? 'Explicit call' : 'From O vs R'} · ${p.complete === true ? 'complete' : 'incomplete'}`;
+    const rows = preds.map(p => { const r = resolveCall(p, tl); return `<tr><td><b>${esc(p.ticker)}</b></td><td>${esc(p.source === 'CEO' ? 'You' : 'VIG')}</td><td>${esc(p.call)}<div class="sub">${esc(basis(p))}</div></td><td>${fmtDate(p.date)}</td><td>${fmtDate(r.due)}</td><td class="num">${r.rel != null ? fmtPct(r.rel) + ' vs SPY' : '—'}</td><td><span class="pill ${r.state === 'right' ? 'hold' : r.state === 'wrong' ? 'monitor' : 'pending'}">${lbl[r.state]}</span></td></tr>`; }).join('');
+    const vig = preds.filter(p => p.source !== 'CEO');
+    return `<div class="accrow">${scoreTile('VIG accuracy, complete scores', vig.filter(p => p.complete === true), tl)}${scoreTile('VIG accuracy, incomplete scores', vig.filter(p => p.complete !== true), tl)}${scoreTile('Your decisions', preds.filter(p => p.source === 'CEO'), tl)}</div>
       <details class="why" style="margin:-6px 0 18px"><summary>How the score works and every call being scored</summary>
         <ul class="rules" style="margin-top:8px">${(a.method || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
         <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th>Stock</th><th>Who</th><th>Call</th><th>Made</th><th>Checked</th><th>Result</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -742,7 +877,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
   document.addEventListener('click', (e) => { const c = e.target.closest('[data-tlf]'); if (c) { TL.filter = c.dataset.tlf; refreshTimeline(); } });
   document.addEventListener('change', (e) => { if (e.target.id === 'tlticker') { TL.ticker = e.target.value; refreshTimeline(); } });
 
-  const renderers = { cases: renderCases, opportunities: renderOpps, prices: renderPrices, engine: renderEngine, improvement: renderDemitri, timeline: renderTimeline };
+  const renderers = { cases: renderCases, opportunities: renderOpps, catalysts: renderCatalysts, prices: renderPrices, engine: renderEngine, improvement: renderDemitri, timeline: renderTimeline };
 
   function show(tab) {
     if (tab === 'demitri') tab = 'improvement';
