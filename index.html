@@ -296,6 +296,7 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
     <a href="#engine" role="tab" data-tab="engine">Dual Decision Engine</a>
     <a href="#improvement" role="tab" data-tab="improvement">Firm Improvement</a>
     <a href="#timeline" role="tab" data-tab="timeline">Timeline</a>
+    <a href="#paper" role="tab" data-tab="paper">Paper trading</a>
   </nav>
 
   <main id="app"><p class="muted">Loading…</p></main>
@@ -877,7 +878,63 @@ footer { margin-top: 32px; font-size: 12px; color: var(--text-3); }
   document.addEventListener('click', (e) => { const c = e.target.closest('[data-tlf]'); if (c) { TL.filter = c.dataset.tlf; refreshTimeline(); } });
   document.addEventListener('change', (e) => { if (e.target.id === 'tlticker') { TL.ticker = e.target.value; refreshTimeline(); } });
 
-  const renderers = { cases: renderCases, opportunities: renderOpps, catalysts: renderCatalysts, prices: renderPrices, engine: renderEngine, improvement: renderDemitri, timeline: renderTimeline };
+  // VIG-PT-001: paper trading trial
+  function lastMark(ticker) {
+    const tl = DATA.timeline || {};
+    const src = ticker === 'SPY' ? (tl.benchmark || {}) : (tl.tracked || []).find(t => t.ticker === ticker) || {};
+    return (src.marks || []).filter(m => m.price != null).slice(-1)[0] || null;
+  }
+  function markOn(marks, iso) { return (marks || []).filter(m => m.price != null && m.date <= iso).slice(-1)[0] || null; }
+  function fillUrl(t) {
+    const cfg = DATA.meta.decisions || {}; if (!cfg.repo) return '';
+    const enc = encodeURIComponent, side = t.status === 'OPEN' && t.exit_ticket ? 'SELL' : t.side || 'BUY';
+    const body = 'Simulator fill for the VIG paper trading trial.\n\n```vig-paper-fill\ntrade: ' + t.id + '\nticker: ' + t.ticker + '\nside: ' + side + '\nshares: \nprice: \ndate: ' + todayIso() + '\n```\n';
+    return `https://github.com/${cfg.repo}/issues/new?title=${enc('Paper fill: ' + side + ' ' + t.ticker + ' (' + t.id + ')')}&body=${enc(body)}`;
+  }
+  function renderPaper() {
+    const p = DATA.paper;
+    if (!p) return '<h2>Paper trading</h2><p class="muted">No paper trading trial is recorded.</p>';
+    const trades = p.trades || [], spy = (DATA.timeline.benchmark || {}).marks || [];
+    const ret = (t) => {
+      if (t.entry_price == null) return null;
+      const endP = t.status === 'CLOSED' ? t.exit_price : (lastMark(t.ticker) || {}).price;
+      if (endP == null) return null;
+      const endD = t.status === 'CLOSED' ? t.exit_date : (lastMark(t.ticker) || {}).date;
+      const s0 = markOn(spy, t.entry_date), s1 = markOn(spy, endD);
+      return { pct: (endP / t.entry_price - 1) * 100, spy: s0 && s1 ? (s1.price / s0.price - 1) * 100 : null, endP, endD };
+    };
+    const filled = trades.filter(t => t.status === 'OPEN' || t.status === 'CLOSED');
+    const rs = filled.map(ret).filter(Boolean);
+    const avg = rs.length ? rs.reduce((a, r) => a + r.pct, 0) / rs.length : null;
+    const rel = rs.filter(r => r.spy != null);
+    const avgRel = rel.length ? rel.reduce((a, r) => a + r.pct - r.spy, 0) / rel.length : null;
+    const closed = trades.filter(t => t.status === 'CLOSED'), wins = closed.filter(t => t.exit_price > t.entry_price).length;
+    const daysLeft = Math.round((Date.parse(p.review) - Date.parse(todayIso())) / 86400000);
+    const stCls = { TICKET: 'watch', OPEN: 'hold', CLOSED: 'pending', 'NOT FILLED': 'pending', CANCELLED: 'pending' };
+    const row = (t) => {
+      const r = ret(t), btn = (t.status === 'TICKET' || (t.status === 'OPEN' && t.exit_ticket)) && fillUrl(t)
+        ? `<div style="margin-top:6px"><a class="askbtn" href="${esc(fillUrl(t))}" target="_blank" rel="noopener">Report simulator fill</a></div>` : '';
+      const entry = t.entry_price != null ? `$${t.entry_price.toFixed(2)}<div class="sub">${fmtDate(t.entry_date)}${t.sim_entry != null ? ' · sim $' + t.sim_entry.toFixed(2) : ''}</div>` : '<span class="muted">—</span>';
+      const exit = t.exit_price != null ? `$${t.exit_price.toFixed(2)}<div class="sub">${fmtDate(t.exit_date)} · ${esc(t.exit_reason || '')}</div>` : (t.exit_ticket ? `<span class="pill monitor">SELL TICKET</span><div class="sub">${esc(t.exit_ticket)}</div>` : `<span class="muted">Stop $${t.stop != null ? t.stop.toFixed(2) : '—'}</span>`);
+      return `<tr><td><b>${esc(t.ticker)}</b><div class="sub">${esc(t.id)}${t.case_id ? ' · case #' + esc(t.case_id) : ''}</div></td><td><span class="pill ${stCls[t.status] || 'pending'}">${esc(t.status)}</span><div class="sub">${esc(t.order || '')}</div></td><td>${fmtDate(t.signal_date)}<div class="sub">${esc(t.signal || '')}</div>${btn}</td><td class="num">${entry}</td><td class="num">${exit}</td><td class="num">${r ? `<b style="color:var(${r.pct >= 0 ? '--opp' : '--res'})">${fmtPct(r.pct)}</b><div class="sub">${r.spy != null ? 'SPY ' + fmtPct(r.spy) : ''}${t.status === 'OPEN' ? ' · to ' + fmtDate(r.endD) : ''}</div>` : '—'}</td></tr>`;
+    };
+    const statusTxt = p.status === 'SETUP' ? 'Setting up' : p.status === 'ACTIVE' ? 'Active' : p.status;
+    return `<h2>Paper trading</h2><p class="lede">A simulated trial of VIG's entry and exit rules for tracked cases, from ${fmtDate(p.start)} to the go-live review on ${fmtDate(p.review)}. ${esc(p.authorized)}</p>
+      <div class="accrow">
+        <div class="acc"><div class="al">Trial</div><div class="ab ${p.status === 'ACTIVE' ? 'up' : 'na'}" style="font-size:28px">${esc(statusTxt)}</div><div class="as">${esc(p.simulator)}. ${daysLeft >= 0 ? daysLeft + ' days to the go-live review.' : 'Review date passed.'}</div></div>
+        <div class="acc"><div class="al">Trades</div><div class="ab ${filled.length ? '' : 'na'}">${filled.length}</div><div class="as">${trades.filter(t => t.status === 'OPEN').length} open, ${closed.length} closed${closed.length ? ` (${wins} gained)` : ''}, ${trades.filter(t => t.status === 'TICKET').length} ticket${trades.filter(t => t.status === 'TICKET').length === 1 ? '' : 's'} waiting.</div></div>
+        <div class="acc"><div class="al">Average trade vs SPY</div><div class="ab ${avgRel == null ? 'na' : avgRel >= 0 ? 'up' : 'down'}">${avgRel == null ? '—' : fmtPct(avgRel)}</div><div class="as">${avg == null ? 'No filled trades yet.' : `Average trade ${fmtPct(avg)}; SPY over the same days ${fmtPct(avg - avgRel)}. Price only.`}</div></div>
+      </div>
+      <div class="label" style="margin-bottom:6px">Trades</div>
+      ${trades.length ? `<div class="tablewrap"><table><thead><tr><th>Stock</th><th>Status</th><th>Signal</th><th>Entry</th><th>Exit / stop</th><th>Return</th></tr></thead><tbody>${trades.slice().reverse().map(row).join('')}</tbody></table></div>` : '<p class="muted">No tickets yet. The daily run issues the first one when a tracked case closes inside its entry zone.</p>'}
+      <div class="grid2" style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:16px">
+        <div class="card"><h2>Rules</h2><ul class="rules">${(p.rules || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+        <div class="card"><h2>Go-live criteria (${fmtDate(p.review)})</h2><div class="tablewrap"><table><tbody>${(p.go_live || []).map(g => `<tr><td><b>${esc(g.id)}</b></td><td>${esc(g.criterion)}</td><td><span class="pill ${/PASS/.test(g.status) ? 'hold' : /FAIL/.test(g.status) ? 'monitor' : 'pending'}">${esc(g.status)}</span></td></tr>`).join('')}</tbody></table></div></div>
+      </div>
+      <p class="note">${esc(p.note)}</p>`;
+  }
+
+  const renderers = { cases: renderCases, opportunities: renderOpps, catalysts: renderCatalysts, prices: renderPrices, engine: renderEngine, improvement: renderDemitri, timeline: renderTimeline, paper: renderPaper };
 
   function show(tab) {
     if (tab === 'demitri') tab = 'improvement';

@@ -140,3 +140,28 @@ only from timestamped quotes; never estimate.
 - **Gate 4 text (IMP-009)**: `demitri.constitution` holds the approved Article 5
   and Page 93 wording. It takes effect only with Gate 5.
 
+
+## Paper trading trial (VIG-PT-001, CEO-authorized Dec 2)
+
+The **Paper trading** tab reads `paper` in `data/vig.json`: `status`
+(`SETUP` | `ACTIVE` | `ENDED`), `start`, `review` (go-live review date),
+`simulator`, `authorized`, `rules[]`, `go_live[]` (`id`, `criterion`,
+`status` `PENDING` | `PASS` | `FAIL`), `note`, and `trades[]`:
+
+- `id` (`PT-###`), `ticker`, `case_id`, `side` (`BUY`), `signal_date`,
+  `signal` (the condition met, with the close used), `order` (e.g. "Buy limit
+  276.00, 3 sessions"), `status` (`TICKET` | `OPEN` | `CLOSED` | `NOT FILLED` |
+  `CANCELLED`), `entry_date`, `entry_price` (VIG book fill: the limit, only if
+  a session in the window traded at or below it), `stop`, optional
+  `exit_ticket` (text, while a sell ticket is waiting), `exit_date`,
+  `exit_price` (that session's close), `exit_reason`, and optional `sim_entry`
+  / `sim_exit` (the CEO's reported simulator fills).
+
+Returns are price-only, from `entry_price` to the exit or the latest
+`timeline.tracked` mark, compared with SPY over the same days. Tickets and
+open trades have a **Report simulator fill** button that opens a prefilled
+vault issue with a `vig-paper-fill` block. The daily run records it as
+`sim_entry` / `sim_exit`.
+
+Public-safe: never put shares, dollar amounts, cash, trial capital or the
+account in `paper`. Those live only in the private Drive paper ledger.
