@@ -43,7 +43,10 @@ Each issue carries a machine-readable block:
     ```
 
 The daily **VIG Daily Discovery + Dashboard Decisions** run (8 AM Pacific) applies them
-first: it reads open `ceo-decision` issues authored by `kvignali1` only.
+first: it reads open issues authored by `kvignali1` only, and finds decisions by
+their fenced block, not by the `ceo-decision` label (GitHub can drop the label
+when an issue is created from the app). When two open decisions name the same
+ticker, the newest wins and the older one is closed as superseded.
 
 - **TRACK**: classified as `AWAITING ENTRY` (concrete entry conditions exist)
   or `MONITOR / MORE EVIDENCE REQUIRED`, recorded in a new Drive Case State,
@@ -95,9 +98,9 @@ The **Timeline** tab reads `timeline` in `data/vig.json`:
 - `timeline.accuracy.predictions[]`: one scored call each: `id` (`VIG-###` or
   `CEO-###`), `source` (`VIG` | `CEO`), `ticker`, `date`, `call`, `direction`,
   `horizon_days` (30 tactical, 90 long-term), `start_price` (or null to use
-  the first mark on or after `date`), `o`, `r`, `note`. Every new or changed
-  Dual Decision Engine score adds a VIG call: `up` if O > R, `down` if R > O,
-  `mixed` if equal. Every CEO decision on a stock adds a CEO call (`up` for
+  the first mark on or after `date`), `o`, `r`, `note`. From Dec 2 (IMP-011) a
+  new score adds a VIG call only from Jacob's explicit call and horizon (see
+  below); calls made before then were derived from O vs R and stay as recorded. Every CEO decision on a stock adds a CEO call (`up` for
   TRACK, `down` for PASS; WATCH is not scored). The page resolves each call against
   SPY with the ±`threshold_pct` rule in `timeline.accuracy.method`; never
   edit or delete a prediction after it is made.
@@ -105,3 +108,35 @@ The **Timeline** tab reads `timeline` in `data/vig.json`:
 Never delete a tracked entry: when the CEO passes on a stock, set `group` to
 `passed` and add `decision`, so the outcome stays measurable. Append marks
 only from timestamped quotes; never estimate.
+
+## December 2026 additions (CEO approvals of Dec 2)
+
+- **Decision vocabulary (IMP-005)**: `meta.vocabulary.terms[]` (`key`, `label`,
+  `meaning`). Every case has `disposition`: one of `BUY`, `SELL`, `HOLD`,
+  `WATCH`, `MORE_EVIDENCE`. `suggestion` keeps the longer working label.
+- **Case lifecycle and decision queue (IMP-013)**: `lifecycle` (`decide_by_days`
+  14, `queue_max` 3). Every undecided candidate has `decide_by` (first seen +
+  14 days); past it the card shows EXPIRED (no decision) and leaves the queue.
+  Expired candidates stay in `timeline.tracked`. Cases carry `graduation` and
+  `exit` (text, or null = pending).
+- **Catalyst calendar (IMP-014, IMP-002 states)**: `catalysts.events[]`: `date`,
+  `ticker`, `type` (earnings, guidance, investor day, vote, lockup, index, FDA,
+  other), `title`, `state` (`SCHEDULED` | `DISCOVERED` | `VERIFIED` |
+  `REPRICING` | `RESOLVED` | `EXPIRED`), `source`, `first_seen`, `watch_for`.
+  Confirmed dates only. The Catalysts tab also shows case review, follow-up and
+  decide-by dates from the rest of the file.
+- **Theme concentration (IMP-015)**: `themes.tags` maps every case and candidate
+  ticker to its main driver; `themes.threshold_pct` (50) sets the warning on
+  Case trackers. Tag every new ticker when it is added.
+- **Price backbone (IMP-012)**: `prices.backbone` (pilot dates, `target_pct`,
+  `data_source`). The Stock prices tab shows the share of `timeline.tracked`
+  tickers plus SPY with a mark for the last completed session.
+- **Accuracy calls (IMP-011)**: new predictions carry `basis` (`explicit` for
+  Jacob's stated call; the Nov 27 to Dec 1 calls have none and count as derived
+  from O vs R) and `complete` (true only if all twelve categories were
+  assessed). The Timeline reports complete and incomplete calls separately.
+  From Dec 2, add a VIG call only when Jacob states a direction (`up`, `down`
+  or `mixed` for no edge) and horizon; do not derive it from O and R.
+- **Gate 4 text (IMP-009)**: `demitri.constitution` holds the approved Article 5
+  and Page 93 wording. It takes effect only with Gate 5.
+
