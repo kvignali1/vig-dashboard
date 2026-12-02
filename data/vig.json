@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -143,83 +143,107 @@
         "Price vs. valuation tiers"
       ],
       "validation_chain": null
+    },
+    {
+      "id": null,
+      "ticker": "REGN",
+      "exchange": "NASDAQ",
+      "name": "Regeneron Pharmaceuticals",
+      "kind": "case",
+      "horizon": "Long-term, 1 to 3 years",
+      "suggestion": "AWAITING ENTRY",
+      "suggestion_detail": "Entry zone: a pullback that holds the Oct 30 breakout area near $928 (roughly $928-$950) and stabilizes. Do not chase above the $992.57 high. Invalidation: sustained close below the 50-day average (about $841, reported Nov 29).",
+      "thesis_direction": "New case (Dec 2)",
+      "last_review": "2026-12-02",
+      "next_review": "2026-12-09",
+      "summary": "Q3 revenue +36% to $5.12B and adjusted EPS +70% to $20.07 on record Dupixent, Eylea HD and Libtayo; about 22x trailing earnings with almost no debt. Latest verified quote: Nov 27 close $992.14 at a 12-month high.",
+      "watch": [
+        "Hold of the ~$928 breakout zone on any pullback",
+        "Eylea erosion versus biosimilars",
+        "Dupixent growth rate",
+        "Share of Q3 strength from one-time Sanofi collaboration revenue"
+      ],
+      "validation_chain": null
+    },
+    {
+      "id": null,
+      "ticker": "ACN",
+      "exchange": "NYSE",
+      "name": "Accenture",
+      "kind": "case",
+      "horizon": "Long-term, 2 to 4 years",
+      "suggestion": "MONITOR / MORE EVIDENCE REQUIRED",
+      "suggestion_detail": "Needs: fiscal Q1 FY27 results (December, date unverified) showing organic growth holding or improving and new bookings, including AI, growing; evidence that pricing has stabilized; and a price base that defines support and invalidation levels.",
+      "thesis_direction": "New case (Dec 2)",
+      "last_review": "2026-12-02",
+      "next_review": "2026-12-18",
+      "summary": "Largest IT services firm, de-rated on AI-disruption fears: about 18x forward earnings vs a 10-year average near 24x, record FY26 free cash flow $11.6B (reported). Organic growth about 3% and pricing pressure keep it short of an entry setup.",
+      "watch": [
+        "Fiscal Q1 FY27 organic growth and bookings",
+        "AI bookings and pricing commentary",
+        "Acquisition contribution to FY27 growth",
+        "Formation of a price base"
+      ],
+      "validation_chain": null
+    },
+    {
+      "id": null,
+      "ticker": "INTU",
+      "exchange": "NASDAQ",
+      "name": "Intuit",
+      "kind": "case",
+      "horizon": "Long-term, 2 to 4 years",
+      "suggestion": "AWAITING ENTRY",
+      "suggestion_detail": "Valuation tier: at or below about $276 (12x the FY27 non-GAAP EPS guide midpoint of $23.00) with guidance intact and the stock holding above the $252.84 52-week low. Invalidation: close below $252.84 or any cut to the FY27 EPS guide.",
+      "thesis_direction": "New case (Dec 2)",
+      "last_review": "2026-12-02",
+      "next_review": "2026-12-15",
+      "summary": "Down about 60% from its 52-week high on AI-disruption fears while fiscal Q1 FY27 revenue grew 12%, Global Business Solutions +15% and non-GAAP EPS +56% (issuer, Nov 19). Dec 1 close $273.72, about 11.9x the FY27 guide midpoint.",
+      "watch": [
+        "Hold above the $252.84 low (higher low)",
+        "Global Business Solutions growth",
+        "TurboTax/Consumer growth",
+        "FY27 EPS guide at the February report"
+      ],
+      "validation_chain": null
+    },
+    {
+      "id": null,
+      "ticker": "DIS",
+      "exchange": "NYSE",
+      "name": "Walt Disney",
+      "kind": "case",
+      "horizon": "Long-term, 2 to 4 years",
+      "suggestion": "AWAITING ENTRY",
+      "suggestion_detail": "Entry zone: a pullback that holds the $122-$125 breakout area. Do not chase the extended breakout. Invalidation: sustained close below $122 (failed breakout).",
+      "thesis_direction": "New case (Dec 2)",
+      "last_review": "2026-12-02",
+      "next_review": "2026-12-15",
+      "summary": "Fiscal Q4 beat and FY27 outlook of double-digit EPS growth, about $11B free cash flow and $9B of buybacks (reported); about 15x forward earnings. Made a new 52-week high of $129.68 on Dec 1.",
+      "watch": [
+        "Pullback behavior into $122-$125",
+        "Streaming operating income",
+        "Parks demand",
+        "Holiday box office"
+      ],
+      "validation_chain": null
     }
   ],
   "opportunities": [
     {
-      "record": "VIG-OD-20261201-001",
-      "ticker": "INTU",
+      "record": "VIG-OD-20261202-001",
+      "ticker": "GTLB",
       "exchange": "NASDAQ",
-      "name": "Intuit",
-      "lane": "Long-term",
-      "first_seen": "2026-12-01",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "PROMOTE FOR CEO REVIEW (long-term): growing franchise at a de-rated multiple",
-      "thesis": "Shares are down about 60% from the 52-week high on AI-disruption fears while the business still grows: fiscal Q1 FY27 revenue +12%, Global Business Solutions +15%, non-GAAP EPS +56% (issuer, Nov 19). At the Nov 27 close the stock trades near 12x the FY27 non-GAAP EPS guide of $22.88-$23.12 (VIG arithmetic from issuer guidance).",
-      "bull": "QuickBooks and money/payroll services keep compounding at mid-teens; Mailchimp sale (~$3.7B) funds more buybacks; the multiple recovers as AI fears fade",
-      "bear": "AI agents commoditize tax and bookkeeping software; TurboTax grew only 1% and Consumer is guided +2% to +4%; the stock is still making lows with no base",
-      "levels": "Nov 27 close $271.94 (latest timestamped quote); 52-week range $252.84-$681.20. Low near $253 is the thesis-failure reference. Observation only, not an entry plan.",
-      "next": "2026-12-15"
-    },
-    {
-      "record": "VIG-OD-20261201-002",
-      "ticker": "DIS",
-      "exchange": "NYSE",
-      "name": "Walt Disney",
-      "lane": "Long-term",
-      "first_seen": "2026-12-01",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (long-term): breakout to a multi-year high, wait for a base",
-      "thesis": "Fiscal Q4 beat (revenue about +15% to $25.9B, adjusted EPS $1.77) and an FY27 outlook of double-digit EPS growth, about $11B free cash flow and $9B of buybacks (reported, Nov 17-19). Shares broke out to a 52-week high on Nov 30 at roughly 15x forward earnings (reported).",
-      "bull": "Streaming profits keep scaling, parks hold up and buybacks plus a 33% dividend raise compound per-share value",
-      "bear": "Chasing a stock up about 15% in three months; holiday box office reportedly weak; linear TV decline and parks cyclicality",
-      "levels": "Nov 27 close $127.24; 52-week high $127.48 and low $92.19. A pullback that holds the $122-$125 breakout zone would be the cleaner setup. Observation only.",
-      "next": "2026-12-15"
-    },
-    {
-      "record": "VIG-OD-20261130-001",
-      "ticker": "ACN",
-      "exchange": "NYSE",
-      "name": "Accenture",
-      "lane": "Long-term",
-      "first_seen": "2026-11-30",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (long-term): de-rated quality franchise, not promoted",
-      "thesis": "The largest IT services firm fell about half from its January high on AI-disruption fears, then recovered after a fiscal Q4 beat. It still trades near 18x forward earnings versus a 10-year average near 24x, with record free cash flow of $11.6B (reported).",
-      "bull": "AI implementation demand offsets pricing pressure; earnings compound high single digits and the multiple drifts back toward 22-24x",
-      "bear": "Management reports lower pricing in many areas, organic growth is about 3% and FY27 growth leans on about $5B of acquisitions; 18x may be fair, not cheap",
-      "levels": "Nov 20 close $221.17 (latest timestamped quote); June low near $122 is the thesis-failure reference; January high near $280 is the prior peak. Observation only, not an entry plan.",
-      "next": "2026-12-18"
-    },
-    {
-      "record": "VIG-OD-20261129-001",
-      "ticker": "MRVL",
-      "exchange": "NASDAQ",
-      "name": "Marvell Technology",
+      "name": "GitLab",
       "lane": "Tactical",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-12-02",
       "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (tactical): pre-earnings setup, not promoted",
-      "thesis": "Custom AI silicon and optical networking supplier down about 28% in November and 47% over two months, while analysts made 26 upward and 1 downward estimate revisions in 30 days (reported). Fiscal Q3 results land Dec 1 after the close; the stock rebounded 15% last week.",
-      "bull": "Q3 meets the $3.15B / $1.10 guide and the Q4 outlook confirms the data-center ramp; a deeply oversold stock re-rates toward about 25x forward earnings",
-      "bear": "Shares fell on average after each of the last seven beats; the reported all-stock Lumentum deal (about 33% dilution, unverified) and hyperscaler concentration cap the upside; implied move about 16%",
-      "levels": "Nov 27 close $140.54 (reported); Nov 25 low $117.80 is the invalidation reference; Nov 23 high near $150 is the first resistance. Observation only, not an entry plan.",
-      "next": "2026-12-02"
-    },
-    {
-      "record": "VIG-OD-20261129-002",
-      "ticker": "REGN",
-      "exchange": "NASDAQ",
-      "name": "Regeneron Pharmaceuticals",
-      "lane": "Long-term",
-      "first_seen": "2026-11-29",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "PROMOTE FOR CEO REVIEW: approve as research case only, no entry",
-      "thesis": "Q3 2026 revenue +36% to $5.12B and adjusted EPS +70% to $20.07 on record Dupixent, Eylea HD and Libtayo sales. New 52-week highs on Nov 27 after a Bank of America target raise, yet the stock trades near 22x trailing earnings with almost no debt.",
-      "bull": "Full share of Sanofi partnership profits, Dupixent growth and new approvals (reported gMG approval) keep double-digit earnings growth going; the multiple stays near 20x on higher earnings",
-      "bear": "Eylea keeps declining against cheaper rivals; Q3 was flattered by Sanofi collaboration revenue (+68%) and Q4 books a one-time $1B upfront; the stock is extended, about 30% above its 200-day average",
-      "levels": "Nov 27 mid-day $987.48; 12-month high $991.83. 50-day average about $841 is the first support reference; the Oct 30 breakout close near $928 is the level to hold. Observation only, not an entry plan.",
-      "next": "2026-12-06"
+      "proposed": "WATCH (tactical): beat-and-raise gap above the 52-week high, wait for a base",
+      "thesis": "Fiscal Q3 FY27 revenue +20.2% to $293.6M, 4.1% above its own guidance; net ARR growth accelerated to 56% from 42%; FY27 revenue guide raised to $1.156-$1.158B and non-GAAP EPS to $0.90-$0.91, both above consensus (issuer figures as reported Dec 1). Shares rose about 28% after hours to $61.08, above the $58.01 52-week high.",
+      "bull": "AI agents raise code volume (merge requests on GitLab.com up nearly 100%) and Flex/Duo consumption turns GitLab from a seat model into a usage model; bookings keep accelerating",
+      "bear": "AI may erode the developer-seat model (Mizuho); Microsoft/GitHub competition; non-GAAP operating margin fell to 14.8% from about 18% and stock-based comp rose to $77.2M; the stock has often faded after past beats",
+      "levels": "Dec 1 close $47.57; after-hours $61.08 (7:59 PM ET); prior 52-week high $58.01 (highest close $57.97, Oct 28). A base that holds above roughly $58 would be the cleaner setup; a fill back below $47.57 would fail the gap. Observation only.",
+      "next": "2026-12-09"
     },
     {
       "record": "VIG-OD-20261128-001",
@@ -228,58 +252,13 @@
       "name": "nVent Electric",
       "lane": "Long-term / tactical secondary",
       "first_seen": "2026-11-28",
-      "status": "AWAITING CEO DECISION",
+      "status": "WATCHLIST (CEO 2026-12-02)",
       "proposed": "PROMOTE FOR CEO REVIEW: approve as research case only, no entry",
       "thesis": "Data-center enclosures, liquid cooling and power distribution. Q3 organic sales +44% and FY26 adjusted EPS guidance raised to $5.36–5.39, yet the stock is about 42% below its 52-week high at roughly 20x FY26 EPS.",
       "bull": "Data-center and grid demand sustains 20%+ organic growth into 2027; multiple re-rates as orders reaccelerate",
       "bear": "Orders growing only low double digits (reported) against 44% sales growth; Q4 organic guide steps down to 26–29%; tariffs and Maverick dilution pressure margins",
       "levels": "Nov 27 close $107.47. 52-week low $93.22 is the invalidation reference; a reclaim and hold of about $127–128 (Oct 22 gap-down close) on normal volume would be a first structure signal. Observation only, not an entry plan.",
       "next": "2026-12-05"
-    },
-    {
-      "record": "VIG-OD-20261128-002",
-      "ticker": "DKS",
-      "exchange": "NYSE",
-      "name": "DICK'S Sporting Goods",
-      "lane": "Tactical",
-      "first_seen": "2026-11-28",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH only; no CEO action needed now",
-      "thesis": "Q3 beat with FY26 non-GAAP EPS guidance raised to $11.45–12.30 and Foot Locker losses narrowing, after the August guidance cut. Roughly 13–14x raised guidance with heavy buybacks.",
-      "bull": "Foot Locker turnaround plus buybacks drive a trough-to-recovery re-rating",
-      "bear": "Non-GAAP EPS down 6%, cash down 43%, about $1B of new notes funding buybacks, Foot Locker still loss-making",
-      "levels": "UNVERIFIED. Nov 27 quote data conflicts (158.59 vs 164.60); needs clean daily history. First check: hold above the Nov 27 day low of $157.00 (single intraday source).",
-      "next": "2026-12-04"
-    },
-    {
-      "record": "VIG-OD-20261123-002",
-      "ticker": "WCC",
-      "exchange": "NYSE",
-      "name": "Wesco International",
-      "lane": "Long-term / tactical secondary",
-      "first_seen": "2026-11-23",
-      "status": "WATCHLIST (CEO 2026-11-28)",
-      "proposed": "Watch only. Not an entry order",
-      "thesis": "Electrical, data-center, utility and broadband distributor. Q3 sales $7.2B (+17%), data center $1.8B (~+55%), backlog ~+80%, guidance raised.",
-      "bull": "Confirmed backlog, broadening demand, free cash flow",
-      "bear": "Cyclical spending, backlog conversion, working capital, rapid rebound",
-      "levels": "Verify valuation and 2027 guidance; wait for support and entry confirmation.",
-      "next": null
-    },
-    {
-      "record": "VIG-OD-20261123-003",
-      "ticker": "ORA",
-      "exchange": "NYSE",
-      "name": "Ormat Technologies",
-      "lane": "Long-term",
-      "first_seen": "2026-11-23",
-      "status": "ENTRY WATCHLIST",
-      "proposed": "Watch only. Not an entry order",
-      "thesis": "Geothermal generation and energy storage. Q3 revenue +10.2%, storage segment revenue +145.2%, FY26 guidance raised. The 5–6 GW EGS pipeline is potential, not contracted revenue.",
-      "bull": "Growing storage and geothermal optionality",
-      "bear": "Project delays, funding costs, expensive valuation (~40x trailing in one snapshot)",
-      "levels": "Watch financing, project schedule and price stabilization.",
-      "next": null
     },
     {
       "record": "VIG-OD-20261123-001",
@@ -317,20 +296,20 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 258.74,
-        "as_of": "2026-11-30 close (prev close on Dec 1 4:01 AM ET quote)",
+        "price": 262.48,
+        "as_of": "2026-12-01 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "NVDA",
-        "price": 152.55,
-        "as_of": "2026-11-30 close (prev close on Dec 1 9:55 AM ET quote)",
+        "price": 156.67,
+        "as_of": "2026-12-01 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "AGLT",
-        "price": 8.06,
-        "as_of": "2026-11-30 11:16 AM ET (intraday)",
+        "price": 8.77,
+        "as_of": "2026-12-01 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
@@ -347,9 +326,9 @@
       },
       {
         "ticker": "CAH",
-        "price": 282.91,
-        "as_of": "2026-11-25 close",
-        "source": "stockanalysis.com / Cardinal IR"
+        "price": 265.27,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "WCC",
@@ -359,32 +338,32 @@
       },
       {
         "ticker": "ORA",
-        "price": 85.1,
-        "as_of": "2026-11-27 12:59 PM ET (half-day session)",
-        "source": "chartexchange.com"
+        "price": 87.76,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "IESC",
-        "price": 178.68,
-        "as_of": "2026-11-27 12:59 PM ET (half-day session)",
-        "source": "chartexchange.com"
+        "price": 204.33,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "NVT",
-        "price": 107.47,
-        "as_of": "2026-11-27 official close (half-day session)",
-        "source": "financialcontent.com"
+        "price": 118.61,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DKS",
-        "price": 164.41,
-        "as_of": "2026-11-27 official close (half-day session)",
-        "source": "financialcontent.com"
+        "price": 150.04,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "MRVL",
-        "price": 144.93,
-        "as_of": "2026-11-30 close",
+        "price": 153.67,
+        "as_of": "2026-12-01 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
@@ -395,21 +374,27 @@
       },
       {
         "ticker": "ACN",
-        "price": 221.17,
-        "as_of": "2026-11-20 official close",
-        "source": "financialcontent quote page"
+        "price": 227.66,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "INTU",
-        "price": 271.94,
-        "as_of": "2026-11-27 close (half-day session)",
-        "source": "massive.com quote page"
+        "price": 273.72,
+        "as_of": "2026-12-01 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DIS",
-        "price": 127.24,
-        "as_of": "2026-11-27 close (prev close on Nov 30 8:09 AM ET quote)",
-        "source": "massive.com quote page"
+        "price": 129.62,
+        "as_of": "2026-12-01 10:54 AM ET (intraday)",
+        "source": "massive.com quote page (15-min delayed)"
+      },
+      {
+        "ticker": "GTLB",
+        "price": 47.57,
+        "as_of": "2026-12-01 close (4:00 PM ET)",
+        "source": "MarketScreener / 24/7 Wall St (Dec 1-2)"
       }
     ],
     "symbols": {
@@ -428,7 +413,8 @@
       "REGN": "NASDAQ:REGN",
       "ACN": "NYSE:ACN",
       "INTU": "NASDAQ:INTU",
-      "DIS": "NYSE:DIS"
+      "DIS": "NYSE:DIS",
+      "GTLB": "NASDAQ:GTLB"
     }
   },
   "engine": {
@@ -1512,6 +1498,72 @@
         "two_sided": "Risk of acting: buying a breakout at the top of a 3-month run. Risk of waiting: a multi-year base breakout can run before it retests.",
         "action": "WATCH (long-term). Not promoted.",
         "price_used": "127.24 (Nov 27 close)"
+      },
+      {
+        "ticker": "GTLB",
+        "o": 3,
+        "o_unknown": 2,
+        "r": 3,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-12-02",
+        "note": "Shadow-pilot score, not Annex A. Formally INCOMPLETE.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Revenue +20.2%; FY27 guide raised above consensus."
+          },
+          {
+            "v": 1,
+            "e": "Duo Agent Platform paid consumption run-rate +80% QoQ; Flex above $160M run-rate (reported)."
+          },
+          {
+            "v": null,
+            "e": "Position versus GitHub/Microsoft not assessed."
+          },
+          {
+            "v": null,
+            "e": "Market cap and forward multiple not verified."
+          },
+          {
+            "v": 1,
+            "e": "Beat and raise Dec 1; after-hours price above the 52-week high."
+          },
+          {
+            "v": 0,
+            "e": "About 28% gap with no base."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "About $1.18B cash and investments, no debt reported, but stock-based comp $77.2M (+49%)."
+          },
+          {
+            "v": 0,
+            "e": "Revenue 4.1% above own guidance; eighth straight beat (reported)."
+          },
+          {
+            "v": null,
+            "e": "Valuation not verified."
+          },
+          {
+            "v": 1,
+            "e": "About 28% after-hours move."
+          },
+          {
+            "v": null,
+            "e": "Not assessed."
+          },
+          {
+            "v": 1,
+            "e": "AI seat-compression debate (Mizuho); about $6M of revenue shifted to later periods by Flex."
+          }
+        ],
+        "catalyst": "Confirmed (issuer figures as reported): fiscal Q3 FY27 results and raised FY27 outlook, Dec 1 after the close.",
+        "two_sided": "Risk of acting: buying a 28% overnight gap. Risk of waiting: a beat-and-raise with accelerating bookings can trend for weeks after a breakout.",
+        "action": "WATCH (tactical). Not promoted.",
+        "price_used": "47.57 (Dec 1 close)"
       }
     ]
   },
@@ -1757,6 +1809,11 @@
             "date": "2026-11-30",
             "price": 258.74,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 262.48,
+            "src": "close"
           }
         ]
       },
@@ -1776,6 +1833,11 @@
           {
             "date": "2026-11-30",
             "price": 152.55,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 156.67,
             "src": "close"
           }
         ]
@@ -1802,6 +1864,11 @@
             "date": "2026-11-30",
             "price": 8.06,
             "src": "intraday"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 8.77,
+            "src": "close"
           }
         ]
       },
@@ -1853,7 +1920,7 @@
       {
         "ticker": "WCC",
         "name": "Wesco International",
-        "group": "watch",
+        "group": "passed",
         "since": "2026-11-23",
         "since_price": 307.98,
         "since_label": "Discovered Nov 23 (intraday)",
@@ -1868,12 +1935,18 @@
             "price": 302.6,
             "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-02",
+          "price": 302.6,
+          "label": "Passed Dec 2 at the Nov 27 close, last verified price"
+        }
       },
       {
         "ticker": "ORA",
         "name": "Ormat Technologies",
-        "group": "watch",
+        "group": "passed",
         "since": "2026-11-23",
         "since_price": 86.28,
         "since_label": "Discovered Nov 23 (intraday)",
@@ -1892,8 +1965,19 @@
             "date": "2026-11-27",
             "price": 85.1,
             "src": "half-day"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 87.76,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-02",
+          "price": 87.76,
+          "label": "Passed Dec 2 at the Dec 1 close price"
+        }
       },
       {
         "ticker": "IESC",
@@ -1917,13 +2001,18 @@
             "date": "2026-11-27",
             "price": 178.68,
             "src": "half-day"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 204.33,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "NVT",
         "name": "nVent Electric",
-        "group": "candidate",
+        "group": "watch",
         "since": "2026-11-28",
         "since_price": 107.47,
         "since_label": "Discovered Nov 28 (Nov 27 close)",
@@ -1932,13 +2021,18 @@
             "date": "2026-11-27",
             "price": 107.47,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 118.61,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "DKS",
         "name": "DICK'S Sporting Goods",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-11-28",
         "since_price": 164.41,
         "since_label": "Discovered Nov 28 (Nov 27 close, verified Nov 29)",
@@ -1947,8 +2041,19 @@
             "date": "2026-11-27",
             "price": 164.41,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 150.04,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-02",
+          "price": 150.04,
+          "label": "Passed Dec 2 at the Dec 1 close price"
+        }
       },
       {
         "ticker": "CAH",
@@ -1968,13 +2073,18 @@
             "date": "2026-11-25",
             "price": 282.91,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 265.27,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-11-29",
         "since_price": 140.54,
         "since_label": "Discovered Nov 29 (Nov 27 close)",
@@ -1988,13 +2098,24 @@
             "date": "2026-11-30",
             "price": 144.93,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 153.67,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-02",
+          "price": 153.67,
+          "label": "Passed Dec 2 at the Dec 1 close price"
+        }
       },
       {
         "ticker": "REGN",
         "name": "Regeneron Pharmaceuticals",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-11-29",
         "since_price": 987.48,
         "since_label": "Discovered Nov 29 (Nov 27 mid-day)",
@@ -2009,7 +2130,7 @@
       {
         "ticker": "ACN",
         "name": "Accenture",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-11-30",
         "since_price": 221.17,
         "since_label": "Discovered Nov 30 (Nov 20 close, latest timestamped quote)",
@@ -2018,13 +2139,18 @@
             "date": "2026-11-20",
             "price": 221.17,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 227.66,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "INTU",
         "name": "Intuit",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-01",
         "since_price": 271.94,
         "since_label": "Discovered Dec 1 (Nov 27 close, latest timestamped quote)",
@@ -2033,13 +2159,18 @@
             "date": "2026-11-27",
             "price": 271.94,
             "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 273.72,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "DIS",
         "name": "Walt Disney",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-01",
         "since_price": 127.24,
         "since_label": "Discovered Dec 1 (Nov 27 close)",
@@ -2047,6 +2178,26 @@
           {
             "date": "2026-11-27",
             "price": 127.24,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-01",
+            "price": 129.62,
+            "src": "intraday"
+          }
+        ]
+      },
+      {
+        "ticker": "GTLB",
+        "name": "GitLab",
+        "group": "candidate",
+        "since": "2026-12-02",
+        "since_price": 47.57,
+        "since_label": "Discovered Dec 2 (Dec 1 close)",
+        "marks": [
+          {
+            "date": "2026-12-01",
+            "price": 47.57,
             "src": "close"
           }
         ]
@@ -2269,6 +2420,76 @@
         "ticker": "AGLT",
         "title": "AGLT rebounds about 21% intraday",
         "detail": "Nov 30 11:16 AM ET quote $8.06 vs $6.65 Nov 27 close. Still well below the $11.51 Nov 5 mark."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "REGN",
+        "title": "CEO starts tracking REGN as a research case",
+        "detail": "Dashboard decision. VIG classification: AWAITING ENTRY. No trade or allocation authorized."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "ACN",
+        "title": "CEO starts tracking ACN as a research case",
+        "detail": "Dashboard decision. VIG classification: MONITOR / MORE EVIDENCE REQUIRED. No trade or allocation authorized."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "INTU",
+        "title": "CEO starts tracking INTU as a research case",
+        "detail": "Dashboard decision. VIG classification: AWAITING ENTRY. No trade or allocation authorized."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "DIS",
+        "title": "CEO starts tracking DIS as a research case",
+        "detail": "Dashboard decision. VIG classification: AWAITING ENTRY. No trade or allocation authorized."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "NVT",
+        "title": "CEO: keep watching NVT",
+        "detail": "Dashboard decision (supersedes the Nov 29 track request). Not scored."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "ORA",
+        "title": "CEO passes on ORA",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked below."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "WCC",
+        "title": "CEO passes on WCC",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked below."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "DKS",
+        "title": "CEO passes on DKS",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked below."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": "MRVL",
+        "title": "CEO passes on MRVL",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked below."
+      },
+      {
+        "date": "2026-12-02",
+        "type": "tracking",
+        "ticker": "GTLB",
+        "title": "VIG adds GTLB to watch",
+        "detail": "Beat-and-raise quarter with accelerating bookings; shares gapped above the 52-week high after hours. Wait for a base."
       }
     ],
     "accuracy": {
@@ -2501,6 +2722,107 @@
           "o": 4,
           "r": 1,
           "note": "Start price is the Nov 27 close."
+        },
+        {
+          "id": "CEO-002",
+          "source": "CEO",
+          "ticker": "REGN",
+          "date": "2026-12-02",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 992.14,
+          "note": "Start price is the Nov 27 close (latest timestamped quote)."
+        },
+        {
+          "id": "CEO-003",
+          "source": "CEO",
+          "ticker": "ACN",
+          "date": "2026-12-02",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 227.66,
+          "note": "Start price is the Dec 1 close (latest timestamped quote)."
+        },
+        {
+          "id": "CEO-004",
+          "source": "CEO",
+          "ticker": "INTU",
+          "date": "2026-12-02",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 273.72,
+          "note": "Start price is the Dec 1 close (latest timestamped quote)."
+        },
+        {
+          "id": "CEO-005",
+          "source": "CEO",
+          "ticker": "DIS",
+          "date": "2026-12-02",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 129.62,
+          "note": "Start price is the Dec 1 intraday (latest timestamped quote)."
+        },
+        {
+          "id": "CEO-006",
+          "source": "CEO",
+          "ticker": "ORA",
+          "date": "2026-12-02",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": 87.76,
+          "note": "Start price is the Dec 1 close."
+        },
+        {
+          "id": "CEO-007",
+          "source": "CEO",
+          "ticker": "WCC",
+          "date": "2026-12-02",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": 302.6,
+          "note": "Start price is the Nov 27 close, last verified."
+        },
+        {
+          "id": "CEO-008",
+          "source": "CEO",
+          "ticker": "DKS",
+          "date": "2026-12-02",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 30,
+          "start_price": 150.04,
+          "note": "Start price is the Dec 1 close."
+        },
+        {
+          "id": "CEO-009",
+          "source": "CEO",
+          "ticker": "MRVL",
+          "date": "2026-12-02",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 30,
+          "start_price": 153.67,
+          "note": "Start price is the Dec 1 close."
+        },
+        {
+          "id": "VIG-017",
+          "source": "VIG",
+          "ticker": "GTLB",
+          "date": "2026-12-02",
+          "call": "Mixed (engine O3 / R3)",
+          "direction": "mixed",
+          "horizon_days": 30,
+          "start_price": 47.57,
+          "o": 3,
+          "r": 3,
+          "note": "Start price is the Dec 1 close."
         }
       ]
     },
@@ -2517,6 +2839,11 @@
         {
           "date": "2026-11-30",
           "price": 734.64,
+          "src": "intraday"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 738.27,
           "src": "intraday"
         }
       ]
