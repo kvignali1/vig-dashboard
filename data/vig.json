@@ -3030,7 +3030,8 @@
       "Only tracked cases with a Watch or Buy disposition, a concrete entry zone and an invalidation level are eligible.",
       "Buy ticket: limit at the top of the entry zone, good for three sessions. VIG counts it filled at the limit only if a session trades at or below it.",
       "Exit ticket: at market, after a close below the stop (the case's invalidation level or 12% below entry, whichever is higher) or when the case's exit condition is met. Counted at that session's close.",
-      "No averaging down. Equal starter positions with fixed caps per stock and theme, and a cash floor. Sizes are kept privately, not on this page.",
+      "No averaging down. Equal starter positions with fixed caps per stock and theme, at most four open, and a cash floor. Sizes are kept privately, not on this page.",
+      "The simulator takes whole shares only. When one share costs more than the per-stock cap, the trade is scored in the VIG book only and marked \"book only\".",
       "The CEO places every simulator order. VIG issues tickets and keeps the scored book; it never places orders."
     ],
     "go_live": [
