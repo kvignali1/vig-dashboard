@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -309,6 +309,30 @@
         "GitHub/Microsoft competition and seat trends"
       ],
       "validation_chain": null
+    },
+    {
+      "id": "011",
+      "ticker": "VICR",
+      "exchange": "NASDAQ",
+      "name": "Vicor",
+      "kind": "case",
+      "horizon": "Tactical, 1 to 3 months, with a review after fiscal Q4 2026 results (date UNVERIFIED)",
+      "disposition": "MORE_EVIDENCE",
+      "suggestion": "MONITOR / MORE EVIDENCE REQUIRED",
+      "suggestion_detail": "No entry yet. Needs: (1) license economics: royalty terms or revenue from the hyperscaler Vertical Power Delivery license effective Jan 1, 2027, or a second license; (2) a price base: the stock fell about 10% intraday on Dec 4 in an AI-infrastructure selloff and trades far below its reported 50-day (about $206) and 200-day (about $225) averages, so no support level exists; at least five sessions holding a defined low, or a close back above the $156.99 Dec 3 close on above-average volume; (3) verified balance sheet and valuation (about 38x to 40x trailing earnings, reported) and the ITC case schedule.",
+      "graduation": "Reaches AWAITING ENTRY per the evidence list with a written entry zone and invalidation level; license revenue disclosed and material, or a second licensee; favorable ITC determination or settlement with Delta. CEO decision required.",
+      "exit": "Adverse ITC or court ruling on the VPD patents; license disclosed as immaterial to FY27; fiscal Q4 results showing backlog falling from the reported $406M with no license offset; a close below the $91.25 52-week low; or a CEO decision to close.",
+      "thesis_direction": "New case (Dec 4)",
+      "last_review": "2026-12-04",
+      "next_review": "2026-12-11",
+      "summary": "High-density power modules and Vertical Power Delivery patents for AI processors. A major hyperscaler took a non-exclusive VPD license effective Jan 1, 2027 (issuer, Nov 30). Q3 revenue +78.5% to $197.1M, EPS $1.33 (reported). The stock is about 60% below its $382.65 52-week high; Needham cut its target to $250 from $350 (Buy) and Zacks moved to Hold (reported). Closed $156.99 Dec 3; about $141.48 at 10:40 AM ET Dec 4 (-9.9%).",
+      "watch": [
+        "License economics disclosure",
+        "ITC case against Delta",
+        "Price base after the Dec 4 selloff",
+        "Fiscal Q4 results and backlog"
+      ],
+      "validation_chain": null
     }
   ],
   "opportunities": [
@@ -328,22 +352,6 @@
       "next": "2026-12-05"
     },
     {
-      "record": "VIG-OD-20261123-001",
-      "ticker": "IESC",
-      "exchange": "NASDAQ",
-      "name": "IES Holdings",
-      "lane": "Tactical / long-term secondary",
-      "first_seen": "2026-11-23",
-      "status": "RESEARCH / TACTICAL WATCH",
-      "proposed": "Not promoted",
-      "thesis": "Electrical infrastructure contractor riding data-center power buildout. FY26 Q4 revenue $1.39B (+55%), operating income +108%, new $350M buyback.",
-      "bull": "Operating leverage, buyback, demand",
-      "bear": "Volatile price action, growth normalization, valuation uncertainty",
-      "levels": "Verify two-session support, volume and valuation before treating the rebound as a breakout.",
-      "next": null,
-      "decide_by": "2026-12-07"
-    },
-    {
       "record": "VIG-OD-20261125-001 / -002",
       "ticker": "DLTR, A",
       "exchange": "",
@@ -359,62 +367,13 @@
       "next": null
     },
     {
-      "record": "VIG-OD-20261202-004",
-      "ticker": "AEHR",
-      "exchange": "NASDAQ",
-      "name": "Aehr Test Systems",
-      "lane": "Tactical",
-      "first_seen": "2026-12-02",
-      "decide_by": "2026-12-16",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (tactical): new silicon-photonics production customer; wait for the gap to hold",
-      "thesis": "Wafer-level test and burn-in supplier to silicon-photonics and AI chip makers. Record fiscal Q1 FY27 (revenue +200%, backlog $100.9M) and FY27 revenue outlook raised to $150M (issuer); first production order from OpenLight Photonics announced Dec 1 (value undisclosed).",
-      "bull": "Photonics customers move to volume production in 2027; bookings stay above 1x; FY27 beats $150M",
-      "bear": "Customer concentration and lumpy orders; about 59x floor-guided FY27 non-GAAP earnings; high beta and short interest",
-      "levels": "Dec 1 close $54.02 (reported); Dec 2 close $53.83. Pre-gap area about $46 (unverified) is the failure reference. Observation only.",
-      "next": "2026-12-09"
-    },
-    {
-      "record": "VIG-OD-20261202-002",
-      "ticker": "VICR",
-      "exchange": "NASDAQ",
-      "name": "Vicor",
-      "lane": "Tactical / long-term secondary",
-      "first_seen": "2026-12-02",
-      "decide_by": "2026-12-16",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (tactical): hyperscaler patent license; terms undisclosed",
-      "thesis": "High-density power modules and Vertical Power Delivery patents for AI processors. A major hyperscaler took a non-exclusive VPD license effective Jan 1, 2027 (issuer, Nov 30); infringement cases against Delta proceed in court and at the ITC.",
-      "bull": "More licenses follow; an ITC exclusion order forces settlements; royalties compound at high margin",
-      "bear": "Licensee and royalty terms undisclosed; Q3 royalties may include one-time items; adverse ITC ruling",
-      "levels": "Dec 1 close $146.55 (reported); Dec 2 close $151.78. About 39x earnings (quote page). Observation only.",
-      "next": "2026-12-09"
-    },
-    {
-      "record": "VIG-OD-20261202-003",
-      "ticker": "CPRT",
-      "exchange": "NASDAQ",
-      "name": "Copart",
-      "lane": "Long-term",
-      "first_seen": "2026-12-02",
-      "decide_by": "2026-12-16",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (long-term): net-cash, high-return auction network de-rated after a miss",
-      "thesis": "Online vehicle auctions. Fiscal Q1 FY27 EPS missed and margins fell after the $1.9B ACV acquisition (reported), leaving the stock near 19x trailing earnings with net cash and heavy buybacks.",
-      "bull": "Total-loss frequency keeps rising, international grows, ACV turns accretive in FY28",
-      "bear": "U.S. insurance units shrinking; ACV dilutes margins; 19x may be fair for slower growth",
-      "levels": "Dec 1 close $30.23; Dec 2 close $29.66; 50-day about $29.5 (reported). A base above the 50-day would be the first structure signal. Observation only.",
-      "next": "2026-12-16"
-    },
-    {
       "record": "VIG-OD-20261203-001",
       "ticker": "DCI",
       "exchange": "NYSE",
       "name": "Donaldson",
       "lane": "Long-term",
       "first_seen": "2026-12-03",
-      "decide_by": "2026-12-17",
-      "status": "AWAITING CEO DECISION",
+      "status": "WATCHLIST (CEO 2026-12-04)",
       "proposed": "WATCH (long-term): record quarter and raised EPS and margin guidance; valuation not yet a discount",
       "thesis": "Filtration maker (engines, industrial dust collection and power generation, aerospace and defense, life sciences). Fiscal Q1 FY27 sales +10.0% to $1,028.7M, adjusted EPS +13.8% to $1.07, adjusted operating margin 16.8% (+130 bp); FY27 EPS guide raised to $4.29-$4.45 and operating margin to 16.8%-17.4% (issuer 8-K, Dec 2).",
       "bull": "Margin expansion continues as Facet integrates; life sciences and aerospace grow double digits; about 1% annual buyback",
@@ -428,44 +387,44 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 262.47,
-        "as_of": "2026-12-02 close",
+        "price": 258.78,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "NVDA",
-        "price": 151.72,
-        "as_of": "2026-12-02 close",
+        "price": 150.57,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "AGLT",
-        "price": 8.43,
-        "as_of": "2026-12-02 close",
+        "price": 8.77,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DLTR",
-        "price": 148.54,
-        "as_of": "2026-11-27 12:59 PM ET (half-day session)",
-        "source": "chartexchange.com"
+        "price": 148.4,
+        "as_of": "2026-12-03 close",
+        "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "A",
-        "price": 179.81,
-        "as_of": "2026-12-01 close",
+        "price": 181.73,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "CAH",
-        "price": 265.27,
-        "as_of": "2026-12-01 close",
+        "price": 268.23,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "WCC",
-        "price": 328.52,
-        "as_of": "2026-12-02 close",
+        "price": 334.26,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
@@ -476,32 +435,32 @@
       },
       {
         "ticker": "IESC",
-        "price": 204.9,
-        "as_of": "2026-12-02 4:15 PM ET print",
+        "price": 203.25,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "NVT",
-        "price": 117.6,
-        "as_of": "2026-12-02 12:43 PM ET intraday",
+        "price": 118.15,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DKS",
-        "price": 150.04,
-        "as_of": "2026-12-01 close",
+        "price": 147.78,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "MRVL",
-        "price": 153.92,
-        "as_of": "2026-12-02 close",
+        "price": 161.45,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "REGN",
-        "price": 998.61,
-        "as_of": "2026-12-02 close",
+        "price": 1001.37,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
@@ -512,44 +471,44 @@
       },
       {
         "ticker": "INTU",
-        "price": 276.53,
-        "as_of": "2026-12-02 close",
+        "price": 272.51,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DIS",
-        "price": 131.35,
-        "as_of": "2026-12-02 close",
+        "price": 129.95,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "GTLB",
-        "price": 53.71,
-        "as_of": "2026-12-02 close",
+        "price": 54.14,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "AEHR",
-        "price": 53.83,
-        "as_of": "2026-12-02 close (previous close on Dec 3 quote page)",
+        "price": 57.18,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "VICR",
-        "price": 151.78,
-        "as_of": "2026-12-02 close (previous close on Dec 3 quote page)",
+        "price": 156.99,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "CPRT",
-        "price": 29.66,
-        "as_of": "2026-12-02 close (previous close on Dec 3 quote page)",
+        "price": 27.77,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       },
       {
         "ticker": "DCI",
-        "price": 90.87,
-        "as_of": "2026-12-02 close (previous close on Dec 3 quote page)",
+        "price": 92.15,
+        "as_of": "2026-12-03 close",
         "source": "massive.com quote page (15-min delayed)"
       }
     ],
@@ -1804,7 +1763,7 @@
         "r_unknown": 3,
         "complete": false,
         "as_of": "2026-12-02",
-        "note": "Shadow-pilot score from the Dec 2 (Run 2) ledger, not Annex A. Added to the dashboard Dec 3. INCOMPLETE.",
+        "note": "Shadow-pilot score from the Dec 2 (Run 2) ledger, not Annex A. Added to the dashboard Dec 3. INCOMPLETE. Case #011 from Dec 4 (CEO TRACK); not rescored.",
         "o_categories": [
           {
             "v": 1,
@@ -2263,6 +2222,11 @@
             "date": "2026-12-02",
             "price": 262.47,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 258.78,
+            "src": "close"
           }
         ]
       },
@@ -2292,6 +2256,11 @@
           {
             "date": "2026-12-02",
             "price": 151.72,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 150.57,
             "src": "close"
           }
         ]
@@ -2328,6 +2297,11 @@
             "date": "2026-12-02",
             "price": 8.43,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 8.77,
+            "src": "close"
           }
         ]
       },
@@ -2348,6 +2322,11 @@
             "date": "2026-11-27",
             "price": 148.54,
             "src": "half-day"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 148.4,
+            "src": "close"
           }
         ]
       },
@@ -2378,6 +2357,11 @@
             "date": "2026-12-01",
             "price": 179.81,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 181.73,
+            "src": "close"
           }
         ]
       },
@@ -2402,6 +2386,11 @@
           {
             "date": "2026-12-02",
             "price": 328.52,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 334.26,
             "src": "close"
           }
         ],
@@ -2456,7 +2445,7 @@
       {
         "ticker": "IESC",
         "name": "IES Holdings",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-11-23",
         "since_price": 173.21,
         "since_label": "Discovered Nov 23 (intraday)",
@@ -2485,8 +2474,19 @@
             "date": "2026-12-02",
             "price": 204.9,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 203.25,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-04",
+          "price": 203.25,
+          "label": "Passed Dec 4 at the Dec 3 close (decision made before the open)"
+        }
       },
       {
         "ticker": "NVT",
@@ -2510,6 +2510,11 @@
             "date": "2026-12-02",
             "price": 117.6,
             "src": "intraday"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 118.15,
+            "src": "close"
           }
         ]
       },
@@ -2529,6 +2534,11 @@
           {
             "date": "2026-12-01",
             "price": 150.04,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 147.78,
             "src": "close"
           }
         ],
@@ -2562,6 +2572,11 @@
             "date": "2026-12-01",
             "price": 265.27,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 268.23,
+            "src": "close"
           }
         ]
       },
@@ -2592,6 +2607,11 @@
             "date": "2026-12-02",
             "price": 153.92,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 161.45,
+            "src": "close"
           }
         ],
         "decision": {
@@ -2617,6 +2637,11 @@
           {
             "date": "2026-12-02",
             "price": 998.61,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 1001.37,
             "src": "close"
           }
         ]
@@ -2668,6 +2693,11 @@
             "date": "2026-12-02",
             "price": 276.53,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 272.51,
+            "src": "close"
           }
         ]
       },
@@ -2693,6 +2723,11 @@
             "date": "2026-12-02",
             "price": 131.35,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 129.95,
+            "src": "close"
           }
         ]
       },
@@ -2713,13 +2748,18 @@
             "date": "2026-12-02",
             "price": 53.71,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 54.14,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "AEHR",
         "name": "Aehr Test Systems",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-12-02",
         "since_price": 54.02,
         "since_label": "Discovered Dec 2 (Dec 1 close, reported)",
@@ -2733,13 +2773,24 @@
             "date": "2026-12-02",
             "price": 53.83,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 57.18,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-04",
+          "price": 57.18,
+          "label": "Passed Dec 4 at the Dec 3 close (decision made before the open)"
+        }
       },
       {
         "ticker": "VICR",
         "name": "Vicor",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-02",
         "since_price": 146.55,
         "since_label": "Discovered Dec 2 (Dec 1 close, reported)",
@@ -2753,13 +2804,18 @@
             "date": "2026-12-02",
             "price": 151.78,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 156.99,
+            "src": "close"
           }
         ]
       },
       {
         "ticker": "CPRT",
         "name": "Copart",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-12-02",
         "since_price": 30.23,
         "since_label": "Discovered Dec 2 (Dec 1 close)",
@@ -2773,13 +2829,24 @@
             "date": "2026-12-02",
             "price": 29.66,
             "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 27.77,
+            "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-04",
+          "price": 27.77,
+          "label": "Passed Dec 4 at the Dec 3 close (decision made before the open)"
+        }
       },
       {
         "ticker": "DCI",
         "name": "Donaldson",
-        "group": "candidate",
+        "group": "watch",
         "since": "2026-12-03",
         "since_price": 90.87,
         "since_label": "Discovered Dec 3 (Dec 2 close)",
@@ -2787,6 +2854,11 @@
           {
             "date": "2026-12-02",
             "price": 90.87,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 92.15,
             "src": "close"
           }
         ]
@@ -3114,6 +3186,55 @@
         "ticker": "DCI",
         "title": "VIG adds DCI to watch",
         "detail": "Record quarter and raised FY27 EPS and margin guidance (issuer, Dec 2). About 21x guided EPS; watch, no entry level."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "VICR",
+        "title": "CEO tracks VICR (case #011)",
+        "detail": "Dashboard decision. MONITOR / MORE EVIDENCE REQUIRED: needs license economics, a price base after the Dec 4 selloff and verified valuation before any entry level."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "DCI",
+        "title": "CEO keeps DCI on watch",
+        "detail": "Dashboard decision. Stays on the discovery watchlist; no decide-by date."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "CPRT",
+        "title": "CEO passes on CPRT",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked from the Dec 3 close ($27.77)."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "AEHR",
+        "title": "CEO passes on AEHR",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked from the Dec 3 close ($57.18)."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "IESC",
+        "title": "CEO passes on IESC",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked from the Dec 3 close ($203.25)."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "decision",
+        "ticker": "INTU",
+        "title": "Paper ticket: BUY INTU (PT-001)",
+        "detail": "First trial ticket. Dec 3 close $272.51 at or below the ~$276 valuation tier and above the $252.84 invalidation. Buy limit 276.00, good for 3 sessions (Dec 4, 7, 8). Stop 252.84. Simulated only."
+      },
+      {
+        "date": "2026-12-04",
+        "type": "price",
+        "ticker": null,
+        "title": "AI-infrastructure names slide Dec 4",
+        "detail": "Intraday Dec 4 (quote pages, 15-min delayed): VICR -9.9%, NVT -6.2%, WCC -3.4%, SPY -1.2%. Reported cause: AI spending worries. Observation only."
       }
     ],
     "accuracy": {
@@ -3459,6 +3580,50 @@
           "horizon_days": 30,
           "start_price": 53.71,
           "note": "Start price is the Dec 2 close."
+        },
+        {
+          "id": "CEO-011",
+          "source": "CEO",
+          "ticker": "VICR",
+          "date": "2026-12-04",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 30,
+          "start_price": 156.99,
+          "note": "Start price is the Dec 3 close (decision made before the Dec 4 open)."
+        },
+        {
+          "id": "CEO-012",
+          "source": "CEO",
+          "ticker": "CPRT",
+          "date": "2026-12-04",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": 27.77,
+          "note": "Start price is the Dec 3 close (decision made before the Dec 4 open)."
+        },
+        {
+          "id": "CEO-013",
+          "source": "CEO",
+          "ticker": "AEHR",
+          "date": "2026-12-04",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 30,
+          "start_price": 57.18,
+          "note": "Start price is the Dec 3 close (decision made before the Dec 4 open)."
+        },
+        {
+          "id": "CEO-014",
+          "source": "CEO",
+          "ticker": "IESC",
+          "date": "2026-12-04",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 30,
+          "start_price": 203.25,
+          "note": "Start price is the Dec 3 close (decision made before the Dec 4 open)."
         }
       ],
       "thresholds_recorded": "2026-12-02"
@@ -3486,6 +3651,11 @@
         {
           "date": "2026-12-02",
           "price": 738.86,
+          "src": "close"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 739.18,
           "src": "close"
         }
       ]
@@ -3558,9 +3728,9 @@
         "date": "2026-12-17",
         "ticker": "ACN",
         "type": "earnings",
-        "title": "Fiscal Q1 FY27 results, call 8:00 AM ET (UNVERIFIED: date from a secondary preview citing Accenture's IR calendar)",
-        "state": "DISCOVERED",
-        "source": "ifyouspent.com preview, Nov 27, 2026, citing investor.accenture.com events calendar",
+        "title": "Fiscal Q1 FY27 results, call 8:00 AM ET",
+        "state": "VERIFIED",
+        "source": "Accenture newsroom, \"Accenture to Announce First-Quarter Fiscal 2027 Results\", Dec 1, 2026",
         "first_seen": "2026-12-03",
         "watch_for": "Organic growth, new bookings incl. AI and pricing commentary: the evidence case #008 needs to move toward AWAITING ENTRY."
       },
@@ -3578,7 +3748,7 @@
   },
   "paper": {
     "id": "VIG-PT-001",
-    "status": "SETUP",
+    "status": "ACTIVE",
     "start": "2026-12-03",
     "review": "2027-01-08",
     "simulator": "Investopedia Stock Simulator, private game",
@@ -3596,32 +3766,32 @@
       {
         "id": "G1",
         "criterion": "Zero breaches of the trial's trading and sizing rules",
-        "status": "PENDING"
+        "status": "ON TRACK"
       },
       {
         "id": "G2",
         "criterion": "At least 90% of entry and exit signals ticketed on the day the condition was first met",
-        "status": "PENDING"
+        "status": "ON TRACK"
       },
       {
         "id": "G3",
         "criterion": "Every ticket placed in the simulator the same session; simulator matches the VIG book at each Friday check",
-        "status": "PENDING"
+        "status": "ON TRACK"
       },
       {
         "id": "G4",
         "criterion": "Price data fresh-mark share at least 95% over the trial",
-        "status": "PENDING"
+        "status": "AT RISK"
       },
       {
         "id": "G5",
         "criterion": "Every stop honored within one session; book drawdown no worse than 10%",
-        "status": "PENDING"
+        "status": "ON TRACK"
       },
       {
         "id": "G6",
         "criterion": "Book return reported against SPY with every closed trade explained (more than 5 points behind SPY extends the trial 30 days)",
-        "status": "PENDING"
+        "status": "ON TRACK"
       },
       {
         "id": "G7",
@@ -3629,7 +3799,25 @@
         "status": "PENDING"
       }
     ],
-    "trades": [],
-    "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding."
+    "trades": [
+      {
+        "id": "PT-001",
+        "ticker": "INTU",
+        "case_id": "006",
+        "side": "BUY",
+        "signal_date": "2026-12-04",
+        "signal": "Dec 3 close $272.51 is at or below the ~$276 valuation tier (12x the FY27 non-GAAP EPS guide midpoint of $23.00) and above the $252.84 invalidation; the Dec 3 low of $263.13 held above $252.84; no cut to the FY27 guide found. (The tier was first met on the Dec 1 close of $273.72, before the trial's first run; the Dec 2 close of $276.53 was above it.)",
+        "order": "Buy limit 276.00, good for 3 sessions (Dec 4, Dec 7, Dec 8)",
+        "status": "TICKET",
+        "entry_date": null,
+        "entry_price": null,
+        "stop": 252.84,
+        "exit_date": null,
+        "exit_price": null,
+        "exit_reason": null
+      }
+    ],
+    "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding.",
+    "go_live_note": "Friday check Dec 4, 2026: G4 AT RISK (fresh closes 91% on Dec 3 vs the 95% target). G7 stays PENDING until the CEO sets real-money amounts."
   }
 }
