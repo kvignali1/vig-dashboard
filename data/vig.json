@@ -3088,6 +3088,13 @@
         "detail": "Single decision vocabulary, Drive and vault sync, Gate 4 text, weekly record convention, explicit accuracy calls, price backbone pilot, decision queue, catalyst calendar and theme check. Dual-force production still waits on Gate 5."
       },
       {
+        "date": "2026-12-02",
+        "type": "decision",
+        "ticker": null,
+        "title": "Paper trading trial authorized",
+        "detail": "The CEO authorized simulated entries and exits for tracked cases that reach their entry zones (VIG-PT-001). Go-live review Jan 8, 2027."
+      },
+      {
         "date": "2026-12-03",
         "type": "decision",
         "ticker": "GTLB",
@@ -3568,5 +3575,61 @@
         "watch_for": "Not a thesis event; listed for completeness."
       }
     ]
+  },
+  "paper": {
+    "id": "VIG-PT-001",
+    "status": "SETUP",
+    "start": "2026-12-03",
+    "review": "2027-01-08",
+    "simulator": "Investopedia Stock Simulator, private game",
+    "authorized": "CEO, 2026-12-02. Simulated trades only.",
+    "rules": [
+      "Long only: U.S. stocks and ETFs. No margin, short selling or options.",
+      "Only tracked cases with a Watch or Buy disposition, a concrete entry zone and an invalidation level are eligible.",
+      "Buy ticket: limit at the top of the entry zone, good for three sessions. VIG counts it filled at the limit only if a session trades at or below it.",
+      "Exit ticket: at market, after a close below the stop (the case's invalidation level or 12% below entry, whichever is higher) or when the case's exit condition is met. Counted at that session's close.",
+      "No averaging down. Equal starter positions with fixed caps per stock and theme, at most four open, and a cash floor. Sizes are kept privately, not on this page.",
+      "The simulator takes whole shares only. When one share costs more than the per-stock cap, the trade is scored in the VIG book only and marked \"book only\".",
+      "The CEO places every simulator order. VIG issues tickets and keeps the scored book; it never places orders."
+    ],
+    "go_live": [
+      {
+        "id": "G1",
+        "criterion": "Zero breaches of the trial's trading and sizing rules",
+        "status": "PENDING"
+      },
+      {
+        "id": "G2",
+        "criterion": "At least 90% of entry and exit signals ticketed on the day the condition was first met",
+        "status": "PENDING"
+      },
+      {
+        "id": "G3",
+        "criterion": "Every ticket placed in the simulator the same session; simulator matches the VIG book at each Friday check",
+        "status": "PENDING"
+      },
+      {
+        "id": "G4",
+        "criterion": "Price data fresh-mark share at least 95% over the trial",
+        "status": "PENDING"
+      },
+      {
+        "id": "G5",
+        "criterion": "Every stop honored within one session; book drawdown no worse than 10%",
+        "status": "PENDING"
+      },
+      {
+        "id": "G6",
+        "criterion": "Book return reported against SPY with every closed trade explained (more than 5 points behind SPY extends the trial 30 days)",
+        "status": "PENDING"
+      },
+      {
+        "id": "G7",
+        "criterion": "CEO sets the real-money amounts in writing",
+        "status": "PENDING"
+      }
+    ],
+    "trades": [],
+    "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding."
   }
 }
