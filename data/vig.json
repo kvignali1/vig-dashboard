@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -396,6 +396,22 @@
       "bear": "About 29.7x trailing GAAP earnings (quote page) at the top of a $76.55-$113.63 52-week range; trading revenue is cyclical; non-GAAP expenses grew 12% organic; no pullback or base to define risk",
       "levels": "Dec 4 close $111.24 (last trade 4:10 PM ET); 52-week high $113.63. Observation only; no entry level proposed. A pullback that defines support, or a valuation tier from verified forward EPS, would be needed before any entry plan.",
       "next": "2026-12-08"
+    },
+    {
+      "record": "VIG-OD-20261206-001",
+      "ticker": "COST",
+      "exchange": "NASDAQ",
+      "name": "Costco Wholesale Corporation",
+      "lane": "Tactical",
+      "first_seen": "2026-12-06",
+      "decide_by": "2026-12-20",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): under-covered Consumer staples; strong November comps four sessions before Q1 FY27 results, but a 53x multiple leaves no defined entry",
+      "thesis": "Membership warehouse with steady traffic and share gains. November comparable sales +9.7% reported, +8.0% excluding gas and FX; U.S. +8.7% adjusted (issuer release, Dec 2, 2026). October four-week comps +7.3% adjusted. Q1 FY27 results call Thursday Dec 10, 2:00 PM PT (Costco IR event page, as reported Nov 26).",
+      "bull": "Comps running near 8% adjusted into the print; membership fee income and renewal rates are the profit engine; the stock is within 2% of its 52-week high going into results",
+      "bear": "About 53x trailing earnings (quote page) for high-single-digit growth; Costco gives no guidance, so the stock trades on comps already published; a merely in-line quarter can reprice a premium multiple",
+      "levels": "Dec 4 close $1,105.04; 52-week range $844.06-$1,123.67. Observation only; no entry level proposed before results. A post-results pullback that builds a base, or a breakout above $1,123.67 that holds, would be needed before any entry plan.",
+      "next": "2026-12-11"
     }
   ],
   "prices": {
@@ -415,9 +431,9 @@
       },
       {
         "ticker": "AGLT",
-        "price": 8.77,
-        "as_of": "2026-12-03 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 8.54,
+        "as_of": "2026-12-04 close",
+        "source": "massive.com quote page (15-min delayed), confirmed by Stock Alarm Pro"
       },
       {
         "ticker": "DLTR",
@@ -427,9 +443,9 @@
       },
       {
         "ticker": "A",
-        "price": 181.73,
-        "as_of": "2026-12-03 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 184.37,
+        "as_of": "2026-12-04 close",
+        "source": "massive.com quote page (15-min delayed), confirmed by Stock Alarm Pro"
       },
       {
         "ticker": "CAH",
@@ -451,9 +467,9 @@
       },
       {
         "ticker": "IESC",
-        "price": 203.25,
-        "as_of": "2026-12-03 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 193.52,
+        "as_of": "2026-12-04 close",
+        "source": "Stock Alarm Pro quote (fallback; prior close matches the series)"
       },
       {
         "ticker": "NVT",
@@ -481,9 +497,9 @@
       },
       {
         "ticker": "ACN",
-        "price": 231.38,
-        "as_of": "2026-12-02 9:59 AM ET intraday",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 256.63,
+        "as_of": "2026-12-04 close",
+        "source": "Stock Alarm Pro quote (fallback; prior close matches the series)"
       },
       {
         "ticker": "INTU",
@@ -532,6 +548,12 @@
         "price": 111.24,
         "as_of": "2026-12-04 close",
         "source": "massive.com quote page (15-min delayed); last trade 4:10 PM ET"
+      },
+      {
+        "ticker": "COST",
+        "price": 1105.04,
+        "as_of": "2026-12-04 close",
+        "source": "massive.com quote page (15-min delayed)"
       }
     ],
     "symbols": {
@@ -556,14 +578,15 @@
       "VICR": "NASDAQ:VICR",
       "CPRT": "NASDAQ:CPRT",
       "DCI": "NYSE:DCI",
-      "NDAQ": "NASDAQ:NDAQ"
+      "NDAQ": "NASDAQ:NDAQ",
+      "COST": "NASDAQ:COST"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "massive.com quote pages (15-minute delayed; 'at close' price). Stooq daily CSV was tried first and refused (blocked from this environment) on Dec 3, 4 and 5. Dec 4 marks: 18 of 22 tickers fresh (82%); AGLT, A, IESC and ACN skipped (pages stale, no Dec 4 close).",
+      "data_source": "massive.com quote pages (15-minute delayed; 'at close' price). Stooq daily CSV was tried first and returned no data again on Dec 6 (blocked or empty from this environment; also refused Dec 3-5). Dec 4 marks completed Dec 6: 22 of 22 tickers plus SPY (100%). The four Dec 5 gaps were filled from weekend quotes: A $184.37 and AGLT $8.54 (massive.com close, matching Stock Alarm Pro); ACN $256.63 and IESC $193.52 (Stock Alarm Pro weekend quote, prior close matching the recorded series; massive.com pages were stale, and its ACN daily series showed $257.73, a 0.4% difference). Data note: massive.com's IESC page lists a Dec 3 close of $210.70 versus the $203.25 mark recorded Dec 4; Stock Alarm Pro shows $203.25 as the prior close. Existing mark kept, discrepancy unresolved.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2029,6 +2052,69 @@
           }
         ],
         "price_used": "111.24 (Dec 4 close)"
+      },
+      {
+        "ticker": "COST",
+        "o": 4,
+        "o_unknown": 0,
+        "r": 1,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-12-06",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (balance sheet and regulatory not assessed from filings this run).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Nov comps +8.0% ex gas/FX, U.S. +8.7% (issuer, Dec 2, 2026)."
+          },
+          {
+            "v": 1,
+            "e": "Warehouse openings and membership growth continue (issuer reporting; counts not re-read this run)."
+          },
+          {
+            "v": 1,
+            "e": "Membership model with high renewal rates; scale purchasing advantage."
+          },
+          {
+            "v": 0,
+            "e": "About 53x trailing P/E (quote page, Dec 4)."
+          },
+          {
+            "v": 1,
+            "e": "Q1 FY27 results Dec 10, found before the catalyst; within 2% of the 52-week high."
+          },
+          {
+            "v": 0,
+            "e": "Liquid (about 2.5M shares a day) but extended near the high with no base."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": null,
+            "e": "Not assessed from the 10-K this run."
+          },
+          {
+            "v": 0,
+            "e": "Comps steady for consecutive months; no execution issue found."
+          },
+          {
+            "v": 1,
+            "e": "Premium multiple leaves downside on any slowdown."
+          },
+          {
+            "v": 0,
+            "e": "Large-cap liquidity."
+          },
+          {
+            "v": null,
+            "e": "Not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Model and drivers well disclosed monthly."
+          }
+        ],
+        "price_used": "1105.04 (Dec 4 close)"
       }
     ]
   },
@@ -2398,6 +2484,11 @@
             "date": "2026-12-03",
             "price": 8.77,
             "src": "close"
+          },
+          {
+            "date": "2026-12-04",
+            "price": 8.54,
+            "src": "close"
           }
         ]
       },
@@ -2462,6 +2553,11 @@
           {
             "date": "2026-12-03",
             "price": 181.73,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-04",
+            "price": 184.37,
             "src": "close"
           }
         ]
@@ -2589,6 +2685,11 @@
           {
             "date": "2026-12-03",
             "price": 203.25,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-04",
+            "price": 193.52,
             "src": "close"
           }
         ],
@@ -2804,6 +2905,11 @@
             "date": "2026-12-02",
             "price": 231.38,
             "src": "intraday"
+          },
+          {
+            "date": "2026-12-04",
+            "price": 256.63,
+            "src": "close"
           }
         ]
       },
@@ -3045,6 +3151,21 @@
           {
             "date": "2026-12-04",
             "price": 111.24,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco Wholesale Corporation",
+        "group": "candidate",
+        "since": "2026-12-06",
+        "since_price": 1105.04,
+        "since_label": "Discovered Dec 6 (Dec 4 close)",
+        "marks": [
+          {
+            "date": "2026-12-04",
+            "price": 1105.04,
             "src": "close"
           }
         ]
@@ -3442,6 +3563,20 @@
         "ticker": "NDAQ",
         "title": "VIG adds NDAQ to watch",
         "detail": "Under-covered Financials. Q3 organic revenue +14%, ARR +14% (issuer, Oct 22). About 29.7x trailing earnings at the 52-week high; watch, no entry level. Decide by Dec 19."
+      },
+      {
+        "date": "2026-12-06",
+        "type": "tracking",
+        "ticker": "COST",
+        "title": "VIG adds COST to watch",
+        "detail": "Under-covered Consumer staples, found before its Dec 10 Q1 FY27 results. November comps +8.0% ex gas/FX (issuer, Dec 2). About 53x trailing earnings; watch, no entry level. Decide by Dec 20."
+      },
+      {
+        "date": "2026-12-06",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 4 closes completed (22 of 22)",
+        "detail": "Filled the four Dec 4 gaps from weekend quotes: A $184.37, AGLT $8.54, ACN $256.63, IESC $193.52. No session on Dec 5-6."
       }
     ],
     "accuracy": {
@@ -3898,7 +4033,8 @@
       "VICR": "AI / data-center",
       "CPRT": "Industrials",
       "DCI": "Industrials",
-      "NDAQ": "Financials"
+      "NDAQ": "Financials",
+      "COST": "Consumer staples"
     },
     "under_covered": [
       "Financials",
@@ -3938,14 +4074,14 @@
         "watch_for": "Custom AI silicon and data-center guidance vs. 26 upward estimate revisions; a miss would undercut the pre-earnings setup. CEO passed on MRVL Dec 2; outcome tracked on the Timeline."
       },
       {
-        "date": "2026-12-17",
-        "ticker": "ACN",
-        "type": "earnings",
-        "title": "Fiscal Q1 FY27 results, call 8:00 AM ET",
-        "state": "VERIFIED",
-        "source": "Accenture newsroom, \"Accenture to Announce First-Quarter Fiscal 2027 Results\", Dec 1, 2026",
-        "first_seen": "2026-12-03",
-        "watch_for": "Organic growth, new bookings incl. AI and pricing commentary: the evidence case #008 needs to move toward AWAITING ENTRY."
+        "date": "2026-12-06",
+        "ticker": "NDAQ",
+        "type": "other",
+        "title": "Launch of 23/5 trading on Nasdaq (overnight session from Sunday evening)",
+        "state": "SCHEDULED",
+        "source": "Nasdaq Q3 2026 results release, Oct 22, 2026; re-confirmed by 24/7 Wall St, \"Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6\", Nov 30, 2026",
+        "first_seen": "2026-12-05",
+        "watch_for": "Early volume and any operational problems; a smooth start supports the volume-growth leg of the watch thesis."
       },
       {
         "date": "2026-12-09",
@@ -3958,14 +4094,24 @@
         "watch_for": "Not a thesis event; listed for completeness."
       },
       {
-        "date": "2026-12-06",
-        "ticker": "NDAQ",
-        "type": "other",
-        "title": "Planned launch of 23/5 trading on Nasdaq",
+        "date": "2026-12-10",
+        "ticker": "COST",
+        "type": "earnings",
+        "title": "Q1 FY27 results, call 2:00 PM PT",
         "state": "SCHEDULED",
-        "source": "Nasdaq Q3 2026 results release, Oct 22, 2026 (planned date; not re-confirmed this run)",
-        "first_seen": "2026-12-05",
-        "watch_for": "Early volume and any operational problems; a smooth start supports the volume-growth leg of the watch thesis."
+        "source": "Costco IR event page, as reported by ifyouspent.com \"Costco earnings: what to watch\", Nov 26, 2026 (release time not stated)",
+        "first_seen": "2026-12-06",
+        "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level."
+      },
+      {
+        "date": "2026-12-17",
+        "ticker": "ACN",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results, call 8:00 AM ET",
+        "state": "VERIFIED",
+        "source": "Accenture newsroom, \"Accenture to Announce First-Quarter Fiscal 2027 Results\", Dec 1, 2026",
+        "first_seen": "2026-12-03",
+        "watch_for": "Organic growth, new bookings incl. AI and pricing commentary: the evidence case #008 needs to move toward AWAITING ENTRY."
       }
     ]
   },
