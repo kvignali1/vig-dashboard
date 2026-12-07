@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -412,6 +412,22 @@
       "bear": "About 53x trailing earnings (quote page) for high-single-digit growth; Costco gives no guidance, so the stock trades on comps already published; a merely in-line quarter can reprice a premium multiple",
       "levels": "Dec 4 close $1,105.04; 52-week range $844.06-$1,123.67. Observation only; no entry level proposed before results. A post-results pullback that builds a base, or a breakout above $1,123.67 that holds, would be needed before any entry plan.",
       "next": "2026-12-11"
+    },
+    {
+      "record": "VIG-OD-20261207-001",
+      "ticker": "LNG",
+      "exchange": "NYSE",
+      "name": "Cheniere Energy, Inc.",
+      "lane": "Tactical",
+      "first_seen": "2026-12-07",
+      "decide_by": "2026-12-21",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): under-covered Energy; S&P 500 inclusion effective Dec 21 and raised 2026 guidance, but the stock is at its 52-week high after a +4.7% after-hours jump, so no defined entry",
+      "thesis": "Largest U.S. LNG exporter. Q3 2026: revenue $6.17B, consolidated adjusted EBITDA $1.90B, distributable cash flow $1.23B; 2026 guidance raised to $8.75-9.25B EBITDA and $6.05-6.55B DCF; quarterly dividend raised to $0.625; about $1.8B of buybacks year to date; Corpus Christi Stage 3 finished ahead of schedule, adding over 20% capacity (issuer 8-K, Q3 2026 results, call Oct 29). Joins the S&P 500 before the open Dec 21 (S&P DJI, Dec 4).",
+      "bull": "Index funds must buy an estimated $11.7B of stock (Bloomberg Intelligence, as reported Dec 4) before Dec 21; contracted cash flows fund buybacks and a growing dividend; Trains 8-9 under construction add more capacity in 2H 2028",
+      "bear": "Shares rose 4.7% after hours on the news (reported Dec 4) and sit near the $330.73 52-week high, so much of the index demand may be priced; inclusion moves often fade after the effective date; about $24B of debt; a global LNG supply wave could pressure marketing margins (not quantified)",
+      "levels": "Dec 4 close $324.64 (Motley Fool quote page, read Dec 7); 52-week range $186.20-$330.73. Observation only; no entry level proposed. A post-Dec 21 pullback that holds above the $330.73 breakout, or a base after any fade, would be needed before any entry plan.",
+      "next": "2026-12-22"
     }
   ],
   "prices": {
@@ -554,6 +570,12 @@
         "price": 1105.04,
         "as_of": "2026-12-04 close",
         "source": "massive.com quote page (15-min delayed)"
+      },
+      {
+        "ticker": "LNG",
+        "price": 324.64,
+        "as_of": "2026-12-04 close",
+        "source": "Motley Fool quote page (read Dec 7, 2026; close dated 2026-12-04)"
       }
     ],
     "symbols": {
@@ -579,14 +601,15 @@
       "CPRT": "NASDAQ:CPRT",
       "DCI": "NYSE:DCI",
       "NDAQ": "NASDAQ:NDAQ",
-      "COST": "NASDAQ:COST"
+      "COST": "NASDAQ:COST",
+      "LNG": "NYSE:LNG"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "massive.com quote pages (15-minute delayed; 'at close' price). Stooq daily CSV was tried first and returned no data again on Dec 6 (blocked or empty from this environment; also refused Dec 3-5). Dec 4 marks completed Dec 6: 22 of 22 tickers plus SPY (100%). The four Dec 5 gaps were filled from weekend quotes: A $184.37 and AGLT $8.54 (massive.com close, matching Stock Alarm Pro); ACN $256.63 and IESC $193.52 (Stock Alarm Pro weekend quote, prior close matching the recorded series; massive.com pages were stale, and its ACN daily series showed $257.73, a 0.4% difference). Data note: massive.com's IESC page lists a Dec 3 close of $210.70 versus the $203.25 mark recorded Dec 4; Stock Alarm Pro shows $203.25 as the prior close. Existing mark kept, discrepancy unresolved.",
+      "data_source": "massive.com quote pages (15-minute delayed; 'at close' price). Stooq daily CSV was tried first and refused again Dec 7 (robots-disallowed from this environment; also refused Dec 3-6). Dec 7 run (Monday, before the close): no new completed session since Dec 4, so no marks appended; Dec 4 stands at 22 of 22 plus SPY (100%). Monday spot check vs a second source: COST Dec 4 close $1,105.04 matches StockAnalysis exactly; NVDA $138.81 matches Motley Fool (Dec 4); SPY Dec 4 change -1.50% matches the reported -1.5% S&P 500 drop (Stocktwits, Dec 4); DIS Dec 3 close $129.95 vs about $129.96 implied by a Dec 4 9:35 AM report (0.01%). AMZN: no second source found. No difference above 0.5%. New candidate LNG Dec 4 close $324.64 from the Motley Fool quote page (Stooq and massive.com not used for it). Data note carried: IESC Dec 3 discrepancy ($210.70 massive.com vs $203.25 recorded) still unresolved.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2115,6 +2138,69 @@
           }
         ],
         "price_used": "1105.04 (Dec 4 close)"
+      },
+      {
+        "ticker": "LNG",
+        "o": 4,
+        "o_unknown": 0,
+        "r": 2,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-07",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (leverage ratios not assessed from the 10-Q this run).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "2026 EBITDA and DCF guidance raised; Stage 3 adds over 20% capacity (issuer, Q3 2026)."
+          },
+          {
+            "v": 1,
+            "e": "Midscale Trains 8-9 58.6% complete, 2H 2028; SPL expansion FERC final EIS issued Sept 2026 (FID pending)."
+          },
+          {
+            "v": 1,
+            "e": "Scale U.S. LNG exporter with long-term contracted volumes (issuer reporting)."
+          },
+          {
+            "v": 0,
+            "e": "About 22.6x trailing earnings at the 52-week high (quote page, Dec 4)."
+          },
+          {
+            "v": 1,
+            "e": "S&P 500 inclusion effective Dec 21, found before the effective date; dividend +12%."
+          },
+          {
+            "v": 0,
+            "e": "Liquid large cap, but extended at the high after an after-hours gap; no base."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": null,
+            "e": "About $23.9B total debt at Sept 30 with $307M repaid YTD and $1.8B buybacks; leverage ratio not assessed."
+          },
+          {
+            "v": 0,
+            "e": "Stage 3 finished ahead of schedule and within budget."
+          },
+          {
+            "v": 1,
+            "e": "Inclusion-driven gains often fade after the effective date; at the 52-week high."
+          },
+          {
+            "v": 0,
+            "e": "Large-cap liquidity."
+          },
+          {
+            "v": 0,
+            "e": "SPL expansion needs FERC and DOE approvals; core operations not affected. No governance issue found."
+          },
+          {
+            "v": 1,
+            "e": "Effect of the coming global LNG supply wave on margins not quantified; Dec 4 close from a single quote page."
+          }
+        ],
+        "price_used": "324.64 (Dec 4 close)"
       }
     ]
   },
@@ -3169,6 +3255,21 @@
             "src": "close"
           }
         ]
+      },
+      {
+        "ticker": "LNG",
+        "name": "Cheniere Energy, Inc.",
+        "group": "candidate",
+        "since": "2026-12-07",
+        "since_price": 324.64,
+        "since_label": "Discovered Dec 7 (Dec 4 close)",
+        "marks": [
+          {
+            "date": "2026-12-04",
+            "price": 324.64,
+            "src": "close"
+          }
+        ]
       }
     ],
     "events": [
@@ -3577,6 +3678,20 @@
         "ticker": null,
         "title": "Dec 4 closes completed (22 of 22)",
         "detail": "Filled the four Dec 4 gaps from weekend quotes: A $184.37, AGLT $8.54, ACN $256.63, IESC $193.52. No session on Dec 5-6."
+      },
+      {
+        "date": "2026-12-07",
+        "type": "tracking",
+        "ticker": "LNG",
+        "title": "VIG adds LNG to watch",
+        "detail": "Under-covered Energy, found before its Dec 21 S&P 500 inclusion. 2026 guidance raised, dividend +12% (issuer, Q3 2026). At the 52-week high after a +4.7% after-hours jump; watch, no entry level. Decide by Dec 21."
+      },
+      {
+        "date": "2026-12-07",
+        "type": "price",
+        "ticker": null,
+        "title": "No new session to mark; Monday spot check passed",
+        "detail": "Run on Monday morning before the close, so Dec 4 remains the latest completed session (22 of 22 plus SPY already marked). Second-source spot check: COST, NVDA, SPY and DIS agree within 0.5%; AMZN had no second source."
       }
     ],
     "accuracy": {
@@ -4034,7 +4149,8 @@
       "CPRT": "Industrials",
       "DCI": "Industrials",
       "NDAQ": "Financials",
-      "COST": "Consumer staples"
+      "COST": "Consumer staples",
+      "LNG": "Energy"
     },
     "under_covered": [
       "Financials",
@@ -4078,10 +4194,10 @@
         "ticker": "NDAQ",
         "type": "other",
         "title": "Launch of 23/5 trading on Nasdaq (overnight session from Sunday evening)",
-        "state": "SCHEDULED",
+        "state": "RESOLVED",
         "source": "Nasdaq Q3 2026 results release, Oct 22, 2026; re-confirmed by 24/7 Wall St, \"Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6\", Nov 30, 2026",
         "first_seen": "2026-12-05",
-        "watch_for": "Early volume and any operational problems; a smooth start supports the volume-growth leg of the watch thesis."
+        "watch_for": "Early volume and any operational problems; a smooth start supports the volume-growth leg of the watch thesis. RESOLVED: Nasdaq states the transition to 23/5 trading occurred Sunday Dec 6, 2026, no delay reported (nasdaq.com/23-5-trading, read Dec 7). Volume impact not yet measurable."
       },
       {
         "date": "2026-12-09",
@@ -4092,6 +4208,16 @@
         "source": "massive.com DCI quote page, Dec 3, 2026",
         "first_seen": "2026-12-03",
         "watch_for": "Not a thesis event; listed for completeness."
+      },
+      {
+        "date": "2026-12-09",
+        "ticker": "NVDA",
+        "type": "other",
+        "title": "Extended deadline for the delayed fiscal Q3 FY27 10-Q (NT 10-Q filed Dec 4)",
+        "state": "VERIFIED",
+        "source": "Nvidia Form NT 10-Q, SEC, Dec 4, 2026 (sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm), as reported by StockAnalysis Dec 4-5, 2026",
+        "first_seen": "2026-12-07",
+        "watch_for": "Whether the 10-Q is filed by Dec 9 and what the material-weakness and export-control disclosures say; a further delay or any restatement would bear on the HOLD case's governance risk."
       },
       {
         "date": "2026-12-10",
@@ -4112,6 +4238,26 @@
         "source": "Accenture newsroom, \"Accenture to Announce First-Quarter Fiscal 2027 Results\", Dec 1, 2026",
         "first_seen": "2026-12-03",
         "watch_for": "Organic growth, new bookings incl. AI and pricing commentary: the evidence case #008 needs to move toward AWAITING ENTRY."
+      },
+      {
+        "date": "2026-12-21",
+        "ticker": "LNG",
+        "type": "index",
+        "title": "Joins the S&P 500 before the open (quarterly rebalance)",
+        "state": "VERIFIED",
+        "source": "S&P Dow Jones Indices press release, Dec 4, 2026",
+        "first_seen": "2026-12-07",
+        "watch_for": "Index-fund demand (about $11.7B estimated, Bloomberg Intelligence as reported Dec 4) is mostly bought by the Dec 18 close; a fade after Dec 21 is the usual risk."
+      },
+      {
+        "date": "2027-01-01",
+        "ticker": "VICR",
+        "type": "other",
+        "title": "Hyperscaler Vertical Power Delivery license takes effect",
+        "state": "VERIFIED",
+        "source": "Vicor release \"Vicor Announces New VPD License\", GlobeNewswire, Nov 30, 2026",
+        "first_seen": "2026-12-07",
+        "watch_for": "Any disclosure of royalty terms or revenue; the release gave none, which is the case's first evidence gap."
       }
     ]
   },
