@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -428,6 +428,22 @@
       "bear": "Shares rose 4.7% after hours on the news (reported Dec 4) and sit near the $330.73 52-week high, so much of the index demand may be priced; inclusion moves often fade after the effective date; about $24B of debt; a global LNG supply wave could pressure marketing margins (not quantified)",
       "levels": "Dec 4 close $324.64 (Motley Fool quote page, read Dec 7); 52-week range $186.20-$330.73. Observation only; no entry level proposed. A post-Dec 21 pullback that holds above the $330.73 breakout, or a base after any fade, would be needed before any entry plan.",
       "next": "2026-12-22"
+    },
+    {
+      "record": "VIG-OD-20261208-001",
+      "ticker": "GIS",
+      "exchange": "NYSE",
+      "name": "General Mills, Inc.",
+      "lane": "Long-term",
+      "first_seen": "2026-12-08",
+      "decide_by": "2026-12-22",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term, pre-catalyst): under-covered Consumer staples at about 10-11x the FY27 EPS guide and a ~7.4% yield near the 52-week low, found before Dec 17 fiscal Q2 results; profits are still falling and the dividend is in question, so no entry level",
+      "thesis": "Large packaged-food maker (about $18B fiscal 2026 net sales). Q1 FY27 (quarter ended Aug 30, 2026): net sales $4.39B (-3%), organic flat, adjusted operating profit -11% and adjusted EPS $0.75 (-13%) in constant currency; full-year FY27 outlook reaffirmed: organic sales -1.5% to +0.5%, adjusted EPS $3.00-3.20, free cash flow conversion about 95% (issuer 8-K, Sept 23, 2026). Fiscal Q2 results Dec 17 (issuer release, Nov 19).",
+      "bull": "At $33.20 the stock trades near 10.7x the $3.10 EPS guide midpoint, near the $31.18 52-week low (down from $49.59); management reaffirmed the guide in September and reports 'improving retail sales trends' (Sept 8); a reaffirmed outlook and dividend on Dec 17 could re-rate a heavily de-rated name",
+      "bear": "Earnings are still declining (adjusted operating profit guided -8% to -13%); about $13.6B of debt against $433M cash (Aug 30); buybacks paused in Q1; a Piper Sandler analyst flagged dividend risk (reported Nov 30) and the stock fell 4.2% that day; volume pressure in packaged food may be structural",
+      "levels": "Dec 7 close $33.20 (massive.com quote page, previous close read Dec 8); 52-week range $31.18-$49.59. Observation only; no entry level proposed. After Dec 17, a reaffirmed FY27 guide and unchanged dividend with the stock holding above $31.18 would be needed before any entry plan; a close below $31.18 or a dividend cut ends the watch.",
+      "next": "2026-12-18"
     }
   ],
   "prices": {
@@ -435,147 +451,153 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 254.52,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 255.26,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "NVDA",
-        "price": 138.81,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 130.87,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "AGLT",
-        "price": 8.54,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed), confirmed by Stock Alarm Pro"
+        "price": 8.87,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "DLTR",
-        "price": 152.82,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 150.17,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "A",
-        "price": 184.37,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed), confirmed by Stock Alarm Pro"
+        "price": 184.95,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "CAH",
-        "price": 270.11,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 268.01,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "WCC",
-        "price": 323.06,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 309.0,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "ORA",
-        "price": 92.32,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 90.54,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "IESC",
-        "price": 193.52,
-        "as_of": "2026-12-04 close",
-        "source": "Stock Alarm Pro quote (fallback; prior close matches the series)"
+        "price": 183.39,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "NVT",
-        "price": 112.09,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 109.31,
+        "as_of": "2026-12-07 close",
+        "source": "Stock Alarm Pro quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "DKS",
-        "price": 142.54,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 138.81,
+        "as_of": "2026-12-07 close",
+        "source": "Stock Alarm Pro quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "MRVL",
-        "price": 151.91,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 146.71,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "REGN",
-        "price": 1018.84,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 1035.23,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "ACN",
-        "price": 256.63,
-        "as_of": "2026-12-04 close",
-        "source": "Stock Alarm Pro quote (fallback; prior close matches the series)"
+        "price": 247.95,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "INTU",
-        "price": 276.65,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 273.77,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "DIS",
-        "price": 130.03,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 132.93,
+        "as_of": "2026-12-07 close",
+        "source": "Fox Business quote page quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "GTLB",
-        "price": 53.54,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 53.71,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "AEHR",
-        "price": 51.43,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 45.89,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "VICR",
-        "price": 140.75,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 131.81,
+        "as_of": "2026-12-07 close",
+        "source": "Stock Alarm Pro quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "CPRT",
-        "price": 28.38,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 28.63,
+        "as_of": "2026-12-07 close",
+        "source": "Stock Alarm Pro quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "DCI",
-        "price": 89.37,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 88.93,
+        "as_of": "2026-12-07 close",
+        "source": "Stock Alarm Pro quote page (fallback; read Dec 8)"
       },
       {
         "ticker": "NDAQ",
-        "price": 111.24,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed); last trade 4:10 PM ET"
+        "price": 112.36,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "COST",
-        "price": 1105.04,
-        "as_of": "2026-12-04 close",
-        "source": "massive.com quote page (15-min delayed)"
+        "price": 1096.73,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
       },
       {
         "ticker": "LNG",
-        "price": 324.64,
-        "as_of": "2026-12-04 close",
-        "source": "Motley Fool quote page (read Dec 7, 2026; close dated 2026-12-04)"
+        "price": 320.56,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 7-8)"
+      },
+      {
+        "ticker": "GIS",
+        "price": 33.2,
+        "as_of": "2026-12-07 close",
+        "source": "massive.com quote page (15-min delayed; previous close read Dec 8)"
       }
     ],
     "symbols": {
@@ -602,14 +624,15 @@
       "DCI": "NYSE:DCI",
       "NDAQ": "NASDAQ:NDAQ",
       "COST": "NASDAQ:COST",
-      "LNG": "NYSE:LNG"
+      "LNG": "NYSE:LNG",
+      "GIS": "NYSE:GIS"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "massive.com quote pages (15-minute delayed; 'at close' price). Stooq daily CSV was tried first and refused again Dec 7 (robots-disallowed from this environment; also refused Dec 3-6). Dec 7 run (Monday, before the close): no new completed session since Dec 4, so no marks appended; Dec 4 stands at 22 of 22 plus SPY (100%). Monday spot check vs a second source: COST Dec 4 close $1,105.04 matches StockAnalysis exactly; NVDA $138.81 matches Motley Fool (Dec 4); SPY Dec 4 change -1.50% matches the reported -1.5% S&P 500 drop (Stocktwits, Dec 4); DIS Dec 3 close $129.95 vs about $129.96 implied by a Dec 4 9:35 AM report (0.01%). AMZN: no second source found. No difference above 0.5%. New candidate LNG Dec 4 close $324.64 from the Motley Fool quote page (Stooq and massive.com not used for it). Data note carried: IESC Dec 3 discrepancy ($210.70 massive.com vs $203.25 recorded) still unresolved.",
+      "data_source": "massive.com quote pages (15-minute delayed; for a quote read after the close, the 'previous close' field on the next morning's page). Stooq daily CSV was tried first and refused again Dec 8 (robots-disallowed; also refused Dec 3-7). Dec 8 run (Tuesday, before the close): Dec 7 closes marked 25 of 25 plus SPY (100%). massive.com pages were stale (cached Dec 2-6) for six names, so fallbacks were used: Stock Alarm Pro quote pages for NVT, VICR, CPRT, DCI, DKS (previous close read Dec 8) and the Fox Business quote page for DIS (Dec 7 close). Notes: NDAQ $112.36 and COST $1,096.73 come from massive.com quotes stamped 4:19 PM and 5:29 PM ET Dec 7 (taken as the close); GTLB previous close $53.71 read on Dec 8. LNG's Dec 4 close shows $324.61 on massive.com vs $324.64 recorded (0.01%). IESC Dec 3 discrepancy still unresolved. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2201,6 +2224,69 @@
           }
         ],
         "price_used": "324.64 (Dec 4 close)"
+      },
+      {
+        "ticker": "GIS",
+        "o": 3,
+        "o_unknown": 0,
+        "r": 3,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-08",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (governance/legal not assessed this run).",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "Organic sales flat in Q1 FY27; FY27 organic guide -1.5% to +0.5% (issuer, Sept 23)."
+          },
+          {
+            "v": 0,
+            "e": "No market-expansion driver identified; divestitures shrink the portfolio."
+          },
+          {
+            "v": 1,
+            "e": "Scale branded portfolio, about $18B FY26 net sales plus JV share (issuer, Nov 19)."
+          },
+          {
+            "v": 1,
+            "e": "About 10.7x the $3.10 FY27 EPS guide midpoint and ~7.4% yield at $33.20 (Dec 7 close)."
+          },
+          {
+            "v": 0,
+            "e": "Downtrend near the 52-week low; Dec 17 results are a catalyst but momentum is negative."
+          },
+          {
+            "v": 1,
+            "e": "Liquid large cap (about 8.6M average daily shares) near defined support at the $31.18 52-week low."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "About $13.6B debt vs $433M cash (Aug 30); buybacks paused; dividend risk flagged by an analyst (reported Nov 30)."
+          },
+          {
+            "v": 1,
+            "e": "Adjusted operating profit guided down 8-13% for FY27; Q1 adjusted EPS -13%."
+          },
+          {
+            "v": 0,
+            "e": "Already de-rated about 33% from the 52-week high."
+          },
+          {
+            "v": 0,
+            "e": "Large-cap liquidity."
+          },
+          {
+            "v": null,
+            "e": "Not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "Whether the dividend and FY27 guide hold is unknown until Dec 17."
+          }
+        ],
+        "price_used": "33.20 (Dec 7 close)"
       }
     ]
   },
@@ -2490,6 +2576,11 @@
             "date": "2026-12-04",
             "price": 254.52,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 255.26,
+            "src": "close"
           }
         ]
       },
@@ -2529,6 +2620,11 @@
           {
             "date": "2026-12-04",
             "price": 138.81,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 130.87,
             "src": "close"
           }
         ]
@@ -2575,6 +2671,11 @@
             "date": "2026-12-04",
             "price": 8.54,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 8.87,
+            "src": "close"
           }
         ]
       },
@@ -2604,6 +2705,11 @@
           {
             "date": "2026-12-04",
             "price": 152.82,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 150.17,
             "src": "close"
           }
         ]
@@ -2645,6 +2751,11 @@
             "date": "2026-12-04",
             "price": 184.37,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 184.95,
+            "src": "close"
           }
         ]
       },
@@ -2679,6 +2790,11 @@
           {
             "date": "2026-12-04",
             "price": 323.06,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 309.0,
             "src": "close"
           }
         ],
@@ -2725,6 +2841,11 @@
           {
             "date": "2026-12-04",
             "price": 92.32,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 90.54,
             "src": "close"
           }
         ],
@@ -2777,6 +2898,11 @@
             "date": "2026-12-04",
             "price": 193.52,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 183.39,
+            "src": "close"
           }
         ],
         "decision": {
@@ -2818,6 +2944,11 @@
             "date": "2026-12-04",
             "price": 112.09,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 109.31,
+            "src": "close"
           }
         ]
       },
@@ -2847,6 +2978,11 @@
           {
             "date": "2026-12-04",
             "price": 142.54,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 138.81,
             "src": "close"
           }
         ],
@@ -2890,6 +3026,11 @@
             "date": "2026-12-04",
             "price": 270.11,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 268.01,
+            "src": "close"
           }
         ]
       },
@@ -2930,6 +3071,11 @@
             "date": "2026-12-04",
             "price": 151.91,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 146.71,
+            "src": "close"
           }
         ],
         "decision": {
@@ -2966,6 +3112,11 @@
             "date": "2026-12-04",
             "price": 1018.84,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 1035.23,
+            "src": "close"
           }
         ]
       },
@@ -2995,6 +3146,11 @@
           {
             "date": "2026-12-04",
             "price": 256.63,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 247.95,
             "src": "close"
           }
         ]
@@ -3031,6 +3187,11 @@
             "date": "2026-12-04",
             "price": 276.65,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 273.77,
+            "src": "close"
           }
         ]
       },
@@ -3066,6 +3227,11 @@
             "date": "2026-12-04",
             "price": 130.03,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 132.93,
+            "src": "close"
           }
         ]
       },
@@ -3096,6 +3262,11 @@
             "date": "2026-12-04",
             "price": 53.54,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 53.71,
+            "src": "close"
           }
         ]
       },
@@ -3125,6 +3296,11 @@
           {
             "date": "2026-12-04",
             "price": 51.43,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 45.89,
             "src": "close"
           }
         ],
@@ -3162,6 +3338,11 @@
             "date": "2026-12-04",
             "price": 140.75,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 131.81,
+            "src": "close"
           }
         ]
       },
@@ -3191,6 +3372,11 @@
           {
             "date": "2026-12-04",
             "price": 28.38,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 28.63,
             "src": "close"
           }
         ],
@@ -3223,6 +3409,11 @@
             "date": "2026-12-04",
             "price": 89.37,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 88.93,
+            "src": "close"
           }
         ]
       },
@@ -3237,6 +3428,11 @@
           {
             "date": "2026-12-04",
             "price": 111.24,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 112.36,
             "src": "close"
           }
         ]
@@ -3253,6 +3449,11 @@
             "date": "2026-12-04",
             "price": 1105.04,
             "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 1096.73,
+            "src": "close"
           }
         ]
       },
@@ -3267,6 +3468,26 @@
           {
             "date": "2026-12-04",
             "price": 324.64,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-07",
+            "price": 320.56,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "GIS",
+        "name": "General Mills, Inc.",
+        "group": "candidate",
+        "since": "2026-12-08",
+        "since_price": 33.2,
+        "since_label": "Discovered Dec 8 (Dec 7 close)",
+        "marks": [
+          {
+            "date": "2026-12-07",
+            "price": 33.2,
             "src": "close"
           }
         ]
@@ -3692,6 +3913,20 @@
         "ticker": null,
         "title": "No new session to mark; Monday spot check passed",
         "detail": "Run on Monday morning before the close, so Dec 4 remains the latest completed session (22 of 22 plus SPY already marked). Second-source spot check: COST, NVDA, SPY and DIS agree within 0.5%; AMZN had no second source."
+      },
+      {
+        "date": "2026-12-08",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 7 closes marked (25 of 25 plus SPY)",
+        "detail": "massive.com quote pages for 19 names and SPY; Stock Alarm Pro fallback for NVT, VICR, CPRT, DCI and DKS; Fox Business for DIS (massive.com pages were stale). NVDA -5.7%, AEHR -10.8%, IESC -5.2%, NVT -2.5%, ACN -3.4%; REGN +1.6%, DIS +2.2%; SPY -1.0%."
+      },
+      {
+        "date": "2026-12-08",
+        "type": "tracking",
+        "ticker": "GIS",
+        "title": "VIG adds GIS to watch",
+        "detail": "Under-covered Consumer staples, found before its Dec 17 fiscal Q2 results. About 10.7x the FY27 EPS guide midpoint and ~7.4% yield near the 52-week low, but profits are falling and dividend risk has been flagged; watch, no entry level. Decide by Dec 22."
       }
     ],
     "accuracy": {
@@ -4119,6 +4354,11 @@
           "date": "2026-12-04",
           "price": 728.08,
           "src": "close"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 721.14,
+          "src": "close"
         }
       ]
     }
@@ -4150,7 +4390,8 @@
       "DCI": "Industrials",
       "NDAQ": "Financials",
       "COST": "Consumer staples",
-      "LNG": "Energy"
+      "LNG": "Energy",
+      "GIS": "Consumer staples"
     },
     "under_covered": [
       "Financials",
@@ -4238,6 +4479,16 @@
         "source": "Accenture newsroom, \"Accenture to Announce First-Quarter Fiscal 2027 Results\", Dec 1, 2026",
         "first_seen": "2026-12-03",
         "watch_for": "Organic growth, new bookings incl. AI and pricing commentary: the evidence case #008 needs to move toward AWAITING ENTRY."
+      },
+      {
+        "date": "2026-12-17",
+        "ticker": "GIS",
+        "type": "earnings",
+        "title": "Fiscal Q2 FY27 results, webcast Q&A 8:00 AM CT",
+        "state": "VERIFIED",
+        "source": "General Mills release via Business Wire, Nov 19, 2026",
+        "first_seen": "2026-12-08",
+        "watch_for": "Whether the FY27 guide ($3.00-3.20 adjusted EPS) and the dividend are kept; a cut to either ends the watch."
       },
       {
         "date": "2026-12-21",
