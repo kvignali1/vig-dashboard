@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -333,6 +333,78 @@
         "Fiscal Q4 results and backlog"
       ],
       "validation_chain": null
+    },
+    {
+      "id": "012",
+      "ticker": "NDAQ",
+      "exchange": "NASDAQ",
+      "name": "Nasdaq, Inc.",
+      "kind": "case",
+      "horizon": "Long-term, 2 to 4 years",
+      "disposition": "MORE_EVIDENCE",
+      "suggestion": "MONITOR / MORE EVIDENCE REQUIRED",
+      "suggestion_detail": "No entry yet. Needs: (1) a price structure: a pullback that builds a base with defined support, or a breakout above the former $113.63 52-week high that holds on a retest (Dec 8 close $116.02 is above it, but no retest yet); (2) a valuation tier from verified forward EPS (consensus or issuer outlook) instead of the ~30x trailing multiple; (3) Q4 2026 results (date UNVERIFIED) keeping Solutions organic growth in the mid teens.",
+      "graduation": "Reaches AWAITING ENTRY with a written entry zone or valuation tier and an invalidation level; Q4 2026 results show Solutions organic growth at or above about 15% and non-GAAP operating margin held near 57%. CEO decision required.",
+      "exit": "Solutions organic growth below 10% for a quarter; non-GAAP expense growth persistently above revenue growth; a failed breakout (sustained closes back below the $111.24 discovery close); a material regulatory or 23/5 operating problem; or a CEO decision to close.",
+      "thesis_direction": "New case (Dec 10)",
+      "last_review": "2026-12-10",
+      "next_review": "2026-12-17",
+      "summary": "Exchange operator turning into a financial-technology and data business. Q3 2026 net revenue +13% (+14% organic) to $1,481M, Solutions +17% (+18% organic), ARR +14% organic to $3.4B, non-GAAP EPS $1.04 (+18%) (issuer, Oct 22). 23/5 trading launched Dec 6 as planned. Dec 8 close $116.02, a new high above the $113.63 52-week high.",
+      "watch": [
+        "Retest of the $113.63 breakout or a base on any pullback",
+        "Verified forward EPS and valuation tier",
+        "Solutions organic growth and ARR",
+        "23/5 trading volume"
+      ],
+      "validation_chain": null
+    },
+    {
+      "id": "013",
+      "ticker": "COST",
+      "exchange": "NASDAQ",
+      "name": "Costco Wholesale",
+      "kind": "case",
+      "horizon": "Tactical, 1 to 3 months, with a long-term review after Q1 FY27 results",
+      "disposition": "MORE_EVIDENCE",
+      "suggestion": "MONITOR / MORE EVIDENCE REQUIRED",
+      "suggestion_detail": "No entry yet. Needs: (1) Q1 FY27 results (scheduled Dec 10 after the close, call 2:00 PM PT, as reported): membership fee income, renewal rates and gross margin consistent with ~8% adjusted comps; (2) a post-results price structure: a breakout above the $1,123.67 52-week high that holds on a retest, or a pullback that builds a base with defined support; (3) a valuation reference at about 53x trailing earnings.",
+      "graduation": "Reaches AWAITING ENTRY with a written entry zone and invalidation level after results; membership fee income growth and renewal rates hold or improve; adjusted comps stay near 7-8%. CEO decision required.",
+      "exit": "Q1 FY27 shows a material slowdown (adjusted comps below about 5% or falling renewal rates); a post-results break that leaves no base within the 3-month horizon; or a CEO decision to close.",
+      "thesis_direction": "New case (Dec 10)",
+      "last_review": "2026-12-10",
+      "next_review": "2026-12-11",
+      "summary": "Membership warehouse with steady traffic and share gains. November comps +9.7% reported, +8.0% excluding gas and FX (issuer, Dec 2). Q1 FY27 results after the close today, Dec 10. About 53x trailing earnings. Dec 8 close $1,085.86, about 3% below the $1,123.67 52-week high.",
+      "watch": [
+        "Q1 FY27 membership fee income and renewal rate",
+        "Gross margin",
+        "Post-results breakout above $1,123.67 or a base",
+        "December comps (early January)"
+      ],
+      "validation_chain": null
+    },
+    {
+      "id": "014",
+      "ticker": "LNG",
+      "exchange": "NYSE",
+      "name": "Cheniere Energy",
+      "kind": "case",
+      "horizon": "Tactical, 1 to 3 months around the Dec 21 S&P 500 inclusion, with a long-term review",
+      "disposition": "MORE_EVIDENCE",
+      "suggestion": "MONITOR / MORE EVIDENCE REQUIRED",
+      "suggestion_detail": "No entry yet. Needs: (1) price behavior through the Dec 21 S&P 500 inclusion: a close above the $330.73 52-week high that holds on a retest, or a base with defined support after any post-inclusion fade; (2) the leverage ratio verified from the latest 10-Q against the company's below-4.0x target; (3) an assessment of the global LNG supply wave's effect on marketing margins.",
+      "graduation": "Reaches AWAITING ENTRY with a written entry zone and invalidation level; leverage verified below 4.0x; 2027 guidance (with Q4 results, date UNVERIFIED) consistent with the raised run-rate outlook. CEO decision required.",
+      "exit": "A cut to the run-rate EBITDA/DCF outlook or the over-$30B cash forecast; leverage above the 4.0x target; no entry structure within 30 sessions after Dec 21; or a CEO decision to close.",
+      "thesis_direction": "New case (Dec 10)",
+      "last_review": "2026-12-10",
+      "next_review": "2026-12-22",
+      "summary": "Largest U.S. LNG exporter. Joins the S&P 500 before the open Dec 21 (S&P DJI, Dec 4). Nov 30: positive FID on SPL Expansion Phase 1 (Train 7, about 6.5-7.0 mtpa) and available cash through 2030 raised to over $30B, target over $30 run-rate DCF per share by the early 2030s (issuer). The after-hours inclusion jump has faded: Dec 8 close $325.79 vs the $324.64 pre-announcement close.",
+      "watch": [
+        "Price into and after Dec 21 vs the $330.73 high",
+        "Leverage vs the 4.0x target",
+        "SPL Phase 1 execution",
+        "LNG supply wave and marketing margins"
+      ],
+      "validation_chain": null
     }
   ],
   "opportunities": [
@@ -382,78 +454,13 @@
       "next": "2026-12-17"
     },
     {
-      "record": "VIG-OD-20261205-001",
-      "ticker": "NDAQ",
-      "exchange": "NASDAQ",
-      "name": "Nasdaq, Inc.",
-      "lane": "Long-term",
-      "first_seen": "2026-12-05",
-      "decide_by": "2026-12-19",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (long-term): under-covered Financials; quality growth confirmed, valuation full at the 52-week high",
-      "thesis": "Exchange operator turning into a financial-technology and data business. Q3 2026 net revenue +13% (+14% organic) to $1,481M; Solutions revenue +17% (+18% organic) to $1.17B; ARR +14% organic to $3.4B, 38% SaaS; non-GAAP EPS $1.04 (+18%); non-GAAP operating margin 57% (issuer release, Oct 22, 2026). Debt cut to about $8.7B from about $9.0B at end-2025 while returning more than $1.7B year to date.",
-      "bull": "Recurring Solutions and SaaS mix keeps double-digit organic growth with margin expansion; 23/5 trading (planned launch Dec 6, 2026, issuer) adds volume; buybacks ($2.2B left) compound per-share growth",
-      "bear": "About 29.7x trailing GAAP earnings (quote page) at the top of a $76.55-$113.63 52-week range; trading revenue is cyclical; non-GAAP expenses grew 12% organic; no pullback or base to define risk",
-      "levels": "Dec 4 close $111.24 (last trade 4:10 PM ET); 52-week high $113.63. Observation only; no entry level proposed. A pullback that defines support, or a valuation tier from verified forward EPS, would be needed before any entry plan.",
-      "next": "2026-12-08"
-    },
-    {
-      "record": "VIG-OD-20261206-001",
-      "ticker": "COST",
-      "exchange": "NASDAQ",
-      "name": "Costco Wholesale Corporation",
-      "lane": "Tactical",
-      "first_seen": "2026-12-06",
-      "decide_by": "2026-12-20",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (tactical, pre-catalyst): under-covered Consumer staples; strong November comps four sessions before Q1 FY27 results, but a 53x multiple leaves no defined entry",
-      "thesis": "Membership warehouse with steady traffic and share gains. November comparable sales +9.7% reported, +8.0% excluding gas and FX; U.S. +8.7% adjusted (issuer release, Dec 2, 2026). October four-week comps +7.3% adjusted. Q1 FY27 results call Thursday Dec 10, 2:00 PM PT (Costco IR event page, as reported Nov 26).",
-      "bull": "Comps running near 8% adjusted into the print; membership fee income and renewal rates are the profit engine; the stock is within 2% of its 52-week high going into results",
-      "bear": "About 53x trailing earnings (quote page) for high-single-digit growth; Costco gives no guidance, so the stock trades on comps already published; a merely in-line quarter can reprice a premium multiple",
-      "levels": "Dec 4 close $1,105.04; 52-week range $844.06-$1,123.67. Observation only; no entry level proposed before results. A post-results pullback that builds a base, or a breakout above $1,123.67 that holds, would be needed before any entry plan.",
-      "next": "2026-12-11"
-    },
-    {
-      "record": "VIG-OD-20261207-001",
-      "ticker": "LNG",
-      "exchange": "NYSE",
-      "name": "Cheniere Energy, Inc.",
-      "lane": "Tactical",
-      "first_seen": "2026-12-07",
-      "decide_by": "2026-12-21",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (tactical, pre-catalyst): under-covered Energy; S&P 500 inclusion effective Dec 21 and raised 2026 guidance, but the stock is at its 52-week high after a +4.7% after-hours jump, so no defined entry",
-      "thesis": "Largest U.S. LNG exporter. Q3 2026: revenue $6.17B, consolidated adjusted EBITDA $1.90B, distributable cash flow $1.23B; 2026 guidance raised to $8.75-9.25B EBITDA and $6.05-6.55B DCF; quarterly dividend raised to $0.625; about $1.8B of buybacks year to date; Corpus Christi Stage 3 finished ahead of schedule, adding over 20% capacity (issuer 8-K, Q3 2026 results, call Oct 29). Joins the S&P 500 before the open Dec 21 (S&P DJI, Dec 4).",
-      "bull": "Index funds must buy an estimated $11.7B of stock (Bloomberg Intelligence, as reported Dec 4) before Dec 21; contracted cash flows fund buybacks and a growing dividend; Trains 8-9 under construction add more capacity in 2H 2028",
-      "bear": "Shares rose 4.7% after hours on the news (reported Dec 4) and sit near the $330.73 52-week high, so much of the index demand may be priced; inclusion moves often fade after the effective date; about $24B of debt; a global LNG supply wave could pressure marketing margins (not quantified)",
-      "levels": "Dec 4 close $324.64 (Motley Fool quote page, read Dec 7); 52-week range $186.20-$330.73. Observation only; no entry level proposed. A post-Dec 21 pullback that holds above the $330.73 breakout, or a base after any fade, would be needed before any entry plan.",
-      "next": "2026-12-22"
-    },
-    {
-      "record": "VIG-OD-20261208-001",
-      "ticker": "GIS",
-      "exchange": "NYSE",
-      "name": "General Mills, Inc.",
-      "lane": "Long-term",
-      "first_seen": "2026-12-08",
-      "decide_by": "2026-12-22",
-      "status": "AWAITING CEO DECISION",
-      "proposed": "WATCH (long-term, pre-catalyst): under-covered Consumer staples at about 10-11x the FY27 EPS guide and a ~7.4% yield near the 52-week low, found before Dec 17 fiscal Q2 results; profits are still falling and the dividend is in question, so no entry level",
-      "thesis": "Large packaged-food maker (about $18B fiscal 2026 net sales). Q1 FY27 (quarter ended Aug 30, 2026): net sales $4.39B (-3%), organic flat, adjusted operating profit -11% and adjusted EPS $0.75 (-13%) in constant currency; full-year FY27 outlook reaffirmed: organic sales -1.5% to +0.5%, adjusted EPS $3.00-3.20, free cash flow conversion about 95% (issuer 8-K, Sept 23, 2026). Fiscal Q2 results Dec 17 (issuer release, Nov 19).",
-      "bull": "At $33.20 the stock trades near 10.7x the $3.10 EPS guide midpoint, near the $31.18 52-week low (down from $49.59); management reaffirmed the guide in September and reports 'improving retail sales trends' (Sept 8); a reaffirmed outlook and dividend on Dec 17 could re-rate a heavily de-rated name",
-      "bear": "Earnings are still declining (adjusted operating profit guided -8% to -13%); about $13.6B of debt against $433M cash (Aug 30); buybacks paused in Q1; a Piper Sandler analyst flagged dividend risk (reported Nov 30) and the stock fell 4.2% that day; volume pressure in packaged food may be structural",
-      "levels": "Dec 7 close $33.20 (massive.com quote page, previous close read Dec 8); 52-week range $31.18-$49.59. Observation only; no entry level proposed. After Dec 17, a reaffirmed FY27 guide and unchanged dividend with the stock holding above $31.18 would be needed before any entry plan; a close below $31.18 or a dividend cut ends the watch.",
-      "next": "2026-12-18"
-    },
-    {
       "record": "VIG-OD-20261209-001",
       "ticker": "CTAS",
       "exchange": "Nasdaq",
       "name": "Cintas Corporation",
       "lane": "Long-term",
       "first_seen": "2026-12-09",
-      "decide_by": "2026-12-23",
-      "status": "AWAITING CEO DECISION",
+      "status": "WATCHLIST (CEO 2026-12-10)",
       "proposed": "WATCH (long-term, pre-catalyst): under-covered Industrials (business services) with 8.9% organic growth, expanding margins and a raised FY27 guide, found before Dec 17 fiscal Q2 results; about 40x the FY27 EPS guide and an FTC suit to block the UniFirst deal, so no entry level",
       "thesis": "Largest U.S. uniform rental and facility-services provider (FY26 revenue $11.26B). Q1 FY27 (quarter ended Aug 31, 2026): revenue $3.01B (+10.9%), organic growth 8.9%, operating margin 23.6% (+90 bps), adjusted EPS $1.39 (+15.8%); FY27 guide raised to revenue $12.15-12.27B and adjusted EPS $5.45-5.54 (issuer release, Sept 23, 2026). Fiscal Q2 results Thu Dec 17, webcast 10 AM ET (issuer release, Dec 3, 2026).",
       "bull": "Steady high-single-digit organic growth with margin expansion and buybacks ($544.7M Q1 through Sept 22); guide raised in September; low leverage (about $2.43B debt, Aug 31); the stock trades about 5% below its $233.46 52-week high ahead of Dec 17 results",
@@ -655,7 +662,7 @@
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "massive.com quote pages (15-minute delayed; 'previous close' read the next morning, Dec 9). Stooq daily CSV tried first and refused again Dec 9 (also refused Dec 3-8). Dec 9 run (Wednesday, during the session): Dec 8 closes marked 25 of 25 plus SPY (100%). massive.com pages were stale for five names, so Stock Alarm Pro quote pages (previous close read Dec 9, about 11 AM ET) were used for ACN, DIS, NVT, DCI and WCC. Cross-checks on two sources: DLTR $149.90, GTLB $57.64, REGN $1,060.48, INTU $283.00 agree exactly. DCI $88.93 is unchanged from Dec 7 on Stock Alarm Pro (single source; flagged). Not a Monday: no spot check.",
+      "data_source": "Dec 10 run (Thursday, during the session): NO MARKS for the Dec 9 session (0 of 26 tracked names plus SPY, 0%). Stooq daily CSV was refused again (also Dec 3-9), and this run could not reach the quote pages used before (massive.com, Stock Alarm Pro) or StockAnalysis history pages. No price was estimated. Through Dec 9: massive.com quote pages (15-minute delayed; previous close read the next morning) with Stock Alarm Pro fallback; Dec 8 closes marked 25 of 25 plus SPY (100%).",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3611,7 +3618,7 @@
       {
         "ticker": "NDAQ",
         "name": "Nasdaq, Inc.",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-05",
         "since_price": 111.24,
         "since_label": "Discovered Dec 5 (Dec 4 close)",
@@ -3636,7 +3643,7 @@
       {
         "ticker": "COST",
         "name": "Costco Wholesale Corporation",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-06",
         "since_price": 1105.04,
         "since_label": "Discovered Dec 6 (Dec 4 close)",
@@ -3661,7 +3668,7 @@
       {
         "ticker": "LNG",
         "name": "Cheniere Energy, Inc.",
-        "group": "candidate",
+        "group": "case",
         "since": "2026-12-07",
         "since_price": 324.64,
         "since_label": "Discovered Dec 7 (Dec 4 close)",
@@ -3686,7 +3693,7 @@
       {
         "ticker": "GIS",
         "name": "General Mills, Inc.",
-        "group": "candidate",
+        "group": "passed",
         "since": "2026-12-08",
         "since_price": 33.2,
         "since_label": "Discovered Dec 8 (Dec 7 close)",
@@ -3701,12 +3708,18 @@
             "price": 32.72,
             "src": "close"
           }
-        ]
+        ],
+        "decision": {
+          "type": "PASS",
+          "date": "2026-12-10",
+          "price": 32.72,
+          "label": "Passed Dec 10 (decision made the evening of Dec 9); price is the Dec 8 close, the latest VIG mark (the Dec 9 close could not be retrieved this run)"
+        }
       },
       {
         "ticker": "CTAS",
         "name": "Cintas Corporation",
-        "group": "candidate",
+        "group": "watch",
         "since": "2026-12-09",
         "since_price": 221.75,
         "since_label": "Discovered Dec 9 (Dec 8 close)",
@@ -4167,6 +4180,48 @@
         "ticker": "CTAS",
         "title": "VIG adds CTAS to watch",
         "detail": "Under-covered Industrials, found before its Dec 17 fiscal Q2 results. 8.9% organic growth and a raised FY27 guide, but about 40x earnings and an FTC suit to block the UniFirst deal; watch, no entry level. Decide by Dec 23."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "decision",
+        "ticker": "NDAQ",
+        "title": "CEO tracks NDAQ (case #012)",
+        "detail": "Dashboard decision. MONITOR / MORE EVIDENCE REQUIRED: needs a retest of the $113.63 breakout or a base, and a valuation tier from verified forward EPS, before any entry level."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "decision",
+        "ticker": "COST",
+        "title": "CEO tracks COST (case #013)",
+        "detail": "Dashboard decision. MONITOR / MORE EVIDENCE REQUIRED: Q1 FY27 results after today's close, then a breakout that holds above $1,123.67 or a post-results base, before any entry level."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "decision",
+        "ticker": "LNG",
+        "title": "CEO tracks LNG (case #014)",
+        "detail": "Dashboard decision. MONITOR / MORE EVIDENCE REQUIRED: needs price behavior through the Dec 21 S&P 500 inclusion and verified leverage before any entry level."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "decision",
+        "ticker": "GIS",
+        "title": "CEO passes on GIS",
+        "detail": "Dashboard decision. Discovery monitoring stopped; outcome tracked from the Dec 8 close ($32.72), the latest VIG mark."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "decision",
+        "ticker": "CTAS",
+        "title": "CEO keeps CTAS on watch",
+        "detail": "Dashboard decision. Stays on the discovery watchlist; no decide-by date. Fiscal Q2 results Dec 17."
+      },
+      {
+        "date": "2026-12-10",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 9 closes not marked (0 of 26 plus SPY)",
+        "detail": "Stooq daily CSV and the quote pages used in earlier runs (massive.com, StockAnalysis) could not be reached from this run. No price estimated; every ticker skipped for Dec 9. From a market recap (swingfolio, Dec 9): S&P 500 index +0.01% to 7,258.07; NVDA +2.28%, AMZN -0.72% (percent changes only, not recorded as marks)."
       }
     ],
     "accuracy": {
@@ -4556,6 +4611,50 @@
           "horizon_days": 30,
           "start_price": 203.25,
           "note": "Start price is the Dec 3 close (decision made before the Dec 4 open)."
+        },
+        {
+          "id": "CEO-015",
+          "source": "CEO",
+          "ticker": "NDAQ",
+          "date": "2026-12-10",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 90,
+          "start_price": 116.02,
+          "note": "Start price is the Dec 8 close, the latest VIG mark (decision made the evening of Dec 9; the Dec 9 close could not be retrieved this run)."
+        },
+        {
+          "id": "CEO-016",
+          "source": "CEO",
+          "ticker": "COST",
+          "date": "2026-12-10",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 30,
+          "start_price": 1085.86,
+          "note": "Start price is the Dec 8 close, the latest VIG mark (decision made the evening of Dec 9; the Dec 9 close could not be retrieved this run)."
+        },
+        {
+          "id": "CEO-017",
+          "source": "CEO",
+          "ticker": "LNG",
+          "date": "2026-12-10",
+          "call": "TRACK",
+          "direction": "up",
+          "horizon_days": 30,
+          "start_price": 325.79,
+          "note": "Start price is the Dec 8 close, the latest VIG mark (decision made the evening of Dec 9; the Dec 9 close could not be retrieved this run)."
+        },
+        {
+          "id": "CEO-018",
+          "source": "CEO",
+          "ticker": "GIS",
+          "date": "2026-12-10",
+          "call": "PASS",
+          "direction": "down",
+          "horizon_days": 90,
+          "start_price": 32.72,
+          "note": "Start price is the Dec 8 close, the latest VIG mark (decision made the evening of Dec 9; the Dec 9 close could not be retrieved this run)."
         }
       ],
       "thresholds_recorded": "2026-12-02"
@@ -4701,10 +4800,10 @@
         "ticker": "NVDA",
         "type": "other",
         "title": "Extended deadline for the delayed fiscal Q3 FY27 10-Q (NT 10-Q filed Dec 4)",
-        "state": "VERIFIED",
+        "state": "RESOLVED",
         "source": "Nvidia Form NT 10-Q, SEC, Dec 4, 2026 (sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm), as reported by StockAnalysis Dec 4-5, 2026",
         "first_seen": "2026-12-07",
-        "watch_for": "Whether the 10-Q is filed by Dec 9 and what the material-weakness and export-control disclosures say; a further delay or any restatement would bear on the HOLD case's governance risk. As of the morning of Dec 9, VIG found no report that the 10-Q had been filed; the next run checks EDGAR."
+        "watch_for": "Whether the 10-Q is filed by Dec 9 and what the material-weakness and export-control disclosures say; a further delay or any restatement would bear on the HOLD case's governance risk. As of the morning of Dec 9, VIG found no report that the 10-Q had been filed; the next run checks EDGAR. RESOLVED: the 10-Q was reported filed Dec 9, the last day of the extension, with Q3 results unchanged (no restatement) and SEC, Justice Department, Commerce and state inquiries disclosed (explainx.ai, Dec 9, relaying the filing; not yet checked on EDGAR). HOLD case #003 unchanged."
       },
       {
         "date": "2026-12-10",
@@ -4714,7 +4813,7 @@
         "state": "SCHEDULED",
         "source": "Costco IR event page, as reported by ifyouspent.com \"Costco earnings: what to watch\", Nov 26, 2026 (release time not stated)",
         "first_seen": "2026-12-06",
-        "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level."
+        "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level. Promoted to case #013 on Dec 10; results after today's close."
       },
       {
         "date": "2026-12-17",
@@ -4840,6 +4939,6 @@
       }
     ],
     "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding.",
-    "go_live_note": "Friday check Dec 4, 2026: G4 AT RISK (fresh closes 91% on Dec 3 vs the 95% target). G7 stays PENDING until the CEO sets real-money amounts."
+    "go_live_note": "Friday check Dec 4, 2026: G4 AT RISK (fresh closes 91% on Dec 3 vs the 95% target). G7 stays PENDING until the CEO sets real-money amounts. Dec 10 run: no Dec 9 bars could be retrieved, so tickets, fills and stops were not evaluated for the Dec 9 session; G4 fresh-mark share falls (0 of 27 marks for Dec 9)."
   }
 }
