@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -371,9 +371,9 @@
       "graduation": "Reaches AWAITING ENTRY with a written entry zone and invalidation level after results; membership fee income growth and renewal rates hold or improve; adjusted comps stay near 7-8%. CEO decision required.",
       "exit": "Q1 FY27 shows a material slowdown (adjusted comps below about 5% or falling renewal rates); a post-results break that leaves no base within the 3-month horizon; or a CEO decision to close.",
       "thesis_direction": "New case (Dec 10)",
-      "last_review": "2026-12-10",
-      "next_review": "2026-12-11",
-      "summary": "Membership warehouse with steady traffic and share gains. November comps +9.7% reported, +8.0% excluding gas and FX (issuer, Dec 2). Q1 FY27 results after the close today, Dec 10. About 53x trailing earnings. Dec 8 close $1,085.86, about 3% below the $1,123.67 52-week high.",
+      "last_review": "2026-12-11",
+      "next_review": "2026-12-18",
+      "summary": "Membership warehouse with steady traffic and share gains. Q1 FY27 (reported Dec 10, issuer 8-K): adjusted comps +7.7% total, +8.3% U.S.; membership fees +6.2% to $1.412B; EPS $5.66 includes about $0.73 of one-time tax benefits and tariff refunds (about $4.93 without them). Renewal rate 92.4% U.S./Canada (as reported). Dec 10 close $1,066.32, about 5% below the $1,123.67 52-week high. Results satisfy evidence item (1); no post-results price structure yet.",
       "watch": [
         "Q1 FY27 membership fee income and renewal rate",
         "Gross margin",
@@ -558,9 +558,9 @@
       },
       {
         "ticker": "INTU",
-        "price": 283.0,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 284.44,
+        "as_of": "2026-12-09 close",
+        "source": "Yahoo Finance historical prices page (daily bar), read Dec 11"
       },
       {
         "ticker": "DIS",
@@ -606,9 +606,9 @@
       },
       {
         "ticker": "COST",
-        "price": 1085.86,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 1066.32,
+        "as_of": "2026-12-10 close",
+        "source": "TradingKey, Dec 11, 2026 (reported close)"
       },
       {
         "ticker": "LNG",
@@ -662,7 +662,7 @@
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 10 run (Thursday, during the session): NO MARKS for the Dec 9 session (0 of 26 tracked names plus SPY, 0%). Stooq daily CSV was refused again (also Dec 3-9), and this run could not reach the quote pages used before (massive.com, Stock Alarm Pro) or StockAnalysis history pages. No price was estimated. Through Dec 9: massive.com quote pages (15-minute delayed; previous close read the next morning) with Stock Alarm Pro fallback; Dec 8 closes marked 25 of 25 plus SPY (100%).",
+      "data_source": "Dec 11 run (Friday, during the session): Stooq daily CSV and massive.com refused by this environment's network policy (HTTP 403); live quote pages returned only stale stored copies. Fallback used: closes found by web search, one source per mark, never estimated. Dec 9 backfill: INTU 284.44 and SPY 724.75 (Yahoo Finance historical prices, daily bars). Dec 10: SPY 703.72 (Fed Up Report closing recap, Dec 10, citing the daily bar; S&P 500 -2.91% to 7,046.57) and COST 1,066.32 (TradingKey, Dec 11). Fresh marks for Dec 10: 2 of 27 (COST, SPY; 7%). All other tracked names skipped for Dec 9 and Dec 10. Through Dec 8: massive.com quote pages, 100%.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3360,6 +3360,11 @@
             "date": "2026-12-08",
             "price": 283.0,
             "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 284.44,
+            "src": "close"
           }
         ]
       },
@@ -3661,6 +3666,11 @@
           {
             "date": "2026-12-08",
             "price": 1085.86,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 1066.32,
             "src": "close"
           }
         ]
@@ -4222,6 +4232,20 @@
         "ticker": null,
         "title": "Dec 9 closes not marked (0 of 26 plus SPY)",
         "detail": "Stooq daily CSV and the quote pages used in earlier runs (massive.com, StockAnalysis) could not be reached from this run. No price estimated; every ticker skipped for Dec 9. From a market recap (swingfolio, Dec 9): S&P 500 index +0.01% to 7,258.07; NVDA +2.28%, AMZN -0.72% (percent changes only, not recorded as marks)."
+      },
+      {
+        "date": "2026-12-11",
+        "type": "tracking",
+        "ticker": "COST",
+        "title": "COST Q1 FY27 results reviewed",
+        "detail": "Adjusted comps +7.7%, membership fees +6.2%, one-time items about $0.73 of the $5.66 EPS (issuer 8-K, Dec 10). Evidence item (1) met; still needs a post-results price structure. Disposition unchanged (More Evidence Required)."
+      },
+      {
+        "date": "2026-12-11",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 10 closes: 2 of 27 marked; Dec 9 partly backfilled",
+        "detail": "Broad selloff Dec 10: S&P 500 -2.91% to 7,046.57, SPY 703.72. Marked COST and SPY for Dec 10, INTU and SPY for Dec 9. Other names skipped: the usual price sources are blocked from this run. No price estimated."
       }
     ],
     "accuracy": {
@@ -4703,6 +4727,16 @@
           "date": "2026-12-08",
           "price": 724.36,
           "src": "close"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 724.75,
+          "src": "close"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 703.72,
+          "src": "close"
         }
       ]
     }
@@ -4810,10 +4844,10 @@
         "ticker": "COST",
         "type": "earnings",
         "title": "Q1 FY27 results, call 2:00 PM PT",
-        "state": "SCHEDULED",
+        "state": "RESOLVED",
         "source": "Costco IR event page, as reported by ifyouspent.com \"Costco earnings: what to watch\", Nov 26, 2026 (release time not stated)",
         "first_seen": "2026-12-06",
-        "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level. Promoted to case #013 on Dec 10; results after today's close."
+        "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level. Promoted to case #013 on Dec 10; results after today's close. RESOLVED: reported Dec 10 (8-K Ex. 99.1): net sales $74.36B (+12.7%), adjusted comps +7.7% total / +8.3% U.S., membership fees $1.412B (+6.2%), EPS $5.66 incl. about $0.47 tax benefits and $0.26 IEEPA tariff refunds; renewal 92.4% U.S./Canada (as reported by TradingKey). Stock closed $1,066.32 on Dec 10 (-1.38%), below the $1,123.67 high; little after-hours move."
       },
       {
         "date": "2026-12-17",
@@ -4897,7 +4931,7 @@
       {
         "id": "G3",
         "criterion": "Every ticket placed in the simulator the same session; simulator matches the VIG book at each Friday check",
-        "status": "ON TRACK"
+        "status": "AT RISK"
       },
       {
         "id": "G4",
@@ -4939,6 +4973,6 @@
       }
     ],
     "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding.",
-    "go_live_note": "Friday check Dec 4, 2026: G4 AT RISK (fresh closes 91% on Dec 3 vs the 95% target). G7 stays PENDING until the CEO sets real-money amounts. Dec 10 run: no Dec 9 bars could be retrieved, so tickets, fills and stops were not evaluated for the Dec 9 session; G4 fresh-mark share falls (0 of 27 marks for Dec 9)."
+    "go_live_note": "Friday check Dec 11, 2026: G1 ON TRACK (no breaches). G2 ON TRACK (no missed signal found; Dec 9-10 entry checks were partial for lack of bars). G3 AT RISK (the simulator fill for PT-001 has not been reported a week after it filled). G4 AT RISK (Dec 9: 2 of 27 after backfill; Dec 10: 2 of 27; well below the 95% target). G5 ON TRACK (INTU closed $284.44 on Dec 9, above the $252.84 stop; the Dec 10 close was not retrieved). G6 ON TRACK (book ahead of SPY through Dec 9). G7 PENDING until the CEO sets real-money amounts."
   }
 }
