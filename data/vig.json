@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -467,6 +467,22 @@
       "bear": "About 40x the $5.50 EPS guide midpoint leaves little room for a miss; in early December (complaint dated Dec 2, FTC case page Dec 3) the FTC, seven states and D.C. sued in federal court to block the $5.5B UniFirst acquisition (ftc.gov), and the companies agreed to delay the deal pending the court; deal costs are excluded from guidance and cannot be estimated (issuer)",
       "levels": "Dec 8 close $221.75 (Stock Alarm Pro, previous close read Dec 9); 52-week range $161.16-$233.46. Observation only; no entry level proposed. After Dec 17, a raised or reaffirmed FY27 guide with a close above the $233.46 52-week high would be the first level to assess; a cut to the FY27 guide ends the watch.",
       "next": "2026-12-18"
+    },
+    {
+      "record": "VIG-OD-20261212-001",
+      "ticker": "MU",
+      "exchange": "Nasdaq",
+      "name": "Micron Technology",
+      "lane": "Tactical",
+      "first_seen": "2026-12-12",
+      "decide_by": "2026-12-26",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): found before Dec 17 fiscal Q1 FY27 results; record guidance and about 8x trailing earnings, but a peak-cycle debate, falling target prices and a 13.5% implied earnings move, so no entry level",
+      "thesis": "AI-driven memory upcycle. Fiscal Q4 FY26 revenue $54.23B, non-GAAP gross margin 87.0%, non-GAAP EPS $33.42; fiscal Q1 FY27 guide revenue $61.5B +/- $1.5B, gross margin about 86.25%, EPS $38.15 +/- $1.00 (company guidance from the Sept 30 release, as reported by Gotrade, Dec 7, 2026). Results Thu Dec 17 after the close (as reported). Stock about 40% below its June record close after the AI-funding selloff.",
+      "bull": "If Dec 17 results meet the guide and the next-quarter outlook holds pricing, the stock trades at about 8x trailing earnings (Gotrade) with a buyback eligible to resume; Dec 11 rebound of 6.6% with chips",
+      "bear": "Markets price these earnings as a cyclical peak: Deutsche Bank, Citi and RBC cut targets to $1,000 on NAND pricing and AI-spending concerns, Bernstein downgraded to Market Perform (as reported Dec 12); flash prices slipping (UBS, as reported); the company expects double-digit PC and smartphone unit declines; Fed hiking; options imply a 13.5% move",
+      "levels": "Dec 11 close $756.75 (Gotrade); 52-week range $221.69-$1,255.00 (Gotrade). Observation only; no entry level. After Dec 17, a guide at or above $61.5B for the next quarter with a close holding above the Dec 11 rebound level would be the first structure to assess; a revenue guide below the current quarter ends the watch.",
+      "next": "2026-12-18"
     }
   ],
   "prices": {
@@ -474,15 +490,15 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 259.43,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 252.39,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "NVDA",
-        "price": 129.86,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 125.57,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "AGLT",
@@ -492,117 +508,117 @@
       },
       {
         "ticker": "DLTR",
-        "price": 149.9,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 147.88,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "A",
-        "price": 184.04,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 176.63,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "CAH",
-        "price": 269.39,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 267.29,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "WCC",
-        "price": 311.5,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 297.39,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "ORA",
-        "price": 90.61,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 81.46,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "IESC",
-        "price": 183.97,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 178.05,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "NVT",
-        "price": 109.35,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 109.13,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "DKS",
-        "price": 141.48,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 133.66,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "MRVL",
-        "price": 146.79,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 148.86,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "REGN",
-        "price": 1060.48,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 1041.1,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "ACN",
-        "price": 251.95,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 240.05,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "INTU",
-        "price": 284.44,
-        "as_of": "2026-12-09 close",
-        "source": "Yahoo Finance historical prices page (daily bar), read Dec 11"
+        "price": 277.49,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "DIS",
-        "price": 133.07,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 131.7,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "GTLB",
-        "price": 57.64,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 50.32,
+        "as_of": "2026-12-10 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "AEHR",
-        "price": 43.29,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 44.78,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "VICR",
-        "price": 134.0,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 127.33,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "CPRT",
-        "price": 29.68,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 30.58,
+        "as_of": "2026-12-09 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "DCI",
-        "price": 88.93,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 87.74,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "NDAQ",
-        "price": 116.02,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 111.33,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "COST",
@@ -612,21 +628,27 @@
       },
       {
         "ticker": "LNG",
-        "price": 325.79,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 309.21,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "GIS",
-        "price": 32.72,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 31.54,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       },
       {
         "ticker": "CTAS",
-        "price": 221.75,
-        "as_of": "2026-12-08 close",
-        "source": "Stock Alarm Pro quote page (previous close read Dec 9)"
+        "price": 223.09,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+      },
+      {
+        "ticker": "MU",
+        "price": 756.75,
+        "as_of": "2026-12-11 close",
+        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
       }
     ],
     "symbols": {
@@ -655,14 +677,15 @@
       "COST": "NASDAQ:COST",
       "LNG": "NYSE:LNG",
       "GIS": "NYSE:GIS",
-      "CTAS": "NASDAQ:CTAS"
+      "CTAS": "NASDAQ:CTAS",
+      "MU": "NASDAQ:MU"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 11 run (Friday, during the session): Stooq daily CSV and massive.com refused by this environment's network policy (HTTP 403); live quote pages returned only stale stored copies. Fallback used: closes found by web search, one source per mark, never estimated. Dec 9 backfill: INTU 284.44 and SPY 724.75 (Yahoo Finance historical prices, daily bars). Dec 10: SPY 703.72 (Fed Up Report closing recap, Dec 10, citing the daily bar; S&P 500 -2.91% to 7,046.57) and COST 1,066.32 (TradingKey, Dec 11). Fresh marks for Dec 10: 2 of 27 (COST, SPY; 7%). All other tracked names skipped for Dec 9 and Dec 10. Through Dec 8: massive.com quote pages, 100%.",
+      "data_source": "Dec 12 run (Saturday): Stooq daily CSV still refused by this environment's network policy (HTTP 403). Source used for all stocks: Gotrade (heygotrade.com) U.S. stock pages, which state each session's open and regular-session close; read Dec 12. Dec 11 closes for 17 of 26 stocks; pages for A, NVDA, IESC, NVT, ACN, GTLB still showed Dec 10 (recorded as Dec 10 backfill), CPRT showed Dec 9 (backfill), COST showed Dec 10 (already marked), AGLT page failed. SPY Dec 11 705.29 from the Twelve Data SPY daily bar (Gotrade's SPY page was still on Dec 10); it matched Gotrade/Yahoo on Dec 10 (703.50). Fresh Dec 11 marks: 18 of 27 (67%). Skipped for Dec 11: A, NVDA, AGLT, IESC, NVT, ACN, GTLB, CPRT, COST. No price estimated.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2380,6 +2403,69 @@
           }
         ],
         "price_used": "221.75 (Dec 8 close)"
+      },
+      {
+        "ticker": "MU",
+        "o": 3,
+        "o_unknown": 2,
+        "r": 2,
+        "r_unknown": 3,
+        "complete": false,
+        "as_of": "2026-12-12",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (durability, competitive position, balance sheet, execution and regulatory not verified this run).",
+        "o_categories": [
+          {
+            "v": null,
+            "e": "Guided revenue +353% y/y is cyclical pricing; durability through 2027 not evidenced."
+          },
+          {
+            "v": 1,
+            "e": "AI data-center memory demand; core data center unit revenue $18.00B in FQ4 FY26 (as reported, Gotrade Dec 7)."
+          },
+          {
+            "v": null,
+            "e": "Bernstein says reliance on conventional DRAM leaves it more exposed than SK hynix (as reported); not verified."
+          },
+          {
+            "v": 1,
+            "e": "About 8.0x trailing P/E at $756.75 (Gotrade); about 40% below the June record."
+          },
+          {
+            "v": 1,
+            "e": "Fiscal Q1 FY27 results Dec 17 (as reported); buyback eligible to resume; +6.6% Dec 11."
+          },
+          {
+            "v": 0,
+            "e": "Very liquid (about 35.6M average shares) but no base or defined support after the drawdown."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": null,
+            "e": "Balance sheet not checked this run."
+          },
+          {
+            "v": null,
+            "e": "Prior-quarter delivery against guide not verified this run."
+          },
+          {
+            "v": 1,
+            "e": "Peak-cycle earnings: three target cuts to $1,000, flash prices slipping, PC and phone units falling (as reported)."
+          },
+          {
+            "v": 1,
+            "e": "Options imply a 13.5% earnings move; 52-week range $221.69-$1,255.00."
+          },
+          {
+            "v": null,
+            "e": "Export-control and China exposure not assessed this run."
+          },
+          {
+            "v": 0,
+            "e": "Guidance and consensus are explicit and the Dec 17 report resolves the main question."
+          }
+        ],
+        "price_used": "756.75 (Dec 11 close, Gotrade)"
       }
     ]
   },
@@ -2679,6 +2765,11 @@
             "date": "2026-12-08",
             "price": 259.43,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 252.39,
+            "src": "close"
           }
         ]
       },
@@ -2728,6 +2819,11 @@
           {
             "date": "2026-12-08",
             "price": 129.86,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 125.57,
             "src": "close"
           }
         ]
@@ -2824,6 +2920,11 @@
             "date": "2026-12-08",
             "price": 149.9,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 147.88,
+            "src": "close"
           }
         ]
       },
@@ -2874,6 +2975,11 @@
             "date": "2026-12-08",
             "price": 184.04,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 176.63,
+            "src": "close"
           }
         ]
       },
@@ -2918,6 +3024,11 @@
           {
             "date": "2026-12-08",
             "price": 311.5,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 297.39,
             "src": "close"
           }
         ],
@@ -2974,6 +3085,11 @@
           {
             "date": "2026-12-08",
             "price": 90.61,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 81.46,
             "src": "close"
           }
         ],
@@ -3036,6 +3152,11 @@
             "date": "2026-12-08",
             "price": 183.97,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 178.05,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3087,6 +3208,11 @@
             "date": "2026-12-08",
             "price": 109.35,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 109.13,
+            "src": "close"
           }
         ]
       },
@@ -3126,6 +3252,11 @@
           {
             "date": "2026-12-08",
             "price": 141.48,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 133.66,
             "src": "close"
           }
         ],
@@ -3179,6 +3310,11 @@
             "date": "2026-12-08",
             "price": 269.39,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 267.29,
+            "src": "close"
           }
         ]
       },
@@ -3229,6 +3365,11 @@
             "date": "2026-12-08",
             "price": 146.79,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 148.86,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3275,6 +3416,11 @@
             "date": "2026-12-08",
             "price": 1060.48,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 1041.1,
+            "src": "close"
           }
         ]
       },
@@ -3314,6 +3460,11 @@
           {
             "date": "2026-12-08",
             "price": 251.95,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 240.05,
             "src": "close"
           }
         ]
@@ -3365,6 +3516,11 @@
             "date": "2026-12-09",
             "price": 284.44,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 277.49,
+            "src": "close"
           }
         ]
       },
@@ -3410,6 +3566,11 @@
             "date": "2026-12-08",
             "price": 133.07,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 131.7,
+            "src": "close"
           }
         ]
       },
@@ -3450,6 +3611,11 @@
             "date": "2026-12-08",
             "price": 57.64,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 50.32,
+            "src": "close"
           }
         ]
       },
@@ -3489,6 +3655,11 @@
           {
             "date": "2026-12-08",
             "price": 43.29,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 44.78,
             "src": "close"
           }
         ],
@@ -3536,6 +3707,11 @@
             "date": "2026-12-08",
             "price": 134.0,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 127.33,
+            "src": "close"
           }
         ]
       },
@@ -3575,6 +3751,11 @@
           {
             "date": "2026-12-08",
             "price": 29.68,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 30.58,
             "src": "close"
           }
         ],
@@ -3617,6 +3798,11 @@
             "date": "2026-12-08",
             "price": 88.93,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 87.74,
+            "src": "close"
           }
         ]
       },
@@ -3641,6 +3827,11 @@
           {
             "date": "2026-12-08",
             "price": 116.02,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 111.33,
             "src": "close"
           }
         ]
@@ -3697,6 +3888,11 @@
             "date": "2026-12-08",
             "price": 325.79,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 309.21,
+            "src": "close"
           }
         ]
       },
@@ -3716,6 +3912,11 @@
           {
             "date": "2026-12-08",
             "price": 32.72,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 31.54,
             "src": "close"
           }
         ],
@@ -3737,6 +3938,26 @@
           {
             "date": "2026-12-08",
             "price": 221.75,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 223.09,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "group": "candidate",
+        "since": "2026-12-12",
+        "since_price": 756.75,
+        "since_label": "Discovered Dec 12 (Dec 11 close)",
+        "marks": [
+          {
+            "date": "2026-12-11",
+            "price": 756.75,
             "src": "close"
           }
         ]
@@ -4246,6 +4467,27 @@
         "ticker": null,
         "title": "Dec 10 closes: 2 of 27 marked; Dec 9 partly backfilled",
         "detail": "Broad selloff Dec 10: S&P 500 -2.91% to 7,046.57, SPY 703.72. Marked COST and SPY for Dec 10, INTU and SPY for Dec 9. Other names skipped: the usual price sources are blocked from this run. No price estimated."
+      },
+      {
+        "date": "2026-12-12",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 11 closes: 18 of 27 marked; Dec 9-10 partly backfilled",
+        "detail": "S&P 500 +0.28% to 7,066.17 on Dec 11 (3.16% weekly loss) after a Fed quarter-point hike Dec 9; chips rebounded, oil fell about 6%. SPY 705.29. Source: Gotrade stock pages (one source for all stocks); SPY from the Twelve Data daily bar. Skipped Dec 11: A, NVDA, AGLT, IESC, NVT, ACN, GTLB, CPRT, COST. No price estimated."
+      },
+      {
+        "date": "2026-12-12",
+        "type": "tracking",
+        "ticker": "DLTR",
+        "title": "DLTR closed below $147.83 on Dec 10, back in the zone Dec 11",
+        "detail": "Dec 11 close $147.88 (+2.28%, Gotrade) implies a Dec 10 close near $144.59, below the $147.83 reassessment level. One close back at the bottom of the $147.83-149.95 zone is not yet support with buying confirmation; no paper ticket. Disposition unchanged (Watch)."
+      },
+      {
+        "date": "2026-12-12",
+        "type": "tracking",
+        "ticker": "MU",
+        "title": "New candidate: MU (tactical, pre-catalyst)",
+        "detail": "Proposed WATCH before Dec 17 fiscal Q1 FY27 results. Decide by Dec 26. Jacob makes no call (binary earnings event)."
       }
     ],
     "accuracy": {
@@ -4737,6 +4979,11 @@
           "date": "2026-12-10",
           "price": 703.72,
           "src": "close"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 705.29,
+          "src": "close"
         }
       ]
     }
@@ -4770,7 +5017,8 @@
       "COST": "Consumer staples",
       "LNG": "Energy",
       "GIS": "Consumer staples",
-      "CTAS": "Industrials"
+      "CTAS": "Industrials",
+      "MU": "AI / data-center"
     },
     "under_covered": [
       "Financials",
@@ -4878,6 +5126,16 @@
         "source": "Cintas release \"Cintas Corporation Announces Webcast for Second Quarter Fiscal Year 2027 Results\", Dec 3, 2026 (via Finviz)",
         "first_seen": "2026-12-09",
         "watch_for": "Whether the FY27 guide is raised again and any UniFirst update; a guide cut at about 40x earnings ends the watch."
+      },
+      {
+        "date": "2026-12-17",
+        "ticker": "MU",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results after the close, call 2:30 PM MT",
+        "state": "DISCOVERED",
+        "source": "Gotrade earnings preview, Dec 7, 2026; Defense World, Dec 11, 2026 (as reported; issuer release not read)",
+        "first_seen": "2026-12-12",
+        "watch_for": "Revenue against the $61.5B guide and the next-quarter guide; a guide below this quarter would confirm the cycle peak and end the watch."
       },
       {
         "date": "2026-12-21",
