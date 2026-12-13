@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -483,6 +483,22 @@
       "bear": "Markets price these earnings as a cyclical peak: Deutsche Bank, Citi and RBC cut targets to $1,000 on NAND pricing and AI-spending concerns, Bernstein downgraded to Market Perform (as reported Dec 12); flash prices slipping (UBS, as reported); the company expects double-digit PC and smartphone unit declines; Fed hiking; options imply a 13.5% move",
       "levels": "Dec 11 close $756.75 (Gotrade); 52-week range $221.69-$1,255.00 (Gotrade). Observation only; no entry level. After Dec 17, a guide at or above $61.5B for the next quarter with a close holding above the Dec 11 rebound level would be the first structure to assess; a revenue guide below the current quarter ends the watch.",
       "next": "2026-12-18"
+    },
+    {
+      "record": "VIG-OD-20261213-001",
+      "ticker": "FDS",
+      "exchange": "NYSE",
+      "name": "FactSet Research Systems",
+      "lane": "Long-term",
+      "first_seen": "2026-12-13",
+      "decide_by": "2026-12-27",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term, pre-catalyst): found before Dec 17 fiscal Q1 FY27 results; about 16x the FY27 EPS guide midpoint for a subscription data business, but AI disruption and slowing ASV growth are unresolved, and no entry level",
+      "thesis": "Durable subscription financial-data franchise in an under-covered theme (Financials). FY27 guide: organic ASV growth 5%-6.5%, revenue $2.600B-$2.625B, adjusted EPS $19.225-$19.65, margin +25 to +75 bp (reaffirmed, as reported by Earnings Whispers via Finviz, Dec 11, 2026). At the Dec 11 close of $308.14 that is about 15.9x the EPS guide midpoint. Q1 FY27 results Thu Dec 17, call 9:00 AM ET (FactSet release, GlobeNewswire, Nov 23, 2026).",
+      "bull": "If Q1 shows ASV growth holding near the guide and the first margin expansion in several years, the stock has room to re-rate from about 16x forward earnings; it has risen about 20% since the last report while the S&P 500 fell (as reported, Dec 11)",
+      "bear": "AI could cut the value of terminal-style data (Bloomberg MCP launch, lower switching costs, consumption pricing that can decouple revenue from ASV); the FY27 ASV guide implies deceleration from Q4's 7%; refinancing $500M of notes due March 2027 at higher rates is about a 2% EPS headwind; the Street already prices the high end of the guide (all as reported, Dec 11); the stock traded as low as $185 in the past year",
+      "levels": "Dec 11 close $308.14 (massive.com, At close); prior close $315.58; post-earnings high about $348; 52-week range $185.00-$348.00 (massive.com). Observation only; no entry level until the Dec 17 results set a post-earnings base. A cut to the FY27 EPS or ASV guide ends the watch.",
+      "next": "2026-12-18"
     }
   ],
   "prices": {
@@ -496,15 +512,15 @@
       },
       {
         "ticker": "NVDA",
-        "price": 125.57,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 127.53,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "AGLT",
-        "price": 8.85,
-        "as_of": "2026-12-08 close",
-        "source": "massive.com quote page (15-min delayed; previous close read Dec 8-9)"
+        "price": 10.42,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "DLTR",
@@ -514,9 +530,9 @@
       },
       {
         "ticker": "A",
-        "price": 176.63,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 176.13,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "CAH",
@@ -538,15 +554,15 @@
       },
       {
         "ticker": "IESC",
-        "price": 178.05,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 175.86,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "NVT",
-        "price": 109.13,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 110.49,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "DKS",
@@ -568,9 +584,9 @@
       },
       {
         "ticker": "ACN",
-        "price": 240.05,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 238.93,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "INTU",
@@ -586,9 +602,9 @@
       },
       {
         "ticker": "GTLB",
-        "price": 50.32,
-        "as_of": "2026-12-10 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 48.62,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "AEHR",
@@ -604,9 +620,9 @@
       },
       {
         "ticker": "CPRT",
-        "price": 30.58,
-        "as_of": "2026-12-09 close",
-        "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+        "price": 32.02,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "DCI",
@@ -622,9 +638,9 @@
       },
       {
         "ticker": "COST",
-        "price": 1066.32,
-        "as_of": "2026-12-10 close",
-        "source": "TradingKey, Dec 11, 2026 (reported close)"
+        "price": 1048.88,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       },
       {
         "ticker": "LNG",
@@ -649,6 +665,12 @@
         "price": 756.75,
         "as_of": "2026-12-11 close",
         "source": "Gotrade (heygotrade.com) US stock pages, regular-session close (read Dec 12)"
+      },
+      {
+        "ticker": "FDS",
+        "price": 308.14,
+        "as_of": "2026-12-11 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
       }
     ],
     "symbols": {
@@ -678,14 +700,15 @@
       "LNG": "NYSE:LNG",
       "GIS": "NYSE:GIS",
       "CTAS": "NASDAQ:CTAS",
-      "MU": "NASDAQ:MU"
+      "MU": "NASDAQ:MU",
+      "FDS": "NYSE:FDS"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 12 run (Saturday): Stooq daily CSV still refused by this environment's network policy (HTTP 403). Source used for all stocks: Gotrade (heygotrade.com) U.S. stock pages, which state each session's open and regular-session close; read Dec 12. Dec 11 closes for 17 of 26 stocks; pages for A, NVDA, IESC, NVT, ACN, GTLB still showed Dec 10 (recorded as Dec 10 backfill), CPRT showed Dec 9 (backfill), COST showed Dec 10 (already marked), AGLT page failed. SPY Dec 11 705.29 from the Twelve Data SPY daily bar (Gotrade's SPY page was still on Dec 10); it matched Gotrade/Yahoo on Dec 10 (703.50). Fresh Dec 11 marks: 18 of 27 (67%). Skipped for Dec 11: A, NVDA, AGLT, IESC, NVT, ACN, GTLB, CPRT, COST. No price estimated.",
+      "data_source": "Dec 13 run (Sunday; latest session Fri Dec 11): Stooq daily CSV and Gotrade both refused by this environment's network policy (HTTP 403). Source used to complete Dec 11: massive.com quote pages (Polygon data, 15-minute delayed, 'At close' bar with open, day range and previous close), read Dec 12-13. Dec 11 closes added for the nine stocks the Dec 12 run skipped: A 176.13 (price as of 7:33 PM ET, not labeled 'At close'), NVDA 127.53, AGLT 10.42, IESC 175.86, NVT 110.49, ACN 238.93, GTLB 48.62, CPRT 32.02, COST 1,048.88. Dec 10 backfill from the same pages' previous close: AGLT 9.13, CPRT 31.95, DLTR 144.59. Cross-check: massive previous closes for Dec 10 matched the Gotrade marks already recorded for A, NVDA, IESC, NVT, ACN, GTLB and COST, and its SPY Dec 11 bar matched 705.29 (Twelve Data). Fresh Dec 11 marks: 27 of 27 (100%) after backfill. No price estimated.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2466,6 +2489,69 @@
           }
         ],
         "price_used": "756.75 (Dec 11 close, Gotrade)"
+      },
+      {
+        "ticker": "FDS",
+        "o": 3,
+        "o_unknown": 2,
+        "r": 3,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-12-13",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (market expansion, competitive position, balance sheet and regulatory not verified this run).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Subscription model; FY27 organic ASV guide 5%-6.5% (as reported, Dec 11)."
+          },
+          {
+            "v": null,
+            "e": "AI products and new workflows not quantified this run."
+          },
+          {
+            "v": null,
+            "e": "Bloomberg MCP launch and lower switching costs contest its position (as reported); not verified."
+          },
+          {
+            "v": 1,
+            "e": "About 15.9x the FY27 adjusted EPS guide midpoint ($19.44) at $308.14."
+          },
+          {
+            "v": 1,
+            "e": "Q1 FY27 results Dec 17 (issuer release Nov 23); up about 20% since the last report (as reported)."
+          },
+          {
+            "v": 0,
+            "e": "Liquid (about 416K average shares) but fell 2.4% on Dec 11 and has no post-earnings base yet."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": null,
+            "e": "Leverage not checked this run; $500M notes due March 2027 to be refinanced (as reported)."
+          },
+          {
+            "v": 1,
+            "e": "Adjusted operating margin down about 180 bp in FY26; ASV growth decelerating (as reported)."
+          },
+          {
+            "v": 0,
+            "e": "About 16x forward earnings; well below the recent high."
+          },
+          {
+            "v": 1,
+            "e": "52-week range $185.00-$348.00 shows large swings."
+          },
+          {
+            "v": null,
+            "e": "Not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "Whether AI usage turns into revenue or erodes ASV is unresolved."
+          }
+        ],
+        "price_used": "308.14 (Dec 11 close, massive.com)"
       }
     ]
   },
@@ -2825,6 +2911,11 @@
             "date": "2026-12-10",
             "price": 125.57,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 127.53,
+            "src": "close"
           }
         ]
       },
@@ -2880,6 +2971,16 @@
             "date": "2026-12-08",
             "price": 8.85,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 9.13,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 10.42,
+            "src": "close"
           }
         ]
       },
@@ -2919,6 +3020,11 @@
           {
             "date": "2026-12-08",
             "price": 149.9,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 144.59,
             "src": "close"
           },
           {
@@ -2979,6 +3085,11 @@
           {
             "date": "2026-12-10",
             "price": 176.63,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 176.13,
             "src": "close"
           }
         ]
@@ -3157,6 +3268,11 @@
             "date": "2026-12-10",
             "price": 178.05,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 175.86,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3212,6 +3328,11 @@
           {
             "date": "2026-12-10",
             "price": 109.13,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 110.49,
             "src": "close"
           }
         ]
@@ -3466,6 +3587,11 @@
             "date": "2026-12-10",
             "price": 240.05,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 238.93,
+            "src": "close"
           }
         ]
       },
@@ -3616,6 +3742,11 @@
             "date": "2026-12-10",
             "price": 50.32,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 48.62,
+            "src": "close"
           }
         ]
       },
@@ -3757,6 +3888,16 @@
             "date": "2026-12-09",
             "price": 30.58,
             "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 31.95,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 32.02,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3863,6 +4004,11 @@
             "date": "2026-12-10",
             "price": 1066.32,
             "src": "close"
+          },
+          {
+            "date": "2026-12-11",
+            "price": 1048.88,
+            "src": "close"
           }
         ]
       },
@@ -3958,6 +4104,21 @@
           {
             "date": "2026-12-11",
             "price": 756.75,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "FDS",
+        "name": "FactSet Research Systems",
+        "group": "candidate",
+        "since": "2026-12-13",
+        "since_price": 308.14,
+        "since_label": "Discovered Dec 13 (Dec 11 close)",
+        "marks": [
+          {
+            "date": "2026-12-11",
+            "price": 308.14,
             "src": "close"
           }
         ]
@@ -4488,6 +4649,20 @@
         "ticker": "MU",
         "title": "New candidate: MU (tactical, pre-catalyst)",
         "detail": "Proposed WATCH before Dec 17 fiscal Q1 FY27 results. Decide by Dec 26. Jacob makes no call (binary earnings event)."
+      },
+      {
+        "date": "2026-12-13",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 11 closes completed: 27 of 27 marked",
+        "detail": "The nine stocks the Dec 12 run skipped were marked from massive.com quote pages (A, NVDA, AGLT, IESC, NVT, ACN, GTLB, CPRT, COST); Dec 10 backfilled for AGLT, CPRT and DLTR. No price estimated."
+      },
+      {
+        "date": "2026-12-13",
+        "type": "tracking",
+        "ticker": "FDS",
+        "title": "New candidate: FDS (long-term, pre-catalyst)",
+        "detail": "Proposed WATCH before Dec 17 fiscal Q1 FY27 results. Financials (under-covered theme). Decide by Dec 27. Jacob makes no call before the report."
       }
     ],
     "accuracy": {
@@ -5018,7 +5193,8 @@
       "LNG": "Energy",
       "GIS": "Consumer staples",
       "CTAS": "Industrials",
-      "MU": "AI / data-center"
+      "MU": "AI / data-center",
+      "FDS": "Financials"
     },
     "under_covered": [
       "Financials",
@@ -5109,16 +5285,6 @@
       },
       {
         "date": "2026-12-17",
-        "ticker": "GIS",
-        "type": "earnings",
-        "title": "Fiscal Q2 FY27 results, webcast Q&A 8:00 AM CT",
-        "state": "VERIFIED",
-        "source": "General Mills release via Business Wire, Nov 19, 2026",
-        "first_seen": "2026-12-08",
-        "watch_for": "Whether the FY27 guide ($3.00-3.20 adjusted EPS) and the dividend are kept; a cut to either ends the watch."
-      },
-      {
-        "date": "2026-12-17",
         "ticker": "CTAS",
         "type": "earnings",
         "title": "Fiscal Q2 FY27 results, webcast 10:00 AM ET",
@@ -5126,6 +5292,26 @@
         "source": "Cintas release \"Cintas Corporation Announces Webcast for Second Quarter Fiscal Year 2027 Results\", Dec 3, 2026 (via Finviz)",
         "first_seen": "2026-12-09",
         "watch_for": "Whether the FY27 guide is raised again and any UniFirst update; a guide cut at about 40x earnings ends the watch."
+      },
+      {
+        "date": "2026-12-17",
+        "ticker": "FDS",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results, call 9:00 AM ET",
+        "state": "VERIFIED",
+        "source": "FactSet release via GlobeNewswire, Nov 23, 2026",
+        "first_seen": "2026-12-13",
+        "watch_for": "Organic ASV growth against the 5%-6.5% guide and whether margin expands; a cut to the FY27 EPS or ASV guide ends the watch."
+      },
+      {
+        "date": "2026-12-17",
+        "ticker": "GIS",
+        "type": "earnings",
+        "title": "Fiscal Q2 FY27 results, webcast Q&A 8:00 AM CT",
+        "state": "VERIFIED",
+        "source": "General Mills release via Business Wire, Nov 19, 2026",
+        "first_seen": "2026-12-08",
+        "watch_for": "Whether the FY27 guide ($3.00-3.20 adjusted EPS) and the dividend are kept; a cut to either ends the watch."
       },
       {
         "date": "2026-12-17",
