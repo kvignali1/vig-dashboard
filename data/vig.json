@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -499,6 +499,22 @@
       "bear": "AI could cut the value of terminal-style data (Bloomberg MCP launch, lower switching costs, consumption pricing that can decouple revenue from ASV); the FY27 ASV guide implies deceleration from Q4's 7%; refinancing $500M of notes due March 2027 at higher rates is about a 2% EPS headwind; the Street already prices the high end of the guide (all as reported, Dec 11); the stock traded as low as $185 in the past year",
       "levels": "Dec 11 close $308.14 (massive.com, At close); prior close $315.58; post-earnings high about $348; 52-week range $185.00-$348.00 (massive.com). Observation only; no entry level until the Dec 17 results set a post-earnings base. A cut to the FY27 EPS or ASV guide ends the watch.",
       "next": "2026-12-18"
+    },
+    {
+      "record": "VIG-OD-20261214-001",
+      "ticker": "NDSN",
+      "exchange": "NASDAQ",
+      "name": "Nordson Corporation",
+      "lane": "Tactical",
+      "first_seen": "2026-12-14",
+      "decide_by": "2026-12-28",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): found before the Dec 15 fiscal Q4 report and first FY27 outlook; two guidance raises and a 35% higher backlog, but about 27x FY26 EPS leaves little room for a soft outlook, and no entry level",
+      "thesis": "Precision dispensing and fluid-handling industrial (Industrials, an under-covered area) with early momentum: management raised FY26 guidance twice to EPS $11.80-$12.00 on revenue $3.035B-$3.075B, above full-year consensus of $11.59; backlog up 35% year on year; free-cash-flow conversion 144% and leverage down to 1.7x (Earnings Whispers via Finviz, Dec 8, 2026). Fiscal Q4 results Dec 15 after the close, webcast Dec 16 8:30 AM ET (Nordson release, Business Wire, Nov 6, 2026).",
+      "bull": "Consensus sits below the twice-raised guide, so estimates may still be revised up; Advanced Technology Solutions grew 31% organically at a 30% EBITDA margin and Medical and Fluid Solutions accelerated to 11% organic growth at a 38% margin (as reported, Dec 8). A strong FY27 outlook could push the stock through the $340.68 52-week high.",
+      "bear": "About 33x trailing earnings and a PEG near 2 (Defense World, Dec 8); management expects Advanced Technology Solutions growth to slow toward mid-single digits; Industrial Precision Solutions, about half the company, grew only 3% with margin down to 35% from 38% on freight, commodity and tariff costs (as reported, Dec 8); average analyst target $326.57 is about where the stock trades.",
+      "levels": "Dec 11 $326.13 intraday at 3:22 PM ET (massive.com, 15-min delayed); Dec 10 close $317.29; 52-week range $232.10-$340.68; 50-day average about $326, 200-day about $300 (Dec 8). Observation only; no entry level until the FY27 outlook sets a post-earnings base. A FY27 EPS guide below FY26's range ends the watch.",
+      "next": "2026-12-16"
     }
   ],
   "prices": {
@@ -671,6 +687,12 @@
         "price": 308.14,
         "as_of": "2026-12-11 close",
         "source": "massive.com quote pages (Polygon data, 15-min delayed, \"At close\"), read Dec 12-13"
+      },
+      {
+        "ticker": "NDSN",
+        "price": 326.13,
+        "as_of": "2026-12-11 15:22 ET (intraday)",
+        "source": "massive.com quote page (Polygon data, 15-min delayed), read Dec 13-14"
       }
     ],
     "symbols": {
@@ -701,14 +723,15 @@
       "GIS": "NYSE:GIS",
       "CTAS": "NASDAQ:CTAS",
       "MU": "NASDAQ:MU",
-      "FDS": "NYSE:FDS"
+      "FDS": "NYSE:FDS",
+      "NDSN": "NASDAQ:NDSN"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 13 run (Sunday; latest session Fri Dec 11): Stooq daily CSV and Gotrade both refused by this environment's network policy (HTTP 403). Source used to complete Dec 11: massive.com quote pages (Polygon data, 15-minute delayed, 'At close' bar with open, day range and previous close), read Dec 12-13. Dec 11 closes added for the nine stocks the Dec 12 run skipped: A 176.13 (price as of 7:33 PM ET, not labeled 'At close'), NVDA 127.53, AGLT 10.42, IESC 175.86, NVT 110.49, ACN 238.93, GTLB 48.62, CPRT 32.02, COST 1,048.88. Dec 10 backfill from the same pages' previous close: AGLT 9.13, CPRT 31.95, DLTR 144.59. Cross-check: massive previous closes for Dec 10 matched the Gotrade marks already recorded for A, NVDA, IESC, NVT, ACN, GTLB and COST, and its SPY Dec 11 bar matched 705.29 (Twelve Data). Fresh Dec 11 marks: 27 of 27 (100%) after backfill. No price estimated.",
+      "data_source": "Dec 14 run (Monday, 8 AM PT; latest completed session still Fri Dec 11, already marked 27 of 27 from massive.com quote pages by the Dec 13 run). No new session to mark. Stooq, Yahoo, Nasdaq, StockAnalysis and massive.com direct downloads refused by this environment's network policy (HTTP 403; Stooq also disallows automated fetch). Monday second-source spot check (aktiencheck.de closing-price reports, published Dec 11-12, 2026): DIS 131.70, AMZN 252.39, NVDA 127.53, MU 756.75, COST 1,048.88, all identical to the recorded Dec 11 closes (0.00% difference; none above 0.5%). The five were chosen by second-source availability, not at random. NDSN first mark Dec 11 $326.13 is intraday (massive.com, 3:22 PM ET, 15-min delayed). No price estimated.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2552,6 +2575,69 @@
           }
         ],
         "price_used": "308.14 (Dec 11 close, massive.com)"
+      },
+      {
+        "ticker": "NDSN",
+        "o": 3,
+        "o_unknown": 1,
+        "r": 3,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-14",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (market expansion and regulatory not verified this run).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "FY26 guidance raised twice; backlog up 35% year on year (as reported, Dec 8)."
+          },
+          {
+            "v": null,
+            "e": "Addressable-market growth for dispensing and medical fluid components not verified this run."
+          },
+          {
+            "v": 1,
+            "e": "Record segment margins (38% Medical and Fluid Solutions, 30% EBITDA in ATS) indicate pricing power in niche precision markets (as reported)."
+          },
+          {
+            "v": 0,
+            "e": "About 33x trailing and about 27x the FY26 EPS guide at about $326; little valuation reward."
+          },
+          {
+            "v": 1,
+            "e": "Results Dec 15 (issuer release Nov 6); consensus below the guide; up 3.8% since the last report while the S&P 500 fell 5.9% (as reported, Dec 8)."
+          },
+          {
+            "v": 0,
+            "e": "Liquid (about 267K average shares, about $87M a day) but trading near the 50-day average with no defined setup before the report."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Leverage 1.7x and debt-to-equity 0.47; free-cash-flow conversion 144% (as reported)."
+          },
+          {
+            "v": 1,
+            "e": "Industrial Precision margin fell to 35% from 38%; ATS growth expected to slow (as reported)."
+          },
+          {
+            "v": 1,
+            "e": "PEG about 2 and average target near the current price leave downside if the outlook disappoints."
+          },
+          {
+            "v": 0,
+            "e": "Beta 0.97; adequate liquidity."
+          },
+          {
+            "v": null,
+            "e": "Tariff exposure noted but not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "FY27 outlook unknown until Dec 15; binary event."
+          }
+        ],
+        "price_used": "326.13 (Dec 11 intraday, 3:22 PM ET, massive.com)"
       }
     ]
   },
@@ -4122,6 +4208,21 @@
             "src": "close"
           }
         ]
+      },
+      {
+        "ticker": "NDSN",
+        "name": "Nordson Corporation",
+        "group": "candidate",
+        "since": "2026-12-14",
+        "since_price": 326.13,
+        "since_label": "Discovered Dec 14 (Dec 11 intraday)",
+        "marks": [
+          {
+            "date": "2026-12-11",
+            "price": 326.13,
+            "src": "intraday"
+          }
+        ]
       }
     ],
     "events": [
@@ -4663,6 +4764,20 @@
         "ticker": "FDS",
         "title": "New candidate: FDS (long-term, pre-catalyst)",
         "detail": "Proposed WATCH before Dec 17 fiscal Q1 FY27 results. Financials (under-covered theme). Decide by Dec 27. Jacob makes no call before the report."
+      },
+      {
+        "date": "2026-12-14",
+        "type": "price",
+        "ticker": null,
+        "title": "Monday spot check: 5 of 5 Dec 11 closes match a second source",
+        "detail": "DIS, AMZN, NVDA, MU and COST Dec 11 closes matched aktiencheck.de closing reports exactly (0.00%). No new session since Dec 11 at run time."
+      },
+      {
+        "date": "2026-12-14",
+        "type": "tracking",
+        "ticker": "NDSN",
+        "title": "New candidate: NDSN (tactical, pre-catalyst)",
+        "detail": "Proposed WATCH before the Dec 15 fiscal Q4 report and first FY27 outlook. Industrials (under-covered theme). Decide by Dec 28. Jacob makes no call before the outlook."
       }
     ],
     "accuracy": {
@@ -5194,7 +5309,8 @@
       "GIS": "Consumer staples",
       "CTAS": "Industrials",
       "MU": "AI / data-center",
-      "FDS": "Financials"
+      "FDS": "Financials",
+      "NDSN": "Industrials"
     },
     "under_covered": [
       "Financials",
@@ -5274,6 +5390,16 @@
         "watch_for": "Membership fee income, renewal rates and gross margin versus about 8% comps; a miss at 53x would reset the watch, a beat that holds the high could set a breakout level. Promoted to case #013 on Dec 10; results after today's close. RESOLVED: reported Dec 10 (8-K Ex. 99.1): net sales $74.36B (+12.7%), adjusted comps +7.7% total / +8.3% U.S., membership fees $1.412B (+6.2%), EPS $5.66 incl. about $0.47 tax benefits and $0.26 IEEPA tariff refunds; renewal 92.4% U.S./Canada (as reported by TradingKey). Stock closed $1,066.32 on Dec 10 (-1.38%), below the $1,123.67 high; little after-hours move."
       },
       {
+        "date": "2026-12-15",
+        "ticker": "NDSN",
+        "type": "earnings",
+        "title": "Fiscal Q4 and FY26 results after the close; webcast Dec 16, 8:30 AM ET",
+        "state": "VERIFIED",
+        "source": "Nordson release via Business Wire, Nov 6, 2026 (reproduced by Earnings Whispers)",
+        "first_seen": "2026-12-14",
+        "watch_for": "The first FY27 outlook against FY26 guidance of $11.80-$12.00 EPS and a 35% higher backlog; a soft FY27 guide at about 27x FY26 EPS would end the watch, a guide above consensus with Industrial Precision margins recovering would support it."
+      },
+      {
         "date": "2026-12-17",
         "ticker": "ACN",
         "type": "earnings",
@@ -5318,8 +5444,8 @@
         "ticker": "MU",
         "type": "earnings",
         "title": "Fiscal Q1 FY27 results after the close, call 2:30 PM MT",
-        "state": "DISCOVERED",
-        "source": "Gotrade earnings preview, Dec 7, 2026; Defense World, Dec 11, 2026 (as reported; issuer release not read)",
+        "state": "VERIFIED",
+        "source": "Micron release \"Micron Technology to Report Fiscal First Quarter Results on December 17, 2026\", GlobeNewswire, Nov 19, 2026 (investors.micron.com)",
         "first_seen": "2026-12-12",
         "watch_for": "Revenue against the $61.5B guide and the next-quarter guide; a guide below this quarter would confirm the cycle peak and end the watch."
       },
