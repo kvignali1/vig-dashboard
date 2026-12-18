@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -538,21 +538,21 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 250.29,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 259.43,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "NVDA",
-        "price": 123.28,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 137.77,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "AGLT",
-        "price": 10.72,
-        "as_of": "2026-12-15 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 16"
+        "price": 12.73,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "DLTR",
@@ -580,9 +580,9 @@
       },
       {
         "ticker": "ORA",
-        "price": 85.23,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 88.24,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "IESC",
@@ -592,9 +592,9 @@
       },
       {
         "ticker": "NVT",
-        "price": 115.46,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 120.05,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "DKS",
@@ -604,9 +604,9 @@
       },
       {
         "ticker": "MRVL",
-        "price": 159.15,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 176.69,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "REGN",
@@ -616,27 +616,27 @@
       },
       {
         "ticker": "ACN",
-        "price": 217.48,
-        "as_of": "2026-12-16 2:27 PM ET (intraday)",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 213.98,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "INTU",
-        "price": 269.89,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 274.02,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "DIS",
-        "price": 126.24,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 126.4,
+        "as_of": "2026-12-17 3:52 PM ET (intraday)",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "GTLB",
-        "price": 49.25,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 49.47,
+        "as_of": "2026-12-17 1:43 PM ET (intraday)",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "AEHR",
@@ -652,9 +652,9 @@
       },
       {
         "ticker": "CPRT",
-        "price": 32.84,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 32.57,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "DCI",
@@ -664,15 +664,15 @@
       },
       {
         "ticker": "NDAQ",
-        "price": 109.27,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 110.45,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "COST",
-        "price": 1013.51,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 1019.7,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "LNG",
@@ -682,9 +682,9 @@
       },
       {
         "ticker": "GIS",
-        "price": 30.29,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 30.8,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "CTAS",
@@ -694,15 +694,15 @@
       },
       {
         "ticker": "MU",
-        "price": 801.79,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 859.81,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "FDS",
-        "price": 302.51,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 295.31,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       },
       {
         "ticker": "NDSN",
@@ -712,9 +712,9 @@
       },
       {
         "ticker": "PAYX",
-        "price": 107.13,
-        "as_of": "2026-12-16 close",
-        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 17"
+        "price": 107.84,
+        "as_of": "2026-12-17 close",
+        "source": "massive.com quote pages (Polygon data, 15-min delayed), read Dec 18"
       }
     ],
     "symbols": {
@@ -754,7 +754,7 @@
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 17 run (Thursday, Pacific morning; latest completed session Wed Dec 16). Source: massive.com quote pages (Polygon data, 15-min delayed), read Dec 17. A Dec 16 close is taken only from a page labeled 'at close' or timestamped after the Dec 16 session whose previous close differs from the recorded Dec 15 value (the page rolls its previous close in the evening). Marked 28 of 31 (SPY + 30 tracked; 90.3%): 26 closes (incl. SPY) and 2 labeled intraday (WCC $298.46 at 1:49 PM ET, ACN $217.48 at 2:27 PM ET). DIS $126.24 is the 4:06 PM ET post-close last trade, recorded as the close as in earlier runs. INTU $269.89 is the previous close on a page timestamped 10:36 PM ET Dec 16, after other pages had rolled (REGN at 9:00 PM, NVT at 9:24 PM); the recorded Dec 15 value was intraday, so the roll could not be cross-checked. Skipped (only stale cached pages): AGLT, DKS, DCI. Stooq, Yahoo and other CSV feeds blocked by network policy. No price estimated. Not a Monday: no spot check. Pilot (Dec 2-16) has ended; marks continue daily.",
+      "data_source": "Dec 18 run (Friday, Pacific morning; latest completed session Thu Dec 17). Source: massive.com quote pages (Polygon data, 15-min delayed), read Dec 18. A Dec 17 close is taken only from a page labeled 'at close' or timestamped after the Dec 17 session whose previous close differs from the recorded Dec 16 value. Marked 18 of 31 (SPY + 30 tracked; 58.1%): 16 closes (incl. SPY) and 2 labeled intraday (GTLB $49.47 at 1:43 PM ET, DIS $126.40 at 3:52 PM ET). Skipped (only stale cached pages): DLTR, A, WCC, IESC, DKS, CAH, REGN, AEHR, VICR, DCI, LNG, CTAS, NDSN. Stooq and other CSV feeds blocked by network policy. No price estimated. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3043,6 +3043,11 @@
             "date": "2026-12-16",
             "price": 250.29,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 259.43,
+            "src": "close"
           }
         ]
       },
@@ -3118,6 +3123,11 @@
             "date": "2026-12-16",
             "price": 123.28,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 137.77,
+            "src": "close"
           }
         ]
       },
@@ -3192,6 +3202,11 @@
           {
             "date": "2026-12-15",
             "price": 10.72,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 12.73,
             "src": "close"
           }
         ]
@@ -3469,6 +3484,11 @@
             "date": "2026-12-16",
             "price": 85.23,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 88.24,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3630,6 +3650,11 @@
           {
             "date": "2026-12-16",
             "price": 115.46,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 120.05,
             "src": "close"
           }
         ]
@@ -3823,6 +3848,11 @@
             "date": "2026-12-16",
             "price": 159.15,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 176.69,
+            "src": "close"
           }
         ],
         "decision": {
@@ -3954,6 +3984,11 @@
             "date": "2026-12-16",
             "price": 217.48,
             "src": "intraday"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 213.98,
+            "src": "close"
           }
         ]
       },
@@ -4024,6 +4059,11 @@
             "date": "2026-12-16",
             "price": 269.89,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 274.02,
+            "src": "close"
           }
         ]
       },
@@ -4089,6 +4129,11 @@
             "date": "2026-12-16",
             "price": 126.24,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 126.4,
+            "src": "intraday"
           }
         ]
       },
@@ -4149,6 +4194,11 @@
             "date": "2026-12-16",
             "price": 49.25,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 49.47,
+            "src": "intraday"
           }
         ]
       },
@@ -4345,6 +4395,11 @@
             "date": "2026-12-16",
             "price": 32.84,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 32.57,
+            "src": "close"
           }
         ],
         "decision": {
@@ -4441,6 +4496,11 @@
             "date": "2026-12-16",
             "price": 109.27,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 110.45,
+            "src": "close"
           }
         ]
       },
@@ -4490,6 +4550,11 @@
           {
             "date": "2026-12-16",
             "price": 1013.51,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 1019.7,
             "src": "close"
           }
         ]
@@ -4576,6 +4641,11 @@
             "date": "2026-12-16",
             "price": 30.29,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 30.8,
+            "src": "close"
           }
         ],
         "decision": {
@@ -4642,6 +4712,11 @@
             "date": "2026-12-16",
             "price": 801.79,
             "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 859.81,
+            "src": "close"
           }
         ]
       },
@@ -4671,6 +4746,11 @@
           {
             "date": "2026-12-16",
             "price": 302.51,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 295.31,
             "src": "close"
           }
         ]
@@ -4721,6 +4801,11 @@
           {
             "date": "2026-12-16",
             "price": 107.13,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-17",
+            "price": 107.84,
             "src": "close"
           }
         ]
@@ -5335,6 +5420,27 @@
         "ticker": "FDS",
         "title": "FDS Q1 FY27 beat; outlook reaffirmed",
         "detail": "Organic ASV +7.0%, adjusted EPS $5.25 (+16.4%), FY27 guide reaffirmed (FactSet, Dec 17). Gap-up open faded intraday. Candidate still awaiting CEO decision (by Dec 27)."
+      },
+      {
+        "date": "2026-12-18",
+        "type": "price",
+        "ticker": null,
+        "title": "Dec 17 marks: 18 of 31",
+        "detail": "16 closes (incl. SPY) and 2 intraday (GTLB, DIS) from massive.com pages. Skipped (stale cached pages, no verifiable Dec 17 quote): DLTR, A, WCC, IESC, DKS, CAH, REGN, AEHR, VICR, DCI, LNG, CTAS, NDSN."
+      },
+      {
+        "date": "2026-12-18",
+        "type": "tracking",
+        "ticker": "MU",
+        "title": "MU Q1 FY27 beat; Q2 guide $68.0B",
+        "detail": "Revenue $63.61B vs the $61.5B guide, non-GAAP EPS $39.93, gross margin 87.0%; Q2 FY27 guide $68.0B +/- $1.5B, above Q1, so the watch-ending condition (guide below this quarter) is not met (Micron 8-K exhibit, Dec 17). Shares $811.82 in Dec 18 premarket vs the $859.81 close. Candidate awaiting CEO decision by Dec 26."
+      },
+      {
+        "date": "2026-12-18",
+        "type": "tracking",
+        "ticker": "CTAS",
+        "title": "CTAS Q2 FY27: guide raised again",
+        "detail": "Revenue $3.07B (+9.5%, organic +9.3%), adjusted EPS $1.41 (+16.5%); FY27 revenue guide raised to $12.24-12.30B and adjusted EPS to $5.55-5.61 (Cintas 8-K exhibit, Dec 17). Watchlist name; no Dec 17 close retrieved."
       }
     ],
     "accuracy": {
@@ -5846,6 +5952,11 @@
           "date": "2026-12-16",
           "price": 696.15,
           "src": "close"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 719.14,
+          "src": "close"
         }
       ]
     }
@@ -5986,8 +6097,8 @@
         "date": "2026-12-17",
         "ticker": "CTAS",
         "type": "earnings",
-        "title": "Fiscal Q2 FY27 results, webcast 10:00 AM ET — Reporting today; release not retrieved this run.",
-        "state": "VERIFIED",
+        "title": "Fiscal Q2 FY27 results, webcast 10:00 AM ET — RESOLVED: revenue $3.07B (+9.5%, organic +9.3%), adjusted EPS $1.41 (+16.5%); FY27 guide raised to revenue $12.24-12.30B (from $12.15-12.27B) and adjusted EPS $5.55-5.61 (from $5.45-5.54) (Cintas 8-K exhibit, Dec 17, 2026).",
+        "state": "RESOLVED",
         "source": "Cintas release \"Cintas Corporation Announces Webcast for Second Quarter Fiscal Year 2027 Results\", Dec 3, 2026 (via Finviz)",
         "first_seen": "2026-12-09",
         "watch_for": "Whether the FY27 guide is raised again and any UniFirst update; a guide cut at about 40x earnings ends the watch."
@@ -5996,8 +6107,8 @@
         "date": "2026-12-17",
         "ticker": "FDS",
         "type": "earnings",
-        "title": "Fiscal Q1 FY27 results, call 9:00 AM ET — Reported: organic revenue +6.1%, organic ASV +7.0% (above the 5.0-6.5% FY27 guide), adjusted EPS $5.25 (+16.4%), adjusted operating margin 37.9%; FY27 outlook reaffirmed (FactSet 8-K exhibit, Dec 17, 2026). Stock opened $327.54 and traded $309.19 at 10:34 AM ET vs the $302.51 Dec 16 close (massive.com).",
-        "state": "REPRICING",
+        "title": "Fiscal Q1 FY27 results, call 9:00 AM ET — Reported: organic revenue +6.1%, organic ASV +7.0% (above the 5.0-6.5% FY27 guide), adjusted EPS $5.25 (+16.4%), adjusted operating margin 37.9%; FY27 outlook reaffirmed (FactSet 8-K exhibit, Dec 17, 2026). Stock opened $327.54 and traded $309.19 at 10:34 AM ET vs the $302.51 Dec 16 close (massive.com). RESOLVED: closed Dec 17 at $295.31, below the $302.51 Dec 16 close; the gap-up fully faded.",
+        "state": "RESOLVED",
         "source": "FactSet release via GlobeNewswire, Nov 23, 2026",
         "first_seen": "2026-12-13",
         "watch_for": "Organic ASV growth against the 5%-6.5% guide and whether margin expands; a cut to the FY27 EPS or ASV guide ends the watch."
@@ -6016,8 +6127,8 @@
         "date": "2026-12-17",
         "ticker": "MU",
         "type": "earnings",
-        "title": "Fiscal Q1 FY27 results after the close, call 2:30 PM MT",
-        "state": "VERIFIED",
+        "title": "Fiscal Q1 FY27 results after the close, call 2:30 PM MT — RESOLVED: revenue $63.61B (guide $61.5B), non-GAAP EPS $39.93, gross margin 87.0%; Q2 FY27 guide revenue $68.0B +/- $1.5B, non-GAAP EPS $43.50 +/- $1.00 (Micron 8-K exhibit, Dec 17, 2026). Premarket Dec 18 $811.82 vs $859.81 close (massive.com).",
+        "state": "RESOLVED",
         "source": "Micron release \"Micron Technology to Report Fiscal First Quarter Results on December 17, 2026\", GlobeNewswire, Nov 19, 2026 (investors.micron.com)",
         "first_seen": "2026-12-12",
         "watch_for": "Revenue against the $61.5B guide and the next-quarter guide; a guide below this quarter would confirm the cycle peak and end the watch."
@@ -6126,6 +6237,6 @@
       }
     ],
     "note": "Paper trades are simulated. Returns are price-only, from the VIG book fill to the latest recorded close. Nothing here is a real trade, order or holding.",
-    "go_live_note": "Friday check Dec 11, 2026: G1 ON TRACK (no breaches). G2 ON TRACK (no missed signal found; Dec 9-10 entry checks were partial for lack of bars). G3 AT RISK (the simulator fill for PT-001 has not been reported a week after it filled). G4 AT RISK (Dec 9: 2 of 27 after backfill; Dec 10: 2 of 27; well below the 95% target). G5 ON TRACK (INTU closed $284.44 on Dec 9, above the $252.84 stop; the Dec 10 close was not retrieved). G6 ON TRACK (book ahead of SPY through Dec 9). G7 PENDING until the CEO sets real-money amounts."
+    "go_live_note": "Friday check Dec 18, 2026: G1 ON TRACK (no breaches; one ticket issued, all limits respected). G2 ON TRACK (no missed signal found; Dec 17 checks for DLTR, A and REGN were partial for lack of a Dec 17 close, and DIS traded in its $122-125 zone intraday on Dec 16 and Dec 17 without a close inside it). G3 AT RISK (the simulator fill for PT-001 has not been reported two weeks after it filled). G4 AT RISK (fresh-mark share below the 95% target; Dec 17: 18 of 31). G5 ON TRACK (INTU closed $274.02 on Dec 17, above the $252.84 stop; book drawdown well under 10%). G6 ON TRACK (book ahead of SPY since Dec 3). G7 PENDING until the CEO sets real-money amounts."
   }
 }
