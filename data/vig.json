@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -754,7 +754,7 @@
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 20 run (Sunday, Pacific morning; latest completed session Fri Dec 18). Source: massive.com quote pages (Polygon data, 15-min delayed), read Dec 20. A Dec 18 close is taken only from a page labeled 'At close' or timestamped after the Dec 18 session (4:00 PM ET) whose previous close matches or follows the recorded Dec 17 value; after-hours prices are never used. Dec 18 now marked 31 of 31 (SPY + 30 tracked; 100%), all closes: the 11 names skipped on Dec 19 added (AGLT 13.49, A 184.58, ORA 89.05, REGN 1029.90, GTLB 51.44, DCI 86.36, NDAQ 112.26, LNG 306.63, NDSN 324.57, PAYX 109.81, NVT 120.67) and the four Dec 18 intraday marks replaced by closes (SPY 727.39, AMZN 264.38, NVDA 141.22, MU 806.37). Dec 17 closes backfilled from the Dec 18 pages' previous close: A 185.19, DCI 86.19, NDSN 318.60; GTLB's Dec 17 intraday mark replaced by its 49.58 close. Stooq and other CSV feeds blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Dec 21 run (Monday, Pacific morning, before the Dec 21 close; latest completed session Fri Dec 18). Source: massive.com quote pages (Polygon data, 15-min delayed). Dec 18 already marked 31 of 31 closes on Dec 20; no new session to mark today. Monday second-source spot check (stockanalysis.com daily history pages, read Dec 21): NVDA, AEHR, MU, PAYX and SPY Dec 14-18 closes all match the recorded marks exactly (0.00% difference; none above 0.5%). The random draw was NVDA, NDAQ, AGLT, INTU, AEHR; the second source's NDAQ, AGLT and INTU pages were stale (latest rows Nov 5-25), so MU, PAYX and SPY were substituted. Stooq and other CSV feeds remain blocked by network policy. No price estimated.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -5663,6 +5663,20 @@
         "ticker": "DLTR",
         "title": "DLTR back above its $147.83-149.95 zone",
         "detail": "Closed $147.50 on Dec 17 (below the zone floor, backfilled) and $151.14 on Dec 18 (low $148.02 inside the zone, close above it). No close inside the zone, so no paper ticket; the Dec 16 reassessment flag still awaits a CEO decision."
+      },
+      {
+        "date": "2026-12-21",
+        "type": "price",
+        "ticker": null,
+        "title": "Monday spot check: 5 of 5 match",
+        "detail": "NVDA, AEHR, MU, PAYX and SPY Dec 14-18 closes match stockanalysis.com exactly (0.00%). NDAQ, AGLT and INTU were drawn but the second source was stale, so substitutes were used. No new session to mark (run before the Dec 21 close)."
+      },
+      {
+        "date": "2026-12-21",
+        "type": "catalyst",
+        "ticker": "REGN",
+        "title": "REGN Q4 results set for Jan 29",
+        "detail": "Regeneron will report Q4 and FY 2026 results before the open on Jan 29, 2027, call 8:30 AM ET (issuer release, Dec 17). Also on the calendar: JPM Healthcare Conference slot Jan 11 (unverified) and NDAQ Q4 results Jan 21 (unverified)."
       }
     ],
     "accuracy": {
@@ -6365,10 +6379,10 @@
         "ticker": "LNG",
         "type": "index",
         "title": "Joins the S&P 500 before the open (quarterly rebalance)",
-        "state": "VERIFIED",
+        "state": "REPRICING",
         "source": "S&P Dow Jones Indices press release, Dec 4, 2026",
         "first_seen": "2026-12-07",
-        "watch_for": "Index-fund demand (about $11.7B estimated, Bloomberg Intelligence as reported Dec 4) is mostly bought by the Dec 18 close; a fade after Dec 21 is the usual risk."
+        "watch_for": "Index-fund demand (about $11.7B estimated, Bloomberg Intelligence as reported Dec 4) is mostly bought by the Dec 18 close; a fade after Dec 21 is the usual risk. Dec 21: inclusion effective before today's open as announced by S&P Dow Jones Indices on Dec 4 (press.spglobal.com). Price reaction to be read from the Dec 21 close; Dec 18 close $306.63, below the $330.73 52-week high."
       },
       {
         "date": "2026-12-22",
@@ -6389,6 +6403,36 @@
         "source": "Vicor release \"Vicor Announces New VPD License\", GlobeNewswire, Nov 30, 2026",
         "first_seen": "2026-12-07",
         "watch_for": "Any disclosure of royalty terms or revenue; the release gave none, which is the case's first evidence gap."
+      },
+      {
+        "date": "2027-01-11",
+        "ticker": "REGN",
+        "type": "other",
+        "title": "J.P. Morgan Healthcare Conference presentation, 2:15 PM PT (UNVERIFIED slot; conference runs Jan 11-14)",
+        "state": "DISCOVERED",
+        "source": "MerlinTrader, \"JPM Healthcare Conference 2027: Schedule, Biotech Catalysts and Companies to Watch\", Dec 3, 2026 (updated Dec 20); slot not yet confirmed on Regeneron IR",
+        "first_seen": "2026-12-21",
+        "watch_for": "2027 pipeline and Dupixent/EYLEA HD commentary; a reset of 2027 expectations would weigh on the case, which waits for a pullback to the $928-950 zone."
+      },
+      {
+        "date": "2027-01-21",
+        "ticker": "NDAQ",
+        "type": "earnings",
+        "title": "Q4 2026 results before the open (UNVERIFIED: aggregator expected date)",
+        "state": "DISCOVERED",
+        "source": "Earnings Whispers NDAQ page, read Dec 21, 2026 (expected, not confirmed by Nasdaq)",
+        "first_seen": "2026-12-21",
+        "watch_for": "Solutions revenue growth and 2027 expense guide, plus early 23/5 trading volumes; the case needs a verified forward EPS to set a valuation tier."
+      },
+      {
+        "date": "2027-01-29",
+        "ticker": "REGN",
+        "type": "earnings",
+        "title": "Q4 and FY 2026 results before the open; call 8:30 AM ET",
+        "state": "VERIFIED",
+        "source": "Regeneron release \"Regeneron to Report Fourth Quarter and Full Year 2026 Financial and Operating Results\", Dec 17, 2026 (investor.regeneron.com)",
+        "first_seen": "2026-12-21",
+        "watch_for": "Dupixent growth, EYLEA HD share and 2027 expense guide; a miss that pulls the stock into the $928-950 zone while holding the 50-day would bring the entry condition into play."
       }
     ]
   },
