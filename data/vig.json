@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -106,9 +106,9 @@
       "thesis_direction": "Strengthening, execution risk dominant",
       "last_review": "2026-11-23",
       "next_review": null,
-      "summary": "Listed on Nasdaq Nov 5 after the Churchill Capital XI merger. The Nov 13 8-K/A shows a $458.7M net loss and $131.6M operating cash use. Post-merger liquidity, runway and dilution still need verification; 180-day lockups apply.",
+      "summary": "Listed on Nasdaq Nov 5 after the Churchill Capital XI merger. The Nov 13 8-K/A shows a $458.7M net loss and $131.6M operating cash use. Update Dec 26: 242.1M shares outstanding (S-1/A, Nov 16). Reported from the same filings: $64.9M cash at Sept 30 plus $334.1M net merger proceeds, which management says covers at least 12 months. About two-thirds of the shares are registered for resale under a 180-day lockup that can end early if the price holds at or above $12.",
       "watch": [
-        "Post-merger liquidity, runway and diluted share count",
+        "Early lockup release (possible from about Jan 8, unverified) and warrant dilution",
         "Digit 5 deployments and safety certification",
         "Recognized revenue vs. conditional orders",
         "GXO and other repeat-customer expansion"
@@ -579,6 +579,22 @@
       "bear": "Deposit costs are 'a big wild card' for 2027 in management's words, with 12-month brokered CDs near 5%; common equity tier 1 capital fell to 10.02% from 10.57% a year earlier and no shares were repurchased in 2026 through Q3; reported EPS still trails adjusted EPS because of merger charges; the stock fell 12% from Dec 2 to Dec 15, including after the raised outlook",
       "levels": "Dec 24 close $47.27 (ChartExchange); 2026 high $59.50 (July 16). Observation only; no entry level. The Dec 16 low of $44.43 is the first reference for a base. After Jan 19, 2027 EPS guidance of $5 or more with the price holding above that low would be the first structure to assess. Guidance below $5, or a close below $44.43, ends the watch.",
       "next": "2027-01-08"
+    },
+    {
+      "record": "VIG-OD-20261226-001",
+      "ticker": "MSM",
+      "exchange": "NYSE",
+      "name": "MSC Industrial Direct Co., Inc.",
+      "lane": "Tactical",
+      "first_seen": "2026-12-26",
+      "decide_by": "2027-01-09",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): sales growth is accelerating into the Jan 6 fiscal Q1 FY27 report and a long-time director bought heavily after the October drop; but most of the growth is price, margins are guided down from last quarter and the multiple is above its average, so no entry level",
+      "thesis": "Metalworking and maintenance-supplies distributor (Industrials, an under-covered area). Average daily sales growth went from 7.8% in fiscal Q3 to 8.6% in Q4, and Q1 FY27 is guided to 9.5%-10.5% with an adjusted operating margin of 9.5%-10.1%, against 8.4% a year earlier (issuer releases, July 1 and Oct 22, 2026; Q1 FY26 release). The stock fell 15% on the Q4 report and has recovered a little over a third of that drop.",
+      "bull": "Core customer sales grew over 10% in Q4, the first double-digit quarter in more than three years (call); Fastenal's November daily sales to heavy manufacturing rose 22.0% and to other manufacturing 15.5% (issuer); William Blair upgraded to Outperform in early December; director Mitchell Jacobson bought 250,000 shares at about $115.94 on Oct 23 (MarketBeat)",
+      "bear": "6.9 points of Q4 growth came from price and only 1.6 from volume; gross margin is guided down as tungsten and other material costs rise; the Dec 16 flash manufacturing PMI fell to 52.2 with output contracting; about 21.8x the $5.51 FY27 EPS consensus versus an average near 18x (TIKR)",
+      "levels": "Dec 24 close $120.01 (ChartExchange). Observation only; no entry level. Resistance: $121.89 (Nov 12 high), then $124.45 (Oct 29 high). Reference low: $110.48 (Dec 16). After Jan 6, a close above $121.89 with volume growth and margin inside the guide would be the first structure to assess. A close below $110.48, or a Q1 margin below 9.5%, ends the watch.",
+      "next": "2027-01-06"
     }
   ],
   "prices": {
@@ -781,6 +797,12 @@
         "price": 47.27,
         "as_of": "2026-12-24 close",
         "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 25"
+      },
+      {
+        "ticker": "MSM",
+        "price": 120.01,
+        "as_of": "2026-12-24 close",
+        "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 26"
       }
     ],
     "symbols": {
@@ -816,14 +838,15 @@
       "PAYX": "NASDAQ:PAYX",
       "STZ": "NYSE:STZ",
       "EE": "NYSE:EE",
-      "FITB": "NYSE:FITB"
+      "FITB": "NYSE:FITB",
+      "MSM": "NYSE:MSM"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 25 run (Friday, market closed for Christmas; latest completed session Thu Dec 24, which closed early at 1:00 PM ET). Dec 24 marked 33 of 33 (SPY + 32 tracked), all closes; the new candidate FITB was added on top. Skipped: none. ChartExchange daily-bar tables (open, high, low, close, volume): AMZN, DLTR, INTU, GTLB, COST, LNG, FDS, NDSN, STZ, NVT, WCC, DKS, CAH, CPRT, MRVL, GIS, FITB. massive.com 'At close' pages (Polygon data): NVDA, AGLT, A, REGN, ACN, DIS, VICR, MU, CTAS, AEHR. FinancialContent closing quotes: NDAQ, PAYX, ORA, IESC, DCI, EE. SPY: Unusual Whales closing recap (740.23). ChartExchange was also used to check 196 closes already on file (Dec 1-23, 17 tickers): 192 match and 4 differ by one or two cents. The same tables filled 37 earlier gaps or intraday marks. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Dec 26 run (Saturday; market closed Dec 25; latest completed session Thu Dec 24, already marked 33 of 33, all closes). The new candidate MSM was added on top. No new session to mark. ChartExchange daily-bar tables filled 20 older gaps and one mark came from a dated Gotrade report (NVDA Dec 9): 21 of the 30 closes still missing or intraday for Dec 3-24. Nine remain: REGN Dec 9 and 10; ACN Dec 3, 9 and 16; GTLB Dec 9; VICR Dec 9, 10 and 15. The tables were also compared with 141 closes on file for ten tickers: 126 match; AGLT differs on 13 days, by 1 to 12 cents (left as recorded), DIS by one cent on one day, and DCI Dec 8 was a wrong entry, now corrected. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -2982,6 +3005,69 @@
           }
         ],
         "price_used": "Dec 24 close $47.27 (ChartExchange)"
+      },
+      {
+        "ticker": "MSM",
+        "o": 3,
+        "o_unknown": 1,
+        "r": 4,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-26",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position and regulatory/legal not assessed this run).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Average daily sales growth 7.8% (Q3), 8.6% (Q4), guided 9.5%-10.5% for Q1 FY27 (issuer)."
+          },
+          {
+            "v": 1,
+            "e": "Q4 core customer sales up over 10%, vending about +20%, in-plant programs +19% (earnings call)."
+          },
+          {
+            "v": null,
+            "e": "Share against Fastenal and Grainger not verified this run."
+          },
+          {
+            "v": 0,
+            "e": "About 21.8x the $5.51 FY27 consensus (MarketBeat) versus an average near 18x (TIKR); no discount."
+          },
+          {
+            "v": 1,
+            "e": "Verified Jan 6 report; early-December upgrade; large director purchase on Oct 23."
+          },
+          {
+            "v": 0,
+            "e": "Higher lows since Nov 20 but just below $121.89 resistance, with no defined entry before results."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Net debt about $412M, roughly 1x EBITDA (earnings call)."
+          },
+          {
+            "v": 1,
+            "e": "Sales-force restructuring still in progress; $41.8M impairment from ending a digital program."
+          },
+          {
+            "v": 1,
+            "e": "Multiple above its average; reported EPS fell in Q4."
+          },
+          {
+            "v": 1,
+            "e": "Fell 15.4% in one session on the Oct 22 report ($132.82 to $112.43)."
+          },
+          {
+            "v": null,
+            "e": "Tariff, legal and governance exposure (concentrated insider ownership) not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "Growth is mostly price; volume and price-cost balance are unresolved until Jan 6; flash PMI output is contracting."
+          }
+        ],
+        "price_used": "Dec 24 close $120.01 (ChartExchange)"
       }
     ]
   },
@@ -3393,6 +3479,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 132.82,
+            "src": "close"
+          },
+          {
             "date": "2026-12-10",
             "price": 125.57,
             "src": "close"
@@ -3503,6 +3594,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 9.72,
+            "src": "close"
+          },
+          {
             "date": "2026-12-10",
             "price": 9.13,
             "src": "close"
@@ -3520,6 +3616,11 @@
           {
             "date": "2026-12-15",
             "price": 10.72,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 10.26,
             "src": "close"
           },
           {
@@ -3713,6 +3814,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 182.74,
+            "src": "close"
+          },
+          {
             "date": "2026-12-10",
             "price": 176.63,
             "src": "close"
@@ -3725,6 +3831,11 @@
           {
             "date": "2026-12-14",
             "price": 174.7,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-15",
+            "price": 175.58,
             "src": "close"
           },
           {
@@ -3914,6 +4025,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-03",
+            "price": 93.33,
+            "src": "close"
+          },
+          {
             "date": "2026-12-04",
             "price": 92.32,
             "src": "close"
@@ -3926,6 +4042,16 @@
           {
             "date": "2026-12-08",
             "price": 90.61,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 81.85,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 80.54,
             "src": "close"
           },
           {
@@ -4037,6 +4163,11 @@
           {
             "date": "2026-12-08",
             "price": 183.97,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 188.18,
             "src": "close"
           },
           {
@@ -5074,6 +5205,16 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 46.63,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 44.29,
+            "src": "close"
+          },
+          {
             "date": "2026-12-11",
             "price": 44.78,
             "src": "close"
@@ -5357,7 +5498,17 @@
           },
           {
             "date": "2026-12-08",
-            "price": 88.93,
+            "price": 89.25,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 90.21,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 86.33,
             "src": "close"
           },
           {
@@ -5368,6 +5519,16 @@
           {
             "date": "2026-12-14",
             "price": 86.1,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-15",
+            "price": 84.59,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 85.54,
             "src": "close"
           },
           {
@@ -5423,6 +5584,16 @@
           {
             "date": "2026-12-08",
             "price": 116.02,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 115.96,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 112.17,
             "src": "close"
           },
           {
@@ -5747,6 +5918,16 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 224.02,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 220.3,
+            "src": "close"
+          },
+          {
             "date": "2026-12-11",
             "price": 223.09,
             "src": "close"
@@ -5754,6 +5935,11 @@
           {
             "date": "2026-12-14",
             "price": 220.56,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-15",
+            "price": 216.53,
             "src": "close"
           },
           {
@@ -5987,6 +6173,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-15",
+            "price": 106.38,
+            "src": "close"
+          },
+          {
             "date": "2026-12-16",
             "price": 107.13,
             "src": "close"
@@ -6084,6 +6275,21 @@
           {
             "date": "2026-12-24",
             "price": 47.27,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "MSM",
+        "name": "MSC Industrial Direct",
+        "group": "candidate",
+        "since": "2026-12-26",
+        "since_price": 120.01,
+        "since_label": "Discovered Dec 26 (Dec 24 close)",
+        "marks": [
+          {
+            "date": "2026-12-24",
+            "price": 120.01,
             "src": "close"
           }
         ]
@@ -6915,6 +7121,34 @@
         "ticker": "FITB",
         "title": "New candidate: FITB (long-term, pre-catalyst)",
         "detail": "Fifth Third Bancorp, proposed WATCH before Jan 19 results and formal 2027 guidance. Financials (under-covered theme). Decide by Jan 8. Jacob makes no call before the guidance."
+      },
+      {
+        "date": "2026-12-26",
+        "type": "tracking",
+        "ticker": "AGLT",
+        "title": "AGLT evidence update: cash, share count and an early lockup risk",
+        "detail": "Corrects the Dec 23-25 notes that no cash or runway disclosure was found. Filings from November show 242.1M shares outstanding and, as reported, $64.9M cash at Sept 30 plus $334.1M net merger proceeds, stated to cover at least 12 months. The 180-day lockup can end early after 15 trading days with an average price of $12 or more; an outside count puts six through Dec 24 and Jan 8 as the earliest date (UNVERIFIED). Disposition unchanged (MORE EVIDENCE REQUIRED)."
+      },
+      {
+        "date": "2026-12-26",
+        "type": "tracking",
+        "ticker": "NDAQ",
+        "title": "NDAQ exit condition: a missed check from Dec 14-17",
+        "detail": "Four straight closes ($109.37, $108.68, $109.27, $110.45) were below the $111.24 level named in the exit condition (sustained closes = failed breakout). VIG did not flag it then. The stock has closed above $111.24 on all five sessions since, ending at $115.11. \"Sustained\" has no number, so whether it was met is a CEO call. Disposition unchanged."
+      },
+      {
+        "date": "2026-12-26",
+        "type": "tracking",
+        "ticker": "DCI",
+        "title": "Price record corrected: DCI Dec 8",
+        "detail": "The Dec 8 close was recorded as $88.93, which was the Dec 7 close. ChartExchange shows $89.25."
+      },
+      {
+        "date": "2026-12-26",
+        "type": "tracking",
+        "ticker": "MSM",
+        "title": "New candidate: MSM (tactical, pre-catalyst)",
+        "detail": "MSC Industrial, proposed WATCH before Jan 6 fiscal Q1 results. Industrials (under-covered theme). Decide by Jan 9. Jacob makes no call before the report."
       }
     ],
     "accuracy": {
@@ -7496,7 +7730,8 @@
       "PAYX": "Industrials",
       "STZ": "Consumer staples",
       "EE": "Energy",
-      "FITB": "Financials"
+      "FITB": "Financials",
+      "MSM": "Industrials"
     },
     "under_covered": [
       "Financials",
@@ -7649,9 +7884,9 @@
         "date": "2026-12-21",
         "ticker": "NVDA",
         "type": "other",
-        "title": "Export Controls Modernization Act cleared Congress (House 331-0) and was sent to the President Dec 22; he said Dec 24 he will sign it; not signed as of Dec 25",
+        "title": "Export Controls Modernization Act cleared Congress (House 331-0) and was sent to the President Dec 22; he said Dec 24 he will sign it; no report of a signing as of early Dec 26",
         "state": "REPRICING",
-        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1)",
+        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1); Chip Dispatch, Dec 26, 2026 (not yet signed)",
         "first_seen": "2026-12-22",
         "watch_for": "Signature (deadline reported as Jan 1) and China's response, which it says would be 'resolute countermeasures'. As reported, Blackwell-class sales to China would be barred and H200 licensable; Nvidia's January-quarter guide excludes China data-center sales. A material revenue effect would bear on the HOLD case."
       },
@@ -7734,6 +7969,26 @@
         "source": "Regeneron release \"Regeneron to Report Fourth Quarter and Full Year 2026 Financial and Operating Results\", Dec 17, 2026 (investor.regeneron.com)",
         "first_seen": "2026-12-21",
         "watch_for": "Dupixent growth, EYLEA HD share and 2027 expense guide; a miss that pulls the stock into the $928-950 zone while holding the 50-day would bring the entry condition into play."
+      },
+      {
+        "date": "2027-01-06",
+        "ticker": "MSM",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results; call 8:30 AM ET",
+        "state": "VERIFIED",
+        "source": "MSC Industrial release via ACCESS Newswire, Dec 11, 2026",
+        "first_seen": "2026-12-26",
+        "watch_for": "Average daily sales growth inside or above 9.5%-10.5% with volume (not only price) improving, and adjusted operating margin inside 9.5%-10.1%. A margin below 9.5% ends the watch."
+      },
+      {
+        "date": "2027-01-08",
+        "ticker": "AGLT",
+        "type": "lockup",
+        "title": "UNVERIFIED: earliest date the 180-day lockup could end early, if daily average prices stay at or above $12",
+        "state": "DISCOVERED",
+        "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960",
+        "first_seen": "2026-12-26",
+        "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
       }
     ]
   },
