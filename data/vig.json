@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -476,7 +476,7 @@
       "lane": "Tactical",
       "first_seen": "2026-12-12",
       "decide_by": "2026-12-26",
-      "status": "AWAITING CEO DECISION",
+      "status": "EXPIRED (no decision 2026-12-27)",
       "proposed": "WATCH (tactical, pre-catalyst): found before Dec 17 fiscal Q1 FY27 results; record guidance and about 8x trailing earnings, but a peak-cycle debate, falling target prices and a 13.5% implied earnings move, so no entry level",
       "thesis": "AI-driven memory upcycle. Fiscal Q4 FY26 revenue $54.23B, non-GAAP gross margin 87.0%, non-GAAP EPS $33.42; fiscal Q1 FY27 guide revenue $61.5B +/- $1.5B, gross margin about 86.25%, EPS $38.15 +/- $1.00 (company guidance from the Sept 30 release, as reported by Gotrade, Dec 7, 2026). Results Thu Dec 17 after the close (as reported). Stock about 40% below its June record close after the AI-funding selloff.",
       "bull": "If Dec 17 results meet the guide and the next-quarter outlook holds pricing, the stock trades at about 8x trailing earnings (Gotrade) with a buyback eligible to resume; Dec 11 rebound of 6.6% with chips",
@@ -595,6 +595,22 @@
       "bear": "6.9 points of Q4 growth came from price and only 1.6 from volume; gross margin is guided down as tungsten and other material costs rise; the Dec 16 flash manufacturing PMI fell to 52.2 with output contracting; about 21.8x the $5.51 FY27 EPS consensus versus an average near 18x (TIKR)",
       "levels": "Dec 24 close $120.01 (ChartExchange). Observation only; no entry level. Resistance: $121.89 (Nov 12 high), then $124.45 (Oct 29 high). Reference low: $110.48 (Dec 16). After Jan 6, a close above $121.89 with volume growth and margin inside the guide would be the first structure to assess. A close below $110.48, or a Q1 margin below 9.5%, ends the watch.",
       "next": "2027-01-06"
+    },
+    {
+      "record": "VIG-OD-20261227-001",
+      "ticker": "AYI",
+      "exchange": "NYSE",
+      "name": "Acuity Inc.",
+      "lane": "Long-term",
+      "first_seen": "2026-12-27",
+      "decide_by": "2027-01-10",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term, pre-catalyst): about 14.7x the FY27 EPS guide midpoint with strong free cash flow and a growing building-software business, found before the Jan 7 fiscal Q1 report; but the lighting business is not growing and rising memory-chip costs are about to hit margins, so no entry level",
+      "thesis": "Lighting maker with a faster-growing building-controls and audio-video business, Acuity Intelligent Spaces (Industrials, an under-covered area). FY26: net sales $4,641.8M (+6.8%), adjusted EPS $19.90 (+10.5%), free cash flow $747.9M. In Q4 Intelligent Spaces grew 16.6% while lighting slipped 0.4% (issuer 8-K exhibit, Oct 1, 2026). FY27 guide: net sales $4.7-4.9B, adjusted EPS $20.50-$22.00 (as reported by Earnings Whispers, Oct 1). Fiscal Q1 results Thu Jan 7, 6:00 AM ET, call 8:00 AM ET (issuer release, Nov 30, 2026).",
+      "bull": "Free cash flow is about 8% of the market value; the debt from the QSC acquisition is repaid (call); management said lighting order rates have firmed and a price increase took effect in December; the Dodge Momentum Index of building projects in planning rose 6.8% in November; Vertical Research upgraded the stock on Dec 3 (MarketBeat)",
+      "bear": "Management expects memory-chip inflation to cost Intelligent Spaces about 2 points of gross margin, starting late in fiscal Q1; lighting's adjusted margin fell 1.3 points in Q4 and its sales fell 1.0% in FY26; the architecture billings index was 46.7 in November (below 50 means shrinking) and project inquiries turned negative; William Blair downgraded on Sept 28",
+      "levels": "Dec 24 close $313.37 (ChartExchange). Observation only; no entry level. Reference low: $293.18 (Oct 1). Resistance: $333.68 (Dec 3 high), then $342.81 (Nov 4 high). After Jan 7, a held or raised EPS guide with a close above $333.68 would be the first structure to assess. An EPS guide cut below $20.50, or a close below $293.18, ends the watch.",
+      "next": "2027-01-07"
     }
   ],
   "prices": {
@@ -803,6 +819,12 @@
         "price": 120.01,
         "as_of": "2026-12-24 close",
         "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 26"
+      },
+      {
+        "ticker": "AYI",
+        "price": 313.37,
+        "as_of": "2026-12-24 close",
+        "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 27"
       }
     ],
     "symbols": {
@@ -839,14 +861,15 @@
       "STZ": "NYSE:STZ",
       "EE": "NYSE:EE",
       "FITB": "NYSE:FITB",
-      "MSM": "NYSE:MSM"
+      "MSM": "NYSE:MSM",
+      "AYI": "NYSE:AYI"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 26 run (Saturday; market closed Dec 25; latest completed session Thu Dec 24, already marked 33 of 33, all closes). The new candidate MSM was added on top. No new session to mark. ChartExchange daily-bar tables filled 20 older gaps and one mark came from a dated Gotrade report (NVDA Dec 9): 21 of the 30 closes still missing or intraday for Dec 3-24. Nine remain: REGN Dec 9 and 10; ACN Dec 3, 9 and 16; GTLB Dec 9; VICR Dec 9, 10 and 15. The tables were also compared with 141 closes on file for ten tickers: 126 match; AGLT differs on 13 days, by 1 to 12 cents (left as recorded), DIS by one cent on one day, and DCI Dec 8 was a wrong entry, now corrected. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Dec 27 run (Sunday; latest completed session Thu Dec 24, already marked 33 of 33; MSM and AYI added later with their Dec 24 closes). No new session to mark. ChartExchange daily-bar tables filled the last nine closes missing or intraday for Dec 3-24 (REGN Dec 9 and 10; ACN Dec 3, 9 and 16; GTLB Dec 9; VICR Dec 9, 10 and 15) and replaced ACN's Dec 2 intraday mark; PAYX Dec 14, before its discovery date, was added for continuity. Every close VIG was due to record for Dec 3-24 is now on file; the same-day share is unchanged at about 88.6%. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3068,6 +3091,69 @@
           }
         ],
         "price_used": "Dec 24 close $120.01 (ChartExchange)"
+      },
+      {
+        "ticker": "AYI",
+        "o": 3,
+        "o_unknown": 1,
+        "r": 3,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-27",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position and regulatory/legal not assessed this run).",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "FY27 sales guide midpoint implies about 3.4% growth; lighting, about three quarters of sales, shrank 1.0% in FY26."
+          },
+          {
+            "v": 1,
+            "e": "Intelligent Spaces grew 16.6% in Q4 and is guided to low-to-mid-teens growth (call)."
+          },
+          {
+            "v": null,
+            "e": "Share against lighting and building-controls rivals not verified this run."
+          },
+          {
+            "v": 1,
+            "e": "About 14.7x the $21.25 FY27 EPS guide midpoint; free cash flow about 8% of market value."
+          },
+          {
+            "v": 1,
+            "e": "Verified Jan 7 report; Dec 3 upgrade; price increase effective in December."
+          },
+          {
+            "v": 0,
+            "e": "Mid-range between $293 and $334 with no defined entry before results."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "$636.3M cash against $697.4M debt at Aug 31, with another $200M repaid after year-end (issuer; call)."
+          },
+          {
+            "v": 1,
+            "e": "Must recover memory, steel and freight inflation through pricing and productivity."
+          },
+          {
+            "v": 0,
+            "e": "Below-20x multiple with positive free cash flow; downside is earnings, not multiple."
+          },
+          {
+            "v": 1,
+            "e": "Fell 5.9% on Dec 10; roughly 0.2 to 0.3 million shares on most December days."
+          },
+          {
+            "v": null,
+            "e": "Tariff-refund, legal and governance exposure not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "Size of the memory-cost hit is unproven until results; architecture billings are shrinking (46.7)."
+          }
+        ],
+        "price_used": "Dec 24 close $313.37 (ChartExchange)"
       }
     ]
   },
@@ -4715,6 +4801,16 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 1052.01,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 1035.6,
+            "src": "close"
+          },
+          {
             "date": "2026-12-11",
             "price": 1041.1,
             "src": "close"
@@ -4786,8 +4882,13 @@
           },
           {
             "date": "2026-12-02",
-            "price": 231.38,
-            "src": "intraday"
+            "price": 235.43,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-03",
+            "price": 249.7,
+            "src": "close"
           },
           {
             "date": "2026-12-04",
@@ -4802,6 +4903,11 @@
           {
             "date": "2026-12-08",
             "price": 251.95,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-09",
+            "price": 243.7,
             "src": "close"
           },
           {
@@ -4826,8 +4932,8 @@
           },
           {
             "date": "2026-12-16",
-            "price": 217.48,
-            "src": "intraday"
+            "price": 220.9,
+            "src": "close"
           },
           {
             "date": "2026-12-17",
@@ -5110,6 +5216,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 53.12,
+            "src": "close"
+          },
+          {
             "date": "2026-12-10",
             "price": 50.32,
             "src": "close"
@@ -5311,6 +5422,16 @@
             "src": "close"
           },
           {
+            "date": "2026-12-09",
+            "price": 132.81,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 122.94,
+            "src": "close"
+          },
+          {
             "date": "2026-12-11",
             "price": 127.33,
             "src": "close"
@@ -5322,8 +5443,8 @@
           },
           {
             "date": "2026-12-15",
-            "price": 126.9,
-            "src": "intraday"
+            "price": 126.79,
+            "src": "close"
           },
           {
             "date": "2026-12-16",
@@ -6173,6 +6294,11 @@
             "src": "close"
           },
           {
+            "date": "2026-12-14",
+            "price": 109.28,
+            "src": "close"
+          },
+          {
             "date": "2026-12-15",
             "price": 106.38,
             "src": "close"
@@ -6290,6 +6416,21 @@
           {
             "date": "2026-12-24",
             "price": 120.01,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "AYI",
+        "name": "Acuity",
+        "group": "candidate",
+        "since": "2026-12-27",
+        "since_price": 313.37,
+        "since_label": "Discovered Dec 27 (Dec 24 close)",
+        "marks": [
+          {
+            "date": "2026-12-24",
+            "price": 313.37,
             "src": "close"
           }
         ]
@@ -7149,6 +7290,41 @@
         "ticker": "MSM",
         "title": "New candidate: MSM (tactical, pre-catalyst)",
         "detail": "MSC Industrial, proposed WATCH before Jan 6 fiscal Q1 results. Industrials (under-covered theme). Decide by Jan 9. Jacob makes no call before the report."
+      },
+      {
+        "date": "2026-12-27",
+        "type": "tracking",
+        "ticker": "MU",
+        "title": "MU expired without a decision",
+        "detail": "The decide-by date was Dec 26. MU leaves discovery monitoring; its price stays on the Timeline. From discovery (Dec 11 close $756.75) to the Dec 24 close ($760.19) it rose 0.5% while SPY rose 5.0%."
+      },
+      {
+        "date": "2026-12-27",
+        "type": "tracking",
+        "ticker": "AYI",
+        "title": "New candidate: AYI (long-term, pre-catalyst)",
+        "detail": "Acuity Inc., proposed WATCH before Jan 7 fiscal Q1 results. Industrials (under-covered theme). Decide by Jan 10. Jacob makes no call before the report."
+      },
+      {
+        "date": "2026-12-27",
+        "type": "tracking",
+        "ticker": "AGLT",
+        "title": "AGLT trades above every analyst target listed by one outlet",
+        "detail": "Defense World (Dec 26) lists four targets of $11 to $15, average $12.50, against the $17.86 Dec 24 close. It also reports that a major holder, a DCVC fund, sold 400,000 shares on Dec 17 at about $12.57. Disposition unchanged (MORE EVIDENCE REQUIRED)."
+      },
+      {
+        "date": "2026-12-27",
+        "type": "tracking",
+        "ticker": "INTU",
+        "title": "INTU: accounting chief sold about half their direct shares",
+        "detail": "Defense World (Dec 26) reports a Dec 22 sale of 1,628 shares at $276.16, leaving 1,649. The FY27 EPS guide of $22.88-$23.12 is unchanged. Not an exit condition. Disposition unchanged (WATCH)."
+      },
+      {
+        "date": "2026-12-27",
+        "type": "tracking",
+        "ticker": "REGN",
+        "title": "Missing December closes filled; no missed entry signals",
+        "detail": "Eleven ACN, GTLB, PAYX, REGN and VICR closes from Dec 2-16 were added or corrected from ChartExchange daily bars. REGN closed at $1,052.01 on Dec 9 and $1,035.60 on Dec 10, above the $928-950 entry zone."
       }
     ],
     "accuracy": {
@@ -7731,7 +7907,8 @@
       "STZ": "Consumer staples",
       "EE": "Energy",
       "FITB": "Financials",
-      "MSM": "Industrials"
+      "MSM": "Industrials",
+      "AYI": "Industrials"
     },
     "under_covered": [
       "Financials",
@@ -7884,9 +8061,9 @@
         "date": "2026-12-21",
         "ticker": "NVDA",
         "type": "other",
-        "title": "Export Controls Modernization Act cleared Congress (House 331-0) and was sent to the President Dec 22; he said Dec 24 he will sign it; no report of a signing as of early Dec 26",
+        "title": "Export Controls Modernization Act cleared Congress (House 331-0) and was sent to the President Dec 22; he said Dec 24 he will sign it; no report of a signing as of the morning of Dec 27",
         "state": "REPRICING",
-        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1); Chip Dispatch, Dec 26, 2026 (not yet signed)",
+        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1); Chip Dispatch, Dec 26, 2026 (not yet signed); Chip Dispatch, Dec 27, 2026 (still not signed; Jan 1 deadline as reported by Reuters)",
         "first_seen": "2026-12-22",
         "watch_for": "Signature (deadline reported as Jan 1) and China's response, which it says would be 'resolute countermeasures'. As reported, Blackwell-class sales to China would be barred and H200 licensable; Nvidia's January-quarter guide excludes China data-center sales. A material revenue effect would bear on the HOLD case."
       },
@@ -7989,6 +8166,16 @@
         "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960",
         "first_seen": "2026-12-26",
         "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
+      },
+      {
+        "date": "2027-01-07",
+        "ticker": "AYI",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results, 6:00 AM ET; call 8:00 AM ET",
+        "state": "VERIFIED",
+        "source": "Acuity release via Yahoo Finance, Nov 30, 2026",
+        "first_seen": "2026-12-27",
+        "watch_for": "Whether the FY27 adjusted EPS guide of $20.50-$22.00 holds as memory costs arrive, Intelligent Spaces margin, and lighting sales growth. A guide cut below $20.50 ends the watch."
       }
     ]
   },
