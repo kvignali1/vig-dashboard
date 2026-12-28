@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -492,7 +492,7 @@
       "lane": "Long-term",
       "first_seen": "2026-12-13",
       "decide_by": "2026-12-27",
-      "status": "AWAITING CEO DECISION",
+      "status": "EXPIRED (no decision 2026-12-28)",
       "proposed": "WATCH (long-term, pre-catalyst): found before Dec 17 fiscal Q1 FY27 results; about 16x the FY27 EPS guide midpoint for a subscription data business, but AI disruption and slowing ASV growth are unresolved, and no entry level",
       "thesis": "Durable subscription financial-data franchise in an under-covered theme (Financials). FY27 guide: organic ASV growth 5%-6.5%, revenue $2.600B-$2.625B, adjusted EPS $19.225-$19.65, margin +25 to +75 bp (reaffirmed, as reported by Earnings Whispers via Finviz, Dec 11, 2026). At the Dec 11 close of $308.14 that is about 15.9x the EPS guide midpoint. Q1 FY27 results Thu Dec 17, call 9:00 AM ET (FactSet release, GlobeNewswire, Nov 23, 2026).",
       "bull": "If Q1 shows ASV growth holding near the guide and the first margin expansion in several years, the stock has room to re-rate from about 16x forward earnings; it has risen about 20% since the last report while the S&P 500 fell (as reported, Dec 11)",
@@ -611,6 +611,38 @@
       "bear": "Management expects memory-chip inflation to cost Intelligent Spaces about 2 points of gross margin, starting late in fiscal Q1; lighting's adjusted margin fell 1.3 points in Q4 and its sales fell 1.0% in FY26; the architecture billings index was 46.7 in November (below 50 means shrinking) and project inquiries turned negative; William Blair downgraded on Sept 28",
       "levels": "Dec 24 close $313.37 (ChartExchange). Observation only; no entry level. Reference low: $293.18 (Oct 1). Resistance: $333.68 (Dec 3 high), then $342.81 (Nov 4 high). After Jan 7, a held or raised EPS guide with a close above $333.68 would be the first structure to assess. An EPS guide cut below $20.50, or a close below $293.18, ends the watch.",
       "next": "2027-01-07"
+    },
+    {
+      "record": "VIG-OD-20261228-001",
+      "ticker": "AIR",
+      "exchange": "NYSE",
+      "name": "AAR Corp.",
+      "lane": "Tactical",
+      "first_seen": "2026-12-28",
+      "decide_by": "2027-01-11",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): organic growth is accelerating into the Jan 6 fiscal Q2 report, the first since AAR closed its largest acquisition; but debt has jumped, no verified earnings estimate includes the deal yet, and there is no entry level",
+      "thesis": "Aviation parts and repair services company (Industrials, an under-covered area). Fiscal Q1 FY27: sales $918.0M (+24.1%, organic +10.8%), adjusted EPS $1.49 (+38%; reported $1.00), adjusted EBITDA margin 12.7%. Q2 guide: sales growth of 14-16% and a 13.0-13.4% margin, excluding legacy commercial programs and the acquisition (issuer release, Sept 2026). On Dec 22 it closed the purchase of 65% of MRO Holdings, an aircraft-maintenance group, at a $4.0B enterprise value (issuer 8-K exhibit). Results Wed Jan 6 after the close, call 5:00 PM ET (issuer release, Dec 16, 2026).",
+      "bull": "Management says the Q2 guide implies faster organic growth than Q1; parts distribution grew 23% organically in Q1 (call); the sellers took about $780M of AAR stock at $135 a share, above the current price; management targets a 19-20% EBITDA margin in three to four years against 12.7% in Q1",
+      "bear": "Net leverage was guided to about 3.6x at closing, up from 1.81x, partly through $1.9B of new notes at 7.125% and 7.375%; the deal lands while another integration (HAECO Americas) is still cutting repair margins; the stock fell about 7% after the deal was announced; Wells Fargo started coverage at Equal-Weight on Dec 3",
+      "levels": "Dec 24 close $111.40 (ChartExchange). Observation only; no entry level. Resistance: $114.53 (Dec 3 high). Reference lows: $101.17 (Dec 16), then $99.75 (Nov 25). After Jan 6, a close above $114.53 with the margin inside or above 13.0-13.4% would be the first structure to assess. A Q2 margin below 13.0%, or a close below $99.75, ends the watch.",
+      "next": "2027-01-06"
+    },
+    {
+      "record": "VIG-OD-20261228-002",
+      "ticker": "BKR",
+      "exchange": "NASDAQ",
+      "name": "Baker Hughes Company",
+      "lane": "Long-term",
+      "first_seen": "2026-12-28",
+      "decide_by": "2027-01-11",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term, pre-catalyst): a record equipment backlog at about 17x 2027 consensus earnings, found before Jan 27 results and the 2027 guide; but organic growth is guided to low-to-mid single digits, the backlog is converting more slowly and debt is high, so no entry level",
+      "thesis": "Oilfield services and energy-equipment maker shifting toward gas, LNG and power equipment (Energy, an under-covered area). Q3 2026: orders $10.8B (+31%), Industrial & Energy Technology orders $5.9B (+42%), record $46.4B of contracted work still to be delivered, free cash flow $769M, adjusted EPS $0.70 (reported $0.41) (issuer 8-K exhibit, Oct 27, 2026). On Dec 13 it agreed to sell its subsea and surface pressure business to Expro for about $3.5B, with closing expected in the second half of 2027 (issuer release). Results Wed Jan 27, 5:00 PM ET; call Jan 28, 9:30 AM ET (issuer release, Dec 28, 2026).",
+      "bull": "Data-center orders of $4.9B this year and about $4B of LNG equipment orders (call, Oct 28); $325M of Chart synergies targeted within three years; cash from the Expro sale supports cutting leverage to 1.5x or below by the second half of 2028; UBS upgraded to Buy on Dec 11 after the pullback, while trimming its target to $64",
+      "bear": "Total debt is about $18.3B and leverage was 2.5x after the Chart purchase; management's early 2027 view is low-to-mid single-digit organic growth in both main businesses; about 33% of the equipment backlog converts in 2027, against the 46% that was expected for 2026 a year earlier; oilfield revenue rose only 1%; part of the order boom depends on AI power demand, which management calls non-linear",
+      "levels": "Dec 24 close $48.82 (ChartExchange). Observation only; no entry level. Reference low: $43.34 (Dec 15). Resistance: $49.92 (Dec 2 high); 52-week high $70.41 (Investing.com). After Jan 27, a 2027 guide that supports at least $2.79 of EPS with a close above $49.92 would be the first structure to assess. A 2027 guide below 2026 EBITDA, or a close below $43.34, ends the watch.",
+      "next": "2027-01-28"
     }
   ],
   "prices": {
@@ -825,6 +857,18 @@
         "price": 313.37,
         "as_of": "2026-12-24 close",
         "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 27"
+      },
+      {
+        "ticker": "AIR",
+        "price": 111.4,
+        "as_of": "2026-12-24 close",
+        "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 28"
+      },
+      {
+        "ticker": "BKR",
+        "price": 48.82,
+        "as_of": "2026-12-24 close",
+        "source": "ChartExchange historical table, Dec 24 daily bar, read Dec 28"
       }
     ],
     "symbols": {
@@ -862,14 +906,16 @@
       "EE": "NYSE:EE",
       "FITB": "NYSE:FITB",
       "MSM": "NYSE:MSM",
-      "AYI": "NYSE:AYI"
+      "AYI": "NYSE:AYI",
+      "AIR": "NYSE:AIR",
+      "BKR": "NASDAQ:BKR"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 27 run (Sunday; latest completed session Thu Dec 24, already marked 33 of 33; MSM and AYI added later with their Dec 24 closes). No new session to mark. ChartExchange daily-bar tables filled the last nine closes missing or intraday for Dec 3-24 (REGN Dec 9 and 10; ACN Dec 3, 9 and 16; GTLB Dec 9; VICR Dec 9, 10 and 15) and replaced ACN's Dec 2 intraday mark; PAYX Dec 14, before its discovery date, was added for continuity. Every close VIG was due to record for Dec 3-24 is now on file; the same-day share is unchanged at about 88.6%. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Dec 28 run (Monday, during the session; latest completed session Thu Dec 24, already marked in full). No new session to mark; the Dec 28 close is recorded by the next run. AIR and BKR added with their Dec 24 closes from ChartExchange daily-bar tables. Monday second-source spot check (stockanalysis.com daily history): REGN, SPY, INTU, MU and VICR, 29 closes from Dec 4-24, all match exactly. The random draw was NDSN, MU, VICR, AYI and REGN; the second source's NDSN and AYI pages were stale, so SPY and INTU replaced them. Stooq remains blocked by network policy. No price estimated.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3154,6 +3200,132 @@
           }
         ],
         "price_used": "Dec 24 close $313.37 (ChartExchange)"
+      },
+      {
+        "ticker": "AIR",
+        "o": 3,
+        "o_unknown": 2,
+        "r": 4,
+        "r_unknown": 2,
+        "complete": false,
+        "as_of": "2026-12-28",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position, both valuation categories and regulatory/legal not assessed).",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Q1 organic sales +10.8%; Q2 guided to 14-16% growth before the acquisition and excluding legacy programs."
+          },
+          {
+            "v": 1,
+            "e": "MRO Holdings adds heavy-maintenance capacity in the Americas and more than 10,000 staff."
+          },
+          {
+            "v": null,
+            "e": "Share against other independent repair and parts groups not verified this run."
+          },
+          {
+            "v": null,
+            "e": "Latest FY27 EPS consensus found ($5.80, October) predates the closing of the acquisition."
+          },
+          {
+            "v": 1,
+            "e": "Verified Jan 6 report, the first since the deal closed."
+          },
+          {
+            "v": 0,
+            "e": "Mid-range between $101 and $115 with no defined entry before results."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "Net leverage guided to about 3.6x at closing, from 1.81x."
+          },
+          {
+            "v": 1,
+            "e": "Largest acquisition yet, while HAECO Americas is still being integrated."
+          },
+          {
+            "v": null,
+            "e": "No verified earnings estimate including the deal, so the multiple cannot be judged."
+          },
+          {
+            "v": 1,
+            "e": "Fell about 7% after the deal announcement; mostly 0.1 to 0.5 million shares a day."
+          },
+          {
+            "v": null,
+            "e": "Regulatory, legal and governance exposure not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "Combined-company guidance has not been issued."
+          }
+        ],
+        "price_used": "Dec 24 close $111.40 (ChartExchange)"
+      },
+      {
+        "ticker": "BKR",
+        "o": 3,
+        "o_unknown": 1,
+        "r": 4,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2026-12-28",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position and regulatory/legal not assessed this run).",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "Early 2027 view is low-to-mid single-digit organic growth in both main businesses (call)."
+          },
+          {
+            "v": 1,
+            "e": "Data-center orders $4.9B year to date; record $46.4B of contracted work."
+          },
+          {
+            "v": null,
+            "e": "Share against other turbine, compressor and service rivals not verified this run."
+          },
+          {
+            "v": 1,
+            "e": "About 17x 2027 consensus EPS ($2.79-$2.84), about 31% below the 52-week high."
+          },
+          {
+            "v": 1,
+            "e": "Verified Jan 27 report with the 2027 guide; Dec 11 upgrade; Expro sale agreed."
+          },
+          {
+            "v": 0,
+            "e": "Just under $49.92 resistance with no defined entry before results."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "About $18.3B of debt against $4.1B of cash; 2.5x leverage at Sept 30."
+          },
+          {
+            "v": 1,
+            "e": "Chart integration, a pending divestiture and slower backlog conversion at once."
+          },
+          {
+            "v": 0,
+            "e": "About 17x forward earnings with positive free cash flow; the risk is earnings, not the multiple."
+          },
+          {
+            "v": 1,
+            "e": "Fell from $49.52 to $43.62 between Dec 1 and Dec 15; liquidity is deep."
+          },
+          {
+            "v": null,
+            "e": "Regulatory, sanctions and legal exposure not assessed this run."
+          },
+          {
+            "v": 1,
+            "e": "2027 guide not issued; estimates reported drifting lower since Q3."
+          }
+        ],
+        "price_used": "Dec 24 close $48.82 (ChartExchange)"
       }
     ]
   },
@@ -6434,6 +6606,36 @@
             "src": "close"
           }
         ]
+      },
+      {
+        "ticker": "AIR",
+        "name": "AAR",
+        "group": "candidate",
+        "since": "2026-12-28",
+        "since_price": 111.4,
+        "since_label": "Discovered Dec 28 (Dec 24 close)",
+        "marks": [
+          {
+            "date": "2026-12-24",
+            "price": 111.4,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "BKR",
+        "name": "Baker Hughes",
+        "group": "candidate",
+        "since": "2026-12-28",
+        "since_price": 48.82,
+        "since_label": "Discovered Dec 28 (Dec 24 close)",
+        "marks": [
+          {
+            "date": "2026-12-24",
+            "price": 48.82,
+            "src": "close"
+          }
+        ]
       }
     ],
     "events": [
@@ -7325,6 +7527,48 @@
         "ticker": "REGN",
         "title": "Missing December closes filled; no missed entry signals",
         "detail": "Eleven ACN, GTLB, PAYX, REGN and VICR closes from Dec 2-16 were added or corrected from ChartExchange daily bars. REGN closed at $1,052.01 on Dec 9 and $1,035.60 on Dec 10, above the $928-950 entry zone."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "tracking",
+        "ticker": "FDS",
+        "title": "FDS expired without a decision",
+        "detail": "The decide-by date was Dec 27. FDS leaves discovery monitoring; its price stays on the Timeline. From discovery (Dec 11 close $308.14) to the Dec 24 close ($310.44) it rose 0.7% while SPY rose 5.0%."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "tracking",
+        "ticker": "AIR",
+        "title": "New candidate: AIR (tactical, pre-catalyst)",
+        "detail": "AAR Corp., proposed WATCH before Jan 6 fiscal Q2 results. Industrials (under-covered theme). Decide by Jan 11. Jacob makes no call before the report."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "tracking",
+        "ticker": "BKR",
+        "title": "New candidate: BKR (long-term, pre-catalyst)",
+        "detail": "Baker Hughes, proposed WATCH before Jan 27 results and the 2027 guide. Energy (under-covered theme). Decide by Jan 11. Jacob makes no call before the guide."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "catalyst",
+        "ticker": "NVDA",
+        "title": "Chip export bill set to become law without a signature",
+        "detail": "On Dec 27 the President said he will not sign the bill but will let it become law (Yahoo Finance). It would bar Blackwell-class chip licenses to China, reportedly from Jan 1. Nvidia's $130B Q4 guide already assumes no China data-center compute revenue (GuruFocus, Dec 28). Shares were down 2.5% premarket. Disposition unchanged (HOLD)."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "price",
+        "ticker": "DLTR",
+        "title": "DLTR jumped on Dec 28, close pending",
+        "detail": "Up 4.6% to $154.10 at 11:06 AM ET (ChartExchange), after a session high of $155.65, just under the $156.99 breakout level. Investing.com ties it to a Dec 27 report that the Gates Foundation Trust opened a position in Q3. No completed close yet, so no entry check has changed. Disposition unchanged (WATCH)."
+      },
+      {
+        "date": "2026-12-28",
+        "type": "tracking",
+        "ticker": "LNG",
+        "title": "LNG: debt check supports one missing evidence item",
+        "detail": "Debt of about $23.9B at Sept 30 is roughly 2.7x the midpoint of the 2026 EBITDA guide of $8.75-9.25B (issuer Q3 release; VIG arithmetic), below the 4.0x target. The company's own leverage definition may differ. A price base and the supply-wave assessment are still missing. Case review due Dec 29."
       }
     ],
     "accuracy": {
@@ -7908,7 +8152,9 @@
       "EE": "Energy",
       "FITB": "Financials",
       "MSM": "Industrials",
-      "AYI": "Industrials"
+      "AYI": "Industrials",
+      "AIR": "Industrials",
+      "BKR": "Energy"
     },
     "under_covered": [
       "Financials",
@@ -8061,9 +8307,9 @@
         "date": "2026-12-21",
         "ticker": "NVDA",
         "type": "other",
-        "title": "Export Controls Modernization Act cleared Congress (House 331-0) and was sent to the President Dec 22; he said Dec 24 he will sign it; no report of a signing as of the morning of Dec 27",
-        "state": "REPRICING",
-        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1); Chip Dispatch, Dec 26, 2026 (not yet signed); Chip Dispatch, Dec 27, 2026 (still not signed; Jan 1 deadline as reported by Reuters)",
+        "title": "Export Controls Modernization Act cleared Congress (House 331-0) — RESOLVED: on Dec 27 the President said he will not sign it but will let it become law without his signature",
+        "state": "RESOLVED",
+        "source": "ABC News, \"House unanimously passes chip export control package after Nvidia chip-smuggling hearings\", Dec 21, 2026; FinanceFeeds and HK MoneyClub, Dec 23, 2026 (bill status); CNBC, Dec 22, 2026 (President noncommittal); Fortune, Dec 24, 2026 (not signed); Axios, Dec 24, 2026 (will sign, per NBC News); Al Jazeera, Dec 25, 2026 (not yet signed; deadline reported as Jan 1); Chip Dispatch, Dec 26, 2026 (not yet signed); Chip Dispatch, Dec 27, 2026 (still not signed; Jan 1 deadline as reported by Reuters); Yahoo Finance, Dec 27, 2026 (will not sign; becomes law without signature)",
         "first_seen": "2026-12-22",
         "watch_for": "Signature (deadline reported as Jan 1) and China's response, which it says would be 'resolute countermeasures'. As reported, Blackwell-class sales to China would be barred and H200 licensable; Nvidia's January-quarter guide excludes China data-center sales. A material revenue effect would bear on the HOLD case."
       },
@@ -8088,6 +8334,16 @@
         "watch_for": "Any disclosure of royalty terms or revenue; the release gave none, which is the case's first evidence gap."
       },
       {
+        "date": "2027-01-01",
+        "ticker": "NVDA",
+        "type": "other",
+        "title": "Chip export law expected to take effect (date as reported; enactment not yet confirmed)",
+        "state": "SCHEDULED",
+        "source": "Yahoo Finance, \"Trump Refused To Sign AI Chip Export Bill\", Dec 28, 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "Bars new licenses for Blackwell-class chips to China. Watch China's response and any change to non-compute China sales; the Q4 guide already assumes no China data-center compute revenue."
+      },
+      {
         "date": "2027-01-06",
         "ticker": "STZ",
         "type": "earnings",
@@ -8106,6 +8362,46 @@
         "source": "Agility Robotics release, Dec 16, 2026 (via Finviz)",
         "first_seen": "2026-12-23",
         "watch_for": "A demo is not commercial proof. The case needs cash and runway, recognized revenue and conversion of the $300M+ of conditional orders; general availability is targeted for the end of 2027."
+      },
+      {
+        "date": "2027-01-06",
+        "ticker": "MSM",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results; call 8:30 AM ET",
+        "state": "VERIFIED",
+        "source": "MSC Industrial release via ACCESS Newswire, Dec 11, 2026",
+        "first_seen": "2026-12-26",
+        "watch_for": "Average daily sales growth inside or above 9.5%-10.5% with volume (not only price) improving, and adjusted operating margin inside 9.5%-10.1%. A margin below 9.5% ends the watch."
+      },
+      {
+        "date": "2027-01-06",
+        "ticker": "AIR",
+        "type": "earnings",
+        "title": "Fiscal Q2 FY27 results after the close; call 5:00 PM ET",
+        "state": "VERIFIED",
+        "source": "AAR release via PR Newswire, Dec 16, 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "EBITDA margin against 13.0-13.4%, organic growth, and first guidance that includes MRO Holdings. A margin below 13.0% ends the watch."
+      },
+      {
+        "date": "2027-01-07",
+        "ticker": "AYI",
+        "type": "earnings",
+        "title": "Fiscal Q1 FY27 results, 6:00 AM ET; call 8:00 AM ET",
+        "state": "VERIFIED",
+        "source": "Acuity release via Yahoo Finance, Nov 30, 2026",
+        "first_seen": "2026-12-27",
+        "watch_for": "Whether the FY27 adjusted EPS guide of $20.50-$22.00 holds as memory costs arrive, Intelligent Spaces margin, and lighting sales growth. A guide cut below $20.50 ends the watch."
+      },
+      {
+        "date": "2027-01-08",
+        "ticker": "AGLT",
+        "type": "lockup",
+        "title": "UNVERIFIED: earliest date the 180-day lockup could end early, if daily average prices stay at or above $12",
+        "state": "DISCOVERED",
+        "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960",
+        "first_seen": "2026-12-26",
+        "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
       },
       {
         "date": "2027-01-11",
@@ -8128,6 +8424,16 @@
         "watch_for": "2027 EPS guidance against the $5+ expectation, deposit costs and net interest income, and any restart of buybacks; guidance below $5 ends the watch."
       },
       {
+        "date": "2027-01-20",
+        "ticker": "INTU",
+        "type": "vote",
+        "title": "Annual meeting, 8:00 AM PT",
+        "state": "VERIFIED",
+        "source": "Intuit proxy statement (DEF 14A), SEC, Nov 25, 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "Routine votes, a larger equity plan and one stockholder proposal on pay goals. Not a thesis event unless a proposal fails."
+      },
+      {
         "date": "2027-01-21",
         "ticker": "NDAQ",
         "type": "earnings",
@@ -8138,6 +8444,36 @@
         "watch_for": "Solutions revenue growth and 2027 expense guide, plus early 23/5 trading volumes; the case needs a verified forward EPS to set a valuation tier."
       },
       {
+        "date": "2027-01-21",
+        "ticker": "COST",
+        "type": "vote",
+        "title": "Annual meeting, 2:00 PM PT",
+        "state": "VERIFIED",
+        "source": "Costco proxy statement, as summarized by Quartr, Dec 9, 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "Directors, auditor and pay votes. Not a thesis event."
+      },
+      {
+        "date": "2027-01-27",
+        "ticker": "BKR",
+        "type": "earnings",
+        "title": "Q4 and FY 2026 results, 5:00 PM ET; call Jan 28, 9:30 AM ET",
+        "state": "VERIFIED",
+        "source": "Baker Hughes release via GlobeNewswire, Dec 28, 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "2027 guide, equipment orders, backlog conversion and debt reduction. A 2027 guide below 2026 EBITDA ends the watch."
+      },
+      {
+        "date": "2027-01-28",
+        "ticker": "ACN",
+        "type": "vote",
+        "title": "Annual general meeting, 12:00 PM Dublin time",
+        "state": "VERIFIED",
+        "source": "Accenture proxy statement (DEF 14A), SEC, Dec 2026",
+        "first_seen": "2026-12-28",
+        "watch_for": "Share plan, share-issuance authority and one shareholder proposal. Not a thesis event unless a proposal fails."
+      },
+      {
         "date": "2027-01-29",
         "ticker": "REGN",
         "type": "earnings",
@@ -8146,36 +8482,6 @@
         "source": "Regeneron release \"Regeneron to Report Fourth Quarter and Full Year 2026 Financial and Operating Results\", Dec 17, 2026 (investor.regeneron.com)",
         "first_seen": "2026-12-21",
         "watch_for": "Dupixent growth, EYLEA HD share and 2027 expense guide; a miss that pulls the stock into the $928-950 zone while holding the 50-day would bring the entry condition into play."
-      },
-      {
-        "date": "2027-01-06",
-        "ticker": "MSM",
-        "type": "earnings",
-        "title": "Fiscal Q1 FY27 results; call 8:30 AM ET",
-        "state": "VERIFIED",
-        "source": "MSC Industrial release via ACCESS Newswire, Dec 11, 2026",
-        "first_seen": "2026-12-26",
-        "watch_for": "Average daily sales growth inside or above 9.5%-10.5% with volume (not only price) improving, and adjusted operating margin inside 9.5%-10.1%. A margin below 9.5% ends the watch."
-      },
-      {
-        "date": "2027-01-08",
-        "ticker": "AGLT",
-        "type": "lockup",
-        "title": "UNVERIFIED: earliest date the 180-day lockup could end early, if daily average prices stay at or above $12",
-        "state": "DISCOVERED",
-        "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960",
-        "first_seen": "2026-12-26",
-        "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
-      },
-      {
-        "date": "2027-01-07",
-        "ticker": "AYI",
-        "type": "earnings",
-        "title": "Fiscal Q1 FY27 results, 6:00 AM ET; call 8:00 AM ET",
-        "state": "VERIFIED",
-        "source": "Acuity release via Yahoo Finance, Nov 30, 2026",
-        "first_seen": "2026-12-27",
-        "watch_for": "Whether the FY27 adjusted EPS guide of $20.50-$22.00 holds as memory costs arrive, Intelligent Spaces margin, and lighting sales growth. A guide cut below $20.50 ends the watch."
       }
     ]
   },
