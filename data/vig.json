@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -524,7 +524,7 @@
       "lane": "Long-term",
       "first_seen": "2026-12-15",
       "decide_by": "2026-12-29",
-      "status": "AWAITING CEO DECISION",
+      "status": "EXPIRED (no decision 2026-12-30)",
       "proposed": "WATCH (long-term, pre-catalyst): found before the Dec 22 fiscal Q2 FY27 report; a durable payroll and HR franchise at about 22x trailing earnings with a 4.1% dividend yield, but earnings growth under 10% and weaker free-cash-flow conversion keep it a watch, with no entry level yet",
       "thesis": "Small and mid-size business payroll, HR outsourcing (PEO) and insurance (Industrials / professional services, an under-covered area). Q1 FY27 (Sept 23, 2026): revenue $1,630.5M (+6%), adjusted EPS $1.34 (+10%), adjusted operating margin 42.0% vs 40.7%; FY27 outlook maintained (revenue +5-6%, adjusted EPS +7-9%, adjusted margin about 44%) with PEO and Insurance growth raised to 7-8% and client-fund interest raised to $200-210M (Paychex release via GlobeNewswire). Shares are about 14% below the $127.98 52-week high at about 22x trailing earnings (massive.com, Dec 11). Fiscal Q2 results Tue Dec 22 before the open, call 9:30 AM ET (Paychex release, Dec 8, 2026).",
       "bull": "Recurring, high-margin revenue with margin expansion (adjusted operating margin up 1.3 points in Q1) and a raised PEO and Insurance outlook; a valuation near 22x trailing with a 4.1% yield is below the premium the stock has usually carried (historical multiple UNVERIFIED this run). A Q2 report that holds the FY27 guide could re-rate it.",
@@ -659,6 +659,22 @@
       "bear": "International adjusted EBITDA fell 54% in Q1; price/mix is still negative; management expects North America volume growth to moderate as customer wins are lapped; net debt is $3.8B, 3.3x EBITDA; non-potato input costs are running about a point above plan; the stock fell about 11% from its Nov 10 close",
       "levels": "Dec 28 close $50.73 (ChartExchange). Observation only; no entry level. Reference low: $48.71 (Nov 19). Resistance: $53.73 (Dec 4 high), then $57.62 (Nov 10 high). After Jan 7, a held or raised EPS guide with a close above $53.73 would be the first structure to assess. An EPS guide cut below $3.05, or a close below $48.71, ends the watch.",
       "next": "2027-01-07"
+    },
+    {
+      "record": "VIG-OD-20261230-001",
+      "ticker": "NUE",
+      "exchange": "NYSE",
+      "name": "Nucor Corporation",
+      "lane": "Tactical",
+      "first_seen": "2026-12-30",
+      "decide_by": "2027-01-13",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-catalyst): record closing price, a raised profit outlook and rising estimates before the Jan 27 results; but steel profits look close to a cyclical high, imports are returning, and there is no entry level",
+      "thesis": "Largest U.S. steelmaker (Industrials, an under-covered area). Q3 2026: net sales $11.25B (+32%), EPS $5.80 against $2.63, steel mill shipments +12% at 89% utilization (issuer 8-K exhibit, Oct 26, 2026). On Dec 17 it guided Q4 EPS to $6.70-$6.80, after saying in October that Q4 would be in line with or modestly above Q3, and it expects strong 2027 demand from data centers, energy and infrastructure. Results Wed Jan 27 after the close, call Jan 28 10:00 AM ET (issuer release, Dec 17, 2026).",
+      "bull": "Net debt is about 0.5x EBITDA; free cash flow was $1.6B in Q3 and 2027 capital spending is expected to fall (call); tower and structure orders have more than doubled this year; UBS and Morgan Stanley upgraded in mid-November; the S&P Global outlook has U.S. steel prices rising into Q1 2027",
+      "bear": "S&P Global expects the U.S. steel market to move to a mild surplus in 2027 as imports and new capacity return, with price pressure later in the year; profits lean on a 50% import tariff that a president can change; Zacks Research sees EPS falling from $25.14 in 2027 to $21.09 in 2028; the CEO hands over on May 1 and filed on Dec 23 to sell shares; the stock is up about 19% from its Dec 16 low",
+      "levels": "Dec 29 close $283.85 (ChartExchange), a record close by VIG's check; about 13.6x implied 2026 EPS. Observation only; no entry level. Resistance: $287.70 (Nov 2 intraday high). Reference levels: $274.30 (Dec 4 high), then $252.95 (Dec 18 low). After Jan 27, a firm 2027 outlook with a close above $287.70, or a pullback that holds about $274, would be the first structure to assess. Q4 EPS below $6.70, or a close below $252.95, ends the watch.",
+      "next": "2027-01-28"
     }
   ],
   "prices": {
@@ -666,231 +682,237 @@
     "snapshot": [
       {
         "ticker": "AMZN",
-        "price": 274.04,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 273.99,
+        "as_of": "2026-12-29 close",
+        "source": "massive.com quote page, \"At close\" for Dec 29 (Polygon data, 15-min delayed), read Dec 30"
       },
       {
         "ticker": "NVDA",
-        "price": 141.85,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 140.11,
+        "as_of": "2026-12-29 close",
+        "source": "massive.com quote page, \"At close\" for Dec 29 (Polygon data, 15-min delayed), read Dec 30"
       },
       {
         "ticker": "AGLT",
-        "price": 15.86,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 14.71,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "DLTR",
-        "price": 153.58,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 151.14,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "A",
-        "price": 184.84,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 185.13,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "CAH",
-        "price": 279.77,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 282.1,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "WCC",
-        "price": 321.69,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 321.98,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "ORA",
-        "price": 86.04,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 84.79,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "IESC",
-        "price": 175.27,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 172.72,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "NVT",
-        "price": 121.02,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 119.76,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "DKS",
-        "price": 125.57,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 124.1,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "MRVL",
-        "price": 161.91,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 159.62,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "REGN",
-        "price": 1040.0,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 1048.05,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "ACN",
-        "price": 227.42,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 230.71,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "INTU",
-        "price": 279.92,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 277.85,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "DIS",
-        "price": 135.3,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 135.5,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "GTLB",
-        "price": 52.87,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 53.18,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "AEHR",
-        "price": 50.23,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 46.98,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "VICR",
-        "price": 129.56,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 125.81,
+        "as_of": "2026-12-29 close",
+        "source": "Motley Fool quote page, last close dated Dec 29, read Dec 30"
       },
       {
         "ticker": "CPRT",
-        "price": 33.93,
-        "as_of": "2026-12-28 intraday",
-        "source": "FinancialContent mirror, 9:43 AM ET Dec 28, read Dec 29"
+        "price": 34.09,
+        "as_of": "2026-12-29 close",
+        "source": "Motley Fool quote page, last close dated Dec 29, read Dec 30"
       },
       {
         "ticker": "DCI",
-        "price": 88.19,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 87.39,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "NDAQ",
-        "price": 114.51,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 115.51,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "COST",
-        "price": 1053.08,
-        "as_of": "2026-12-28 close",
-        "source": "GuruFocus, Dec 28 evening (1,053.08, +0.1%); 24/7 Wall St. shows the same price before the Dec 29 open"
+        "price": 1056.83,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "LNG",
-        "price": 314.16,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 318.12,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "GIS",
-        "price": 31.36,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 30.98,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "CTAS",
-        "price": 229.5,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 231.82,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "MU",
-        "price": 746.26,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 712.35,
+        "as_of": "2026-12-29 close",
+        "source": "massive.com quote page, \"At close\" for Dec 29 (Polygon data, 15-min delayed), read Dec 30"
       },
       {
         "ticker": "FDS",
-        "price": 312.78,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 309.96,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "NDSN",
-        "price": 323.58,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 325.11,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "PAYX",
-        "price": 113.92,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 114.23,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "STZ",
-        "price": 130.92,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 131.94,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "EE",
-        "price": 42.79,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 43.31,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "FITB",
-        "price": 47.21,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 47.06,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "MSM",
-        "price": 120.88,
-        "as_of": "2026-12-28 close",
-        "source": "FinancialContent (or its Chronicle Journal mirror), Dec 28 close, read Dec 29"
+        "price": 121.82,
+        "as_of": "2026-12-29 close",
+        "source": "FinancialContent or Chronicle Journal quote page, Dec 29 close, read Dec 30"
       },
       {
         "ticker": "AYI",
-        "price": 316.64,
-        "as_of": "2026-12-28 close",
-        "source": "massive.com quote page, \"At close\" for Dec 28 (Polygon data, 15-min delayed), read Dec 29"
+        "price": 315.9,
+        "as_of": "2026-12-29 close",
+        "source": "massive.com quote page, \"At close\" for Dec 29 (Polygon data, 15-min delayed), read Dec 30"
       },
       {
         "ticker": "AIR",
-        "price": 108.81,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 108.18,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "BKR",
-        "price": 48.69,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 49.14,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       },
       {
         "ticker": "LW",
-        "price": 50.73,
-        "as_of": "2026-12-28 close",
-        "source": "ChartExchange historical table, Dec 28 daily bar, read Dec 29"
+        "price": 50.49,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
+      },
+      {
+        "ticker": "NUE",
+        "price": 283.85,
+        "as_of": "2026-12-29 close",
+        "source": "ChartExchange historical table, Dec 29 daily bar, read Dec 30"
       }
     ],
     "symbols": {
@@ -931,14 +953,15 @@
       "AYI": "NYSE:AYI",
       "AIR": "NYSE:AIR",
       "BKR": "NASDAQ:BKR",
-      "LW": "NYSE:LW"
+      "LW": "NYSE:LW",
+      "NUE": "NYSE:NUE"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Dec 29 run (Tuesday, during the session; latest completed session Mon Dec 28). Dec 28 marked 38 of 38 (SPY + 37 tracked): 37 closes, 1 intraday (CPRT, 9:43 AM ET: no page with its Dec 28 close could be read). LW added with its Dec 28 close. ChartExchange daily-bar tables: DLTR, A, WCC, ORA, IESC, NVT, CAH, DIS, NDSN, EE, AIR, LNG, PAYX, DCI, FDS, BKR, FITB, LW. massive.com 'At close' pages (Polygon data): SPY, AMZN, NVDA, AGLT, DKS, MRVL, GTLB, NDAQ, CTAS, MU, AYI, INTU. FinancialContent (or its Chronicle Journal mirror), Dec 28 closing quote or previous close on a live Dec 29 quote: REGN, ACN, AEHR, STZ, MSM, VICR, GIS. COST: 1,053.08 from GuruFocus on Dec 28, matched by 24/7 Wall St. before the Dec 29 open. Same-day fresh-mark share Dec 3-28: about 89.5%. The page-fetch limit was reached during the run. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Dec 30 run (Wednesday, during the session; latest completed session Tue Dec 29). Dec 29 marked 39 of 39 (SPY + 38 tracked), all closes. NUE added with its Dec 29 close. ChartExchange daily-bar tables: DLTR, A, DIS, AGLT, WCC, ORA, IESC, NVT, CAH, NDSN, EE, AIR, LNG, PAYX, DCI, FDS, BKR, FITB, LW, GTLB, NDAQ, CTAS, STZ, AEHR, NUE. massive.com 'At close' pages (Polygon data): SPY, AMZN, NVDA, MU, AYI. FinancialContent (or its Chronicle Journal mirror), Dec 29 closing quote or previous close on a live Dec 30 quote: REGN, ACN, MRVL, INTU, COST, DKS, GIS, MSM. Motley Fool quote pages, last close dated Dec 29: CPRT, VICR. CPRT's Dec 28 intraday mark was replaced with its $33.96 close. Same-day fresh-mark share Dec 3-29: about 90.3%. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3412,6 +3435,69 @@
           }
         ],
         "price_used": "Dec 28 close $50.73 (ChartExchange)"
+      },
+      {
+        "ticker": "NUE",
+        "o": 2,
+        "o_unknown": 1,
+        "r": 5,
+        "r_unknown": 0,
+        "complete": false,
+        "as_of": "2026-12-30",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position not assessed this run).",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "Sales +32% in Q3, but the growth leans on steel prices; Zacks Research sees EPS falling in 2028."
+          },
+          {
+            "v": 1,
+            "e": "Tower and structure orders more than doubled in 2026; data centers are about 15% of backlog (call, Oct 27)."
+          },
+          {
+            "v": null,
+            "e": "Cost position against Steel Dynamics, Cleveland-Cliffs and imports not verified this run."
+          },
+          {
+            "v": 0,
+            "e": "About 13.6x implied 2026 EPS, but near a cyclical earnings high; price-to-book 2.70 is above its 2021-2025 year-end range."
+          },
+          {
+            "v": 1,
+            "e": "Q4 EPS guide of $6.70-$6.80; results verified for Jan 27; Zacks Q4 estimate raised to $6.71."
+          },
+          {
+            "v": 0,
+            "e": "Up about 19% from the Dec 16 low and just under the $287.70 high; no defined entry."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Net debt about $3.5B, 0.5x EBITDA."
+          },
+          {
+            "v": 1,
+            "e": "West Virginia mill start-up costs run into 2027 and the CEO changes on May 1."
+          },
+          {
+            "v": 1,
+            "e": "Earnings look close to a cyclical high; S&P Global expects a mild U.S. surplus in 2027."
+          },
+          {
+            "v": 1,
+            "e": "Traded between $238.51 and $284.23 within December."
+          },
+          {
+            "v": 1,
+            "e": "Profits depend on the 50% steel import tariff, which can change by proclamation."
+          },
+          {
+            "v": 1,
+            "e": "No 2027 profit guidance until Jan 27."
+          }
+        ],
+        "price_used": "Dec 29 close $283.85 (ChartExchange)"
       }
     ]
   },
@@ -3776,6 +3862,11 @@
             "date": "2026-12-28",
             "price": 274.04,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 273.99,
+            "src": "close"
           }
         ]
       },
@@ -3890,6 +3981,11 @@
           {
             "date": "2026-12-28",
             "price": 141.85,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 140.11,
             "src": "close"
           }
         ]
@@ -4011,6 +4107,11 @@
             "date": "2026-12-28",
             "price": 15.86,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 14.71,
+            "src": "close"
           }
         ]
       },
@@ -4125,6 +4226,11 @@
           {
             "date": "2026-12-28",
             "price": 153.58,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 151.14,
             "src": "close"
           }
         ]
@@ -4241,6 +4347,11 @@
             "date": "2026-12-28",
             "price": 184.84,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 185.13,
+            "src": "close"
           }
         ]
       },
@@ -4355,6 +4466,11 @@
           {
             "date": "2026-12-28",
             "price": 321.69,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 321.98,
             "src": "close"
           }
         ],
@@ -4482,6 +4598,11 @@
             "date": "2026-12-28",
             "price": 86.04,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 84.79,
+            "src": "close"
           }
         ],
         "decision": {
@@ -4608,6 +4729,11 @@
             "date": "2026-12-28",
             "price": 175.27,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 172.72,
+            "src": "close"
           }
         ],
         "decision": {
@@ -4724,6 +4850,11 @@
             "date": "2026-12-28",
             "price": 121.02,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 119.76,
+            "src": "close"
           }
         ]
       },
@@ -4833,6 +4964,11 @@
           {
             "date": "2026-12-28",
             "price": 125.57,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 124.1,
             "src": "close"
           }
         ],
@@ -4956,6 +5092,11 @@
             "date": "2026-12-28",
             "price": 279.77,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 282.1,
+            "src": "close"
           }
         ]
       },
@@ -5071,6 +5212,11 @@
             "date": "2026-12-28",
             "price": 161.91,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 159.62,
+            "src": "close"
           }
         ],
         "decision": {
@@ -5182,6 +5328,11 @@
             "date": "2026-12-28",
             "price": 1040.0,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 1048.05,
+            "src": "close"
           }
         ]
       },
@@ -5291,6 +5442,11 @@
           {
             "date": "2026-12-28",
             "price": 227.42,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 230.71,
             "src": "close"
           }
         ]
@@ -5402,6 +5558,11 @@
             "date": "2026-12-28",
             "price": 279.92,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 277.85,
+            "src": "close"
           }
         ]
       },
@@ -5512,6 +5673,11 @@
             "date": "2026-12-28",
             "price": 135.3,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 135.5,
+            "src": "close"
           }
         ]
       },
@@ -5617,6 +5783,11 @@
             "date": "2026-12-28",
             "price": 52.87,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 53.18,
+            "src": "close"
           }
         ]
       },
@@ -5721,6 +5892,11 @@
           {
             "date": "2026-12-28",
             "price": 50.23,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 46.98,
             "src": "close"
           }
         ],
@@ -5833,6 +6009,11 @@
             "date": "2026-12-28",
             "price": 129.56,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 125.81,
+            "src": "close"
           }
         ]
       },
@@ -5936,8 +6117,13 @@
           },
           {
             "date": "2026-12-28",
-            "price": 33.93,
-            "src": "intraday"
+            "price": 33.96,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 34.09,
+            "src": "close"
           }
         ],
         "decision": {
@@ -6044,6 +6230,11 @@
             "date": "2026-12-28",
             "price": 88.19,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 87.39,
+            "src": "close"
           }
         ]
       },
@@ -6133,6 +6324,11 @@
           {
             "date": "2026-12-28",
             "price": 114.51,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 115.51,
             "src": "close"
           }
         ]
@@ -6224,6 +6420,11 @@
             "date": "2026-12-28",
             "price": 1053.08,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 1056.83,
+            "src": "close"
           }
         ]
       },
@@ -6314,6 +6515,11 @@
             "date": "2026-12-28",
             "price": 314.16,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 318.12,
+            "src": "close"
           }
         ]
       },
@@ -6398,6 +6604,11 @@
           {
             "date": "2026-12-28",
             "price": 31.36,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 30.98,
             "src": "close"
           }
         ],
@@ -6485,6 +6696,11 @@
             "date": "2026-12-28",
             "price": 229.5,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 231.82,
+            "src": "close"
           }
         ]
       },
@@ -6549,6 +6765,11 @@
           {
             "date": "2026-12-28",
             "price": 746.26,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 712.35,
             "src": "close"
           }
         ]
@@ -6615,6 +6836,11 @@
             "date": "2026-12-28",
             "price": 312.78,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 309.96,
+            "src": "close"
           }
         ]
       },
@@ -6679,6 +6905,11 @@
           {
             "date": "2026-12-28",
             "price": 323.58,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 325.11,
             "src": "close"
           }
         ]
@@ -6745,6 +6976,11 @@
             "date": "2026-12-28",
             "price": 113.92,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 114.23,
+            "src": "close"
           }
         ]
       },
@@ -6780,6 +7016,11 @@
             "date": "2026-12-28",
             "price": 130.92,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 131.94,
+            "src": "close"
           }
         ]
       },
@@ -6805,6 +7046,11 @@
             "date": "2026-12-28",
             "price": 42.79,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 43.31,
+            "src": "close"
           }
         ]
       },
@@ -6824,6 +7070,11 @@
           {
             "date": "2026-12-28",
             "price": 47.21,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 47.06,
             "src": "close"
           }
         ]
@@ -6845,6 +7096,11 @@
             "date": "2026-12-28",
             "price": 120.88,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 121.82,
+            "src": "close"
           }
         ]
       },
@@ -6864,6 +7120,11 @@
           {
             "date": "2026-12-28",
             "price": 316.64,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 315.9,
             "src": "close"
           }
         ]
@@ -6885,6 +7146,11 @@
             "date": "2026-12-28",
             "price": 108.81,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 108.18,
+            "src": "close"
           }
         ]
       },
@@ -6905,6 +7171,11 @@
             "date": "2026-12-28",
             "price": 48.69,
             "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 49.14,
+            "src": "close"
           }
         ]
       },
@@ -6919,6 +7190,26 @@
           {
             "date": "2026-12-28",
             "price": 50.73,
+            "src": "close"
+          },
+          {
+            "date": "2026-12-29",
+            "price": 50.49,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "NUE",
+        "name": "Nucor",
+        "group": "candidate",
+        "since": "2026-12-30",
+        "since_price": 283.85,
+        "since_label": "Discovered Dec 30 (Dec 29 close)",
+        "marks": [
+          {
+            "date": "2026-12-29",
+            "price": 283.85,
             "src": "close"
           }
         ]
@@ -7897,6 +8188,34 @@
         "ticker": "LNG",
         "title": "LNG case review: no entry yet",
         "detail": "Reviewed as scheduled; disposition unchanged (MORE EVIDENCE REQUIRED). Leverage is about 2.7x against the 4.0x target. About 52M tons of 2027 output is under long-term contract against a 56-58M ton forecast, and a $1 change in margins moves 2027 EBITDA by about $50M (issuer call, Oct 29), so the supply wave is more a 2028 risk. Morgan Stanley (Dec 16) expects the surplus to widen in 2028. Price is the missing piece: Dec 28 close $314.16 against the $330.73 high. The case exits if no entry structure forms by Feb 4, 30 sessions after Dec 21."
+      },
+      {
+        "date": "2026-12-30",
+        "type": "tracking",
+        "ticker": "PAYX",
+        "title": "PAYX expired without a decision",
+        "detail": "The decide-by date was Dec 29. PAYX leaves discovery monitoring; its price stays on the Timeline. From the Dec 11 close ($110.62) to the Dec 29 close ($114.23) it rose 3.3% while SPY rose 4.4%."
+      },
+      {
+        "date": "2026-12-30",
+        "type": "tracking",
+        "ticker": "NUE",
+        "title": "New candidate: NUE (tactical, pre-catalyst)",
+        "detail": "Nucor, proposed WATCH before Jan 27 Q4 results. Industrials (under-covered theme). Decide by Jan 13. Jacob makes no call before the report."
+      },
+      {
+        "date": "2026-12-30",
+        "type": "price",
+        "ticker": "AGLT",
+        "title": "AGLT fell 7.2% to $14.71 on Dec 29",
+        "detail": "Second straight drop after the Dec 24 surge; Yahoo Finance attributes it to profit-taking. The close is still above the $12 level that counts toward an early lockup release. Disposition unchanged (MORE EVIDENCE REQUIRED)."
+      },
+      {
+        "date": "2026-12-30",
+        "type": "score",
+        "ticker": "MRVL",
+        "title": "MRVL call checked: right (3 of 4 so far)",
+        "detail": "Bullish 30-day call of Nov 29: +13.6% to the Dec 29 close against +0.2% for SPY. The score behind the call was incomplete, and four calls are too few to judge accuracy."
       }
     ],
     "accuracy": {
@@ -8443,6 +8762,11 @@
           "date": "2026-12-28",
           "price": 738.58,
           "src": "close"
+        },
+        {
+          "date": "2026-12-29",
+          "price": 736.27,
+          "src": "close"
         }
       ]
     }
@@ -8488,7 +8812,8 @@
       "AYI": "Industrials",
       "AIR": "Industrials",
       "BKR": "Energy",
-      "LW": "Consumer staples"
+      "LW": "Consumer staples",
+      "NUE": "Industrials"
     },
     "under_covered": [
       "Financials",
@@ -8673,7 +8998,7 @@
         "type": "other",
         "title": "Chip export law expected to take effect (date as reported; enactment not yet confirmed)",
         "state": "SCHEDULED",
-        "source": "Yahoo Finance, \"Trump Refused To Sign AI Chip Export Bill\", Dec 28, 2026",
+        "source": "Yahoo Finance, \"Trump Refused To Sign AI Chip Export Bill\", Dec 28, 2026; still pending, KBY Technologies, Dec 30, 2026",
         "first_seen": "2026-12-28",
         "watch_for": "Bars new licenses for Blackwell-class chips to China. Watch China's response and any change to non-compute China sales; the Q4 guide already assumes no China data-center compute revenue."
       },
@@ -8806,6 +9131,16 @@
         "source": "Baker Hughes release via GlobeNewswire, Dec 28, 2026",
         "first_seen": "2026-12-28",
         "watch_for": "2027 guide, equipment orders, backlog conversion and debt reduction. A 2027 guide below 2026 EBITDA ends the watch."
+      },
+      {
+        "date": "2027-01-27",
+        "ticker": "NUE",
+        "type": "earnings",
+        "title": "Q4 2026 results after the close; call Jan 28, 10:00 AM ET",
+        "state": "VERIFIED",
+        "source": "Nucor release via PR Newswire, Dec 17, 2026",
+        "first_seen": "2026-12-30",
+        "watch_for": "Q4 EPS against $6.70-$6.80, 2027 capital spending, steel price and import commentary. EPS below $6.70 ends the watch."
       },
       {
         "date": "2027-01-28",
