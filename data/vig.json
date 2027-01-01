@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -3593,17 +3593,20 @@
       {
         "n": 1,
         "text": "Complete source timestamps and no hindsight leakage in every reviewed case",
-        "state": "in_progress"
+        "state": "in_progress",
+        "note": "December ledgers date their quotes and sources; some closes were backfilled and a few prices later corrected."
       },
       {
         "n": 2,
         "text": "Three or more independently reviewed historical cases plus negative controls",
-        "state": "open"
+        "state": "open",
+        "note": "No replay or negative control done in December."
       },
       {
         "n": 3,
         "text": "Prospective shadow briefs, logging missed catalysts and noise",
-        "state": "in_progress"
+        "state": "in_progress",
+        "note": "18 December candidates were found before their catalyst; first four calls resolved."
       },
       {
         "n": 4,
@@ -3622,64 +3625,85 @@
         "priority": "P0",
         "title": "Institutional memory completeness",
         "status": "REFINE",
-        "source": "12-1 Monthly Improvement Report",
-        "detail": "November: 13 of 20 expected weekly records located (65%), 10 of 20 correctly filed (50%). Nov 2, 16 and 23 complete; Nov 9 summary only (Drive rate limit); no Nov 30 weekly review found. Fix IMP-010 approved Dec 2: one dated document per stage per cycle."
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "December: 0 of 16 expected weekly records located (November 65%). No weekly review ran after Nov 23, no INCOMPLETE notice was filed, and no weekly run is among the scheduled tasks. The daily ledger covered 31 of 31 days. Fix proposed as IMP-016."
       },
       {
         "priority": "P0",
-        "title": "Weekly case review coverage and price triggers",
+        "title": "Case review coverage and overdue reassessments",
         "status": "REFINE",
-        "source": "12-1 Monthly Improvement Report",
-        "detail": "Weekly reviews covered only AMZN, NVDA and AGLT; DLTR and A (cases since Nov 25) have had no weekly review, and the DLTR pullback-zone recheck due Nov 30 did not happen. AGLT's roughly 42% fall from its Nov 5 mark surfaced only on Nov 29. Add every case and a price-move check to each weekly run."
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "13 of 14 cases are overdue for review or have no review date; only LNG was reviewed on schedule (Dec 29). DLTR's reassessment trigger has been met since Dec 16 and NDAQ's exit question has been open since Dec 26, with no way to decide either on this dashboard. Fixes proposed as IMP-016 and IMP-017."
+      },
+      {
+        "priority": "P0",
+        "title": "Entry and exit wording",
+        "status": "REFINE",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "\"Holds\", \"sustained\" and \"buying confirmation\" have no fixed meaning. DLTR was read two ways in December, and four NDAQ closes below its exit level (Dec 14 to 17) were not flagged until Dec 26. Fix proposed as IMP-018."
       },
       {
         "priority": "P1",
-        "title": "Primary-source reconciliation",
-        "status": "REFINE",
-        "source": "12-1 Monthly Improvement Report",
-        "detail": "AGLT's Nov 13 8-K/A figures still rest on a secondary summary, and the NVDA reinstatement is dated Nov 22 in VIG records but Nov 23 in the company release. Read the filings directly and append the corrections."
+        "title": "Price backbone (IMP-012) and seasonal backtest (IMP-007)",
+        "status": "BELOW TARGET / BLOCKED",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "About 91% of closes were recorded the same day (target 95%); after backfills every tracked stock has a close for all 19 sessions Dec 3 to 30. The first-choice source is blocked and no 10-year history is available, so the seasonal backtest has not run. Fix proposed as IMP-019."
+      },
+      {
+        "priority": "P1",
+        "title": "Decision queue (IMP-013)",
+        "status": "BELOW TARGET",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "10 undecided ideas against a target under 5, and 4 expired without a decision. When a decision was made it took a median of 2 to 3 days. 9 of 14 cases still lack written graduation and exit conditions."
+      },
+      {
+        "priority": "P1",
+        "title": "Accuracy score (IMP-011)",
+        "status": "ON TRACK, TOO FEW TO JUDGE",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "First VIG calls resolved: 3 of 4 right, all from incomplete scores. No complete-score call or CEO decision had resolved by Dec 31. No new candidate after Dec 2 received an explicit call, so the record stops growing unless that changes (IMP-020)."
+      },
+      {
+        "priority": "P1",
+        "title": "Catalyst calendar and theme check (IMP-014, IMP-015)",
+        "status": "ON TRACK",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "18 of 26 December candidates were found before their main catalyst (69%; November 9%; target 50%). None yet has an entry level. The largest theme is Industrials at 22% of the active list; AI and data-center fell from 47% on Dec 2 to 19%."
       },
       {
         "priority": "P1",
         "title": "Dual-force and catalyst shadow pilots (IMP-001, IMP-002)",
         "status": "TEST (CEO-approved)",
-        "source": "VIG-PGA-001; 12-1 report",
-        "detail": "Approved Nov 28. Gate 4 met Dec 2 (IMP-009 text approved). Gate 1 and 3 in progress, 2 and 5 open. Evaluation thresholds recorded Dec 2, before the first calls resolve around Dec 27."
+        "source": "VIG-PGA-001; 1-1-27 Monthly Improvement Report",
+        "detail": "Gate 4 met; Gates 1 and 3 in progress; Gates 2 and 5 open. No historical replay or negative control was done in December, which is now the main blocker."
       },
       {
         "priority": "P1",
         "title": "Hybrid analyst activation test (IMP-003)",
-        "status": "TEST (CEO-approved)",
-        "source": "11-1 report; 12-1 report",
-        "detail": "Shadow test on the next three material cases or until Feb 28, 2027. November reviews already label roles as research lenses, not independent agents."
+        "status": "TEST (CEO-approved), NOT STARTED",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "No December record marks roles as activated, consulted or stood down. The test window ends Feb 28, 2027. Start it on the first overdue case reviews."
       },
       {
         "priority": "P1",
+        "title": "Primary-source reconciliation",
+        "status": "REFINE",
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "AGLT cash and share count were found in its S-1/A only on Dec 26. Still open: the AGLT 8-K/A read at source, the NVDA reinstatement date (Nov 22 vs Nov 23), NVDA's late 10-Q on EDGAR, and the IESC Dec 3 price conflict."
+      },
+      {
+        "priority": "P2",
         "title": "Typed relationship and evidence maps",
-        "status": "TEST",
-        "source": "11-1 report; 12-1 report",
-        "detail": "Not started in November. Test source-linked relationship records (direction, dependency, confidence, unknowns) on Agility, keeping the Orders → Production → Deployment → Retention → Revenue → Financial Performance gates separate."
-      },
-      {
-        "priority": "P1",
-        "title": "Seasonal lens and momentum log (IMP-007, IMP-008)",
-        "status": "IMP-007 UNBLOCKING / IMP-008 ON TRACK",
-        "source": "12-1 Monthly Improvement Report",
-        "detail": "IMP-012 (price backbone) approved Dec 2; the seasonal backtest runs once 10-year history is pulled. Momentum lens in use; missed-opportunity log started."
+        "status": "TEST, NOT STARTED",
+        "source": "11-1 report; 1-1-27 Monthly Improvement Report",
+        "detail": "Not started in December. Hold until weekly case reviews are running again."
       },
       {
         "priority": "P2",
         "title": "Annex A recovery and performance measurement",
         "status": "TEST / DEFER",
-        "source": "11-1 report; 12-1 report",
-        "detail": "No authentic decision-time Annex A inputs located in November. The accuracy score started Nov 29; no calibration claims until calls resolve (see IMP-011)."
-      },
-      {
-        "priority": "P1",
-        "title": "December pilots (IMP-012 to IMP-015)",
-        "status": "TEST (CEO-approved)",
-        "source": "CEO decisions Dec 2",
-        "detail": "Price backbone pilot Dec 2–16; decision queue, catalyst calendar and theme check live on the dashboard. All reviewed at the Jan 1 report."
+        "source": "1-1-27 Monthly Improvement Report",
+        "detail": "No authentic decision-time Annex A inputs located in December. No calibration claims."
       }
     ],
     "proposed": [
@@ -3687,42 +3711,42 @@
         "title": "VIG-PGA-001B Dual-Force Investment Decision System",
         "status": "APPROVED (CEO 2026-11-28)",
         "date": "2026-11-23",
-        "detail": "Independent Opportunity and Resistance scores (0–6 each) with risks of acting and of not acting shown side by side. Dec 1 plan: shadow pilot continues on every case and discovery record; Gate 4 text for Article 5 and Page 93 drafted as IMP-009 for your ruling; production still waits on Gates 1–5 and a verified rollback.",
+        "detail": "Independent Opportunity and Resistance scores (0–6 each) with risks of acting and of not acting shown side by side. Dec 1 plan: shadow pilot continues on every case and discovery record; Gate 4 text for Article 5 and Page 93 drafted as IMP-009 for your ruling; production still waits on Gates 1–5 and a verified rollback. Jan 1 status: Gates 1 and 3 in progress, 4 met, 2 and 5 open. Gate 2 needs historical replays and negative controls.",
         "id": "IMP-001"
       },
       {
         "title": "VIG-PGA-001A Catalyst Opportunity Detection",
         "status": "APPROVED (CEO 2026-11-28)",
         "date": "2026-11-23",
-        "detail": "Formal catalyst detection, currently run informally through Logan. Dec 1 plan: Logan logs each catalyst with source time, first-seen time and state (discovered, verified, repricing, resolved, expired) in shadow mode; Demitri reports lead time and false alerts monthly. No new production alerts until you approve thresholds.",
+        "detail": "Formal catalyst detection, currently run informally through Logan. Dec 1 plan: Logan logs each catalyst with source time, first-seen time and state (discovered, verified, repricing, resolved, expired) in shadow mode; Demitri reports lead time and false alerts monthly. No new production alerts until you approve thresholds. Jan 1 status: ON TRACK in shadow. Catalyst states are in use; 18 of 26 December candidates came before their catalyst.",
         "id": "IMP-002"
       },
       {
         "title": "Hybrid analyst activation",
         "status": "APPROVED (CEO 2026-11-28)",
         "date": "2026-11-01",
-        "detail": "Targeted routine reviews; full-domain relevance check for material thesis changes or proposed trades. Time-limited shadow test only. Dec 1 plan: time-limited shadow test on the next three material cases or until Feb 28, 2027, whichever comes first; each role marked activated, consulted, not applicable or stood down with a reason. Current routing stays in force.",
+        "detail": "Targeted routine reviews; full-domain relevance check for material thesis changes or proposed trades. Time-limited shadow test only. Dec 1 plan: time-limited shadow test on the next three material cases or until Feb 28, 2027, whichever comes first; each role marked activated, consulted, not applicable or stood down with a reason. Current routing stays in force. Jan 1 status: NOT STARTED in the records. Window ends Feb 28, 2027.",
         "id": "IMP-003"
       },
       {
         "title": "Numeric case IDs for NVDA, DLTR and A",
         "status": "APPROVED (CEO 2026-11-28)",
         "date": "2026-11-27",
-        "detail": "Currently ticker-based identifiers. Dec 2: #003 to #005 confirmed unused in Drive and the vault; mapping NVDA #003, DLTR #004, A #005 recorded and shown on the case cards, tickers kept as aliases. Cases activated Dec 2 numbered in order of your decisions: INTU #006, DIS #007, ACN #008, REGN #009. The next Case State carries the mapping forward. Ready for you to confirm complete.",
+        "detail": "Currently ticker-based identifiers. Dec 2: #003 to #005 confirmed unused in Drive and the vault; mapping NVDA #003, DLTR #004, A #005 recorded and shown on the case cards, tickers kept as aliases. Cases activated Dec 2 numbered in order of your decisions: INTU #006, DIS #007, ACN #008, REGN #009. The next Case State carries the mapping forward. Ready for you to confirm complete. Jan 1 status: READY FOR YOU TO CONFIRM COMPLETE. Cases #001 to #014 are numbered with no collisions and carried in the Dec 3, 4 and 10 Case States.",
         "id": "IMP-004"
       },
       {
         "title": "Single decision vocabulary",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-11-27",
-        "detail": "Manual allows Buy / Sell / Hold / Watch / More Evidence Required; records use compound dispositions. Implemented Dec 2: each case now carries one of Buy, Sell, Hold, Watch or More Evidence Required as its disposition, with the longer working label kept as detail. Runs use the same five words for every new classification. Rollback: show the compound label only.",
+        "detail": "Manual allows Buy / Sell / Hold / Watch / More Evidence Required; records use compound dispositions. Implemented Dec 2: each case now carries one of Buy, Sell, Hold, Watch or More Evidence Required as its disposition, with the longer working label kept as detail. Runs use the same five words for every new classification. Rollback: show the compound label only. Jan 1 status: IN USE. All 14 cases carry one of the five words.",
         "id": "IMP-005"
       },
       {
         "title": "Drive ↔ vault sync rule",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-11-27",
-        "detail": "The GitHub vault stopped at Nov 5; Drive is authoritative. A sync rule would keep this dashboard and the vault current. Implemented Dec 2: Drive stays authoritative; the vault gets a dated index of new Drive records (links, not copies) plus every CEO decision, synced by the Monthly Review and after each CEO decision batch. First sync covered Nov 5 to Dec 2. Rollback: stop syncing; Drive is unaffected.",
+        "detail": "The GitHub vault stopped at Nov 5; Drive is authoritative. A sync rule would keep this dashboard and the vault current. Implemented Dec 2: Drive stays authoritative; the vault gets a dated index of new Drive records (links, not copies) plus every CEO decision, synced by the Monthly Review and after each CEO decision batch. First sync covered Nov 5 to Dec 2. Rollback: stop syncing; Drive is unaffected. Jan 1 status: ON TRACK. December sync pull request opened Jan 1; the vault's last commit to main was 30 days earlier.",
         "id": "IMP-006"
       },
       {
@@ -3731,7 +3755,7 @@
         "title": "Seasonal and calendar catalyst lens",
         "status": "APPROVED (CEO 2026-11-29)",
         "date": "2026-11-29",
-        "detail": "CEO noted Nov 29 that VIG said nothing about Amazon's holiday-season pattern. Backtest Q4/holiday-window returns for AMZN and every tracked case over 10+ years (hit rate, average and worst case), then add a calendar lens to case monitoring and discovery, flagged weeks before the window rather than after. Dec 1 status: BLOCKED. No multi-year price history source yet, so the backtest has not run (see IMP-012). Dec 2: IMP-012 approved, so the backtest runs once the pilot pulls 10-year history."
+        "detail": "CEO noted Nov 29 that VIG said nothing about Amazon's holiday-season pattern. Backtest Q4/holiday-window returns for AMZN and every tracked case over 10+ years (hit rate, average and worst case), then add a calendar lens to case monitoring and discovery, flagged weeks before the window rather than after. Dec 1 status: BLOCKED. No multi-year price history source yet, so the backtest has not run (see IMP-012). Dec 2: IMP-012 approved, so the backtest runs once the pilot pulls 10-year history. Jan 1 status: STILL BLOCKED. No multi-year history source was reachable in December (see IMP-019)."
       },
       {
         "id": "IMP-008",
@@ -3739,7 +3763,7 @@
         "title": "Earlier momentum detection and a missed-opportunity log",
         "status": "APPROVED (CEO 2026-11-29)",
         "date": "2026-11-29",
-        "detail": "CAH ran from about $180 to $283 in 2026 and VIG first flagged it Nov 27, three weeks after its earnings jump. Screen for estimate revisions, 52-week-high breakouts and pre-earnings setups, and keep a dated log of moves VIG missed or caught late (CAH is entry one), reviewed monthly by Demitri. Dec 1 status: ON TRACK. Lens applied in Nov 29–30 discovery (MRVL flagged before its Dec 1 report); missed-opportunity log opened in the 12-1-26 report with CAH, DLTR follow-up and AGLT price-drop entries."
+        "detail": "CAH ran from about $180 to $283 in 2026 and VIG first flagged it Nov 27, three weeks after its earnings jump. Screen for estimate revisions, 52-week-high breakouts and pre-earnings setups, and keep a dated log of moves VIG missed or caught late (CAH is entry one), reviewed monthly by Demitri. Dec 1 status: ON TRACK. Lens applied in Nov 29–30 discovery (MRVL flagged before its Dec 1 report); missed-opportunity log opened in the 12-1-26 report with CAH, DLTR follow-up and AGLT price-drop entries. Jan 1 status: ON TRACK. Five December entries added to the log."
       },
       {
         "id": "IMP-009",
@@ -3747,7 +3771,7 @@
         "title": "Gate 4: exact text for Article 5 and Page 93",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "Approve the replacement wording drafted in the 12-1-26 report: capital preservation becomes a mandatory, explicit risk disclosure the CEO weighs against opportunity, not an automatic precedence; a narrow hard guardrail stays only for losses that could impair essential household finances or exceed a CEO-set limit. Takes effect only with Gate 5. Approved text recorded Dec 2 (shown under the gates). Gate 4 is met. The new Article 5 and Page 93 take effect only when you authorize production at Gate 5; until then dual-force scoring stays a shadow pilot and existing limits are unchanged."
+        "detail": "Approve the replacement wording drafted in the 12-1-26 report: capital preservation becomes a mandatory, explicit risk disclosure the CEO weighs against opportunity, not an automatic precedence; a narrow hard guardrail stays only for losses that could impair essential household finances or exceed a CEO-set limit. Takes effect only with Gate 5. Approved text recorded Dec 2 (shown under the gates). Gate 4 is met. The new Article 5 and Page 93 take effect only when you authorize production at Gate 5; until then dual-force scoring stays a shadow pilot and existing limits are unchanged. Jan 1 status: No change. Takes effect only with Gate 5."
       },
       {
         "id": "IMP-010",
@@ -3755,7 +3779,7 @@
         "title": "One record convention for the weekly memory chain",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "Since Nov 16, weekly ledger, decision and case entries have been appended inside the Nov 2 documents, and three weekly summaries sit outside the weekly folder. Adopt one rule: a new dated document per stage per cycle, filed in its folder, with a 4-of-4 readback check, and an INCOMPLETE notice when a stage fails. Adopted Dec 2: one new dated document per stage per weekly cycle, filed in its folder, read back the same run (4 of 4), with an INCOMPLETE notice for a failed stage. Existing appended documents stay as they are. The Monthly Review audits it. Rollback: return to the Nov 2 documents."
+        "detail": "Since Nov 16, weekly ledger, decision and case entries have been appended inside the Nov 2 documents, and three weekly summaries sit outside the weekly folder. Adopt one rule: a new dated document per stage per cycle, filed in its folder, with a 4-of-4 readback check, and an INCOMPLETE notice when a stage fails. Adopted Dec 2: one new dated document per stage per weekly cycle, filed in its folder, read back the same run (4 of 4), with an INCOMPLETE notice for a failed stage. Existing appended documents stay as they are. The Monthly Review audits it. Rollback: return to the Nov 2 documents. Jan 1 status: NOT OPERATING. 0 of 16 weekly records in December (see IMP-016)."
       },
       {
         "id": "IMP-011",
@@ -3763,7 +3787,7 @@
         "title": "Accuracy score: explicit calls, incomplete scores labeled",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "The Timeline turns every O-versus-R comparison into an up or down call, but 10 of the 11 Nov 27 scores are INCOMPLETE and PGA-001B says the axes are not to be netted. Keep existing calls unchanged; for new scores, record Jacob's explicit call and horizon, and report complete and incomplete calls separately. Implemented Dec 2: existing calls unchanged; new calls only from Jacob's explicit call and horizon; the Timeline reports complete and incomplete calls separately. Thresholds recorded before the first call resolves."
+        "detail": "The Timeline turns every O-versus-R comparison into an up or down call, but 10 of the 11 Nov 27 scores are INCOMPLETE and PGA-001B says the axes are not to be netted. Keep existing calls unchanged; for new scores, record Jacob's explicit call and horizon, and report complete and incomplete calls separately. Implemented Dec 2: existing calls unchanged; new calls only from Jacob's explicit call and horizon; the Timeline reports complete and incomplete calls separately. Thresholds recorded before the first call resolves. Jan 1 status: IN USE. 3 of 4 incomplete-score VIG calls right; no complete-score call resolved."
       },
       {
         "id": "IMP-012",
@@ -3771,7 +3795,7 @@
         "title": "Price and history data backbone",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "Record one completed-session close per trading day for every case, watch and candidate from one documented source, plus 10 years of daily history on request. Unblocks the seasonal backtest (IMP-007) and the accuracy score; November had several stale, conflicting or missing quotes. Two-week pilot on 15 tickers; target 95% fresh marks. Pilot Dec 2 to Dec 16: the daily run records one completed-session close for every tracked stock and SPY from one documented source, with a weekly spot check. The Stock prices tab now shows freshness against the 95% target. Unblocks IMP-007 once 10-year history is pulled."
+        "detail": "Record one completed-session close per trading day for every case, watch and candidate from one documented source, plus 10 years of daily history on request. Unblocks the seasonal backtest (IMP-007) and the accuracy score; November had several stale, conflicting or missing quotes. Two-week pilot on 15 tickers; target 95% fresh marks. Pilot Dec 2 to Dec 16: the daily run records one completed-session close for every tracked stock and SPY from one documented source, with a weekly spot check. The Stock prices tab now shows freshness against the 95% target. Unblocks IMP-007 once 10-year history is pulled. Jan 1 status: Pilot ended BELOW TARGET: about 91% of closes recorded the same day against 95%; 100% of sessions Dec 3 to 30 after backfill."
       },
       {
         "id": "IMP-013",
@@ -3779,7 +3803,7 @@
         "title": "Case lifecycle and decision queue",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "Give every candidate a decide-by date and every case written exit and graduation conditions. Undecided candidates expire after 14 days but stay on the Timeline, and the CEO sees at most three decisions a week, ranked. In eight days the list grew to 5 cases and 9 candidates, with REGN, NVT and IESC still undecided. Implemented Dec 2: undecided candidates have a decide-by date (14 days) and expire to the Timeline after it; the New opportunities tab shows a ranked queue of at most three decisions. Cases get written graduation and exit conditions at their next review. Review at the Jan 1 report."
+        "detail": "Give every candidate a decide-by date and every case written exit and graduation conditions. Undecided candidates expire after 14 days but stay on the Timeline, and the CEO sees at most three decisions a week, ranked. In eight days the list grew to 5 cases and 9 candidates, with REGN, NVT and IESC still undecided. Implemented Dec 2: undecided candidates have a decide-by date (14 days) and expire to the Timeline after it; the New opportunities tab shows a ranked queue of at most three decisions. Cases get written graduation and exit conditions at their next review. Review at the Jan 1 report. Jan 1 status: PARTLY WORKING. Expiry works (4 expired); 10 items open against a target under 5; 9 of 14 cases lack graduation and exit conditions."
       },
       {
         "id": "IMP-014",
@@ -3787,7 +3811,7 @@
         "title": "Forward catalyst calendar",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "A weekly look-ahead of earnings, guidance events, lockups and votes over the next six weeks for every tracked and watched name, so VIG flags setups before the move. In November only 1 of 11 new candidates (MRVL) was found before its catalyst; target 50% within three months. Implemented Dec 2: new Catalysts tab with a six-week look-ahead. The daily run refreshes confirmed dates every Monday with source and state (IMP-002 states); review and decide-by dates are added automatically. Target: 50% of new candidates found before their catalyst within three months."
+        "detail": "A weekly look-ahead of earnings, guidance events, lockups and votes over the next six weeks for every tracked and watched name, so VIG flags setups before the move. In November only 1 of 11 new candidates (MRVL) was found before its catalyst; target 50% within three months. Implemented Dec 2: new Catalysts tab with a six-week look-ahead. The daily run refreshes confirmed dates every Monday with source and state (IMP-002 states); review and decide-by dates are added automatically. Target: 50% of new candidates found before their catalyst within three months. Jan 1 status: AHEAD OF TARGET. 69% of December candidates found before their catalyst."
       },
       {
         "id": "IMP-015",
@@ -3795,7 +3819,63 @@
         "title": "Theme concentration check",
         "status": "APPROVED (CEO 2026-12-02)",
         "date": "2026-12-01",
-        "detail": "Tag each case and candidate by its main driver and flag when one driver dominates. 7 of the 14 names VIG followed in November (NVDA, AMZN, IESC, WCC, NVT, MRVL, ORA) lean heavily on AI and data-center spending. Report it monthly, and point discovery at under-covered areas such as health care, financials and consumer staples, without forcing picks. Implemented Dec 2: every case and candidate is tagged by main driver; Case trackers shows the theme mix and warns above 50%. Discovery looks first at under-covered areas when the warning is on. Reported monthly."
+        "detail": "Tag each case and candidate by its main driver and flag when one driver dominates. 7 of the 14 names VIG followed in November (NVDA, AMZN, IESC, WCC, NVT, MRVL, ORA) lean heavily on AI and data-center spending. Report it monthly, and point discovery at under-covered areas such as health care, financials and consumer staples, without forcing picks. Implemented Dec 2: every case and candidate is tagged by main driver; Case trackers shows the theme mix and warns above 50%. Discovery looks first at under-covered areas when the warning is on. Reported monthly. Jan 1 status: WORKING. No day above 50% in December; largest theme now 22%."
+      },
+      {
+        "id": "IMP-016",
+        "category": "Operational fix",
+        "title": "Scheduled weekly case review",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Create a weekly run, every Monday before the open, that reviews every case against its price, conditions and next review date, files the four weekly records, and compares the daily ledger with the dashboard. December had 0 of 16 weekly records and two December ideas (SMMT, MCHP) never reached you."
+      },
+      {
+        "id": "IMP-017",
+        "category": "Operational fix",
+        "title": "Decide existing cases from the dashboard, with a cap on open items",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Add Keep / Change / Close buttons to a case when its trigger is met or its review is overdue, and put it in the same three-item queue. Pause new WATCH ideas while five or more items are undecided. DLTR has waited since Dec 16; 10 ideas are open against a target under 5."
+      },
+      {
+        "id": "IMP-018",
+        "category": "Operational fix",
+        "title": "Fixed definitions for entry and exit words",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Give \"holds\", \"sustained\" and \"buying confirmation\" one numeric meaning each, used for every case. Starting draft: holds = session low at or above the level; sustained = three closes in a row beyond it; confirmation = a close above the prior session's high. Existing price levels do not change."
+      },
+      {
+        "id": "IMP-019",
+        "category": "Operational fix",
+        "title": "Working price source and 10-year history",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Replace the blocked first-choice price source with one the daily run can reach, and report same-day and final coverage separately. Choose a data source with 10 years of daily history so the seasonal backtest you approved in November can run."
+      },
+      {
+        "id": "IMP-020",
+        "category": "Growth proposition",
+        "title": "A dated, testable call for every idea",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Every new candidate gets one written forecast before its catalyst: direction, horizon and the result that would prove it wrong, or an explicit \"no edge\". No December candidate after Dec 2 received a call, so VIG cannot learn whether its ideas are good."
+      },
+      {
+        "id": "IMP-021",
+        "category": "Growth proposition",
+        "title": "Next-session follow-through after results",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "The session after a tracked stock reports, compare the result with the written watch-for line and finish with an entry level, a decision for you, or a close-out. VIG now finds 69% of ideas before the event, but none has yet produced an entry level."
+      },
+      {
+        "id": "IMP-022",
+        "category": "Growth proposition",
+        "title": "Test entry and exit rules on history",
+        "status": "PROPOSED",
+        "date": "2027-01-01",
+        "detail": "Replay the current entry and exit rules on past daily prices, including periods when nothing happened, before relying on them. This also supplies evidence for Gate 2. Needs the history source in IMP-019 and the definitions in IMP-018."
       }
     ],
     "deferred": [
@@ -8540,6 +8620,13 @@
         "ticker": "SNX",
         "title": "New candidate: SNX (tactical, pre-catalyst)",
         "detail": "TD SYNNEX, proposed WATCH before Jan 7 fiscal Q4 results. AI / data-center. Decide by Jan 14. Jacob makes no call before the report."
+      },
+      {
+        "date": "2027-01-01",
+        "type": "improvement",
+        "ticker": null,
+        "title": "December review: seven new proposals, IMP-016 to IMP-022",
+        "detail": "Daily discovery ran every day and 69% of new ideas came before their catalyst, but no weekly review ran and 13 of 14 cases are overdue or undated. Four operational fixes and three growth propositions await your decision. IMP-004 is ready to confirm."
       }
     ],
     "accuracy": {
