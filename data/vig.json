@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "generated_by": "Manual first version, compiled from VIG Case State (Nov 25), Opportunity Discovery Ledger VIG-OD-001 (Nov 27), VIG-PGA-001/001A/001B (Nov 23), 11-1 Monthly Improvement Report and the Obsidian vault. Nov 27 evening: shadow-pilot Dual Decision Engine re-score of all nine cases from public sources (issuer releases, SEC filings, dated quotes).",
     "disclaimer": "Advisory research only. Nothing here is a recommendation to buy or sell, an order, or a record of any holding. The CEO alone makes and executes every decision.",
     "public_safe": "This file is published on a public page. It must never contain account names, holdings, position sizes, capital amounts or balances.",
@@ -707,6 +707,38 @@
       "bear": "No fiscal 2027 guidance; mortgage is 58% of Scores revenue and recent growth came from price while mortgage volumes fell; the wholesale mortgage price is frozen at $10 for 2027 in the Preferred Program; Rocket made VantageScore its default on Fannie, Freddie and VA loans; TransUnion holds VantageScore 4.0 at $0.99 through 2028; fiscal 2027 estimates fell from about $53 to about $44 in 90 days (reported); $5.26B of debt, 3.29x net leverage, buybacks paused; $65M accrued for a proposed antitrust settlement",
       "levels": "Dec 31 close $599.32 (ChartExchange). Observation only; no entry level. Reference low: $586.05 (52-week low, StockAnalysis, read Dec 16). Resistance: $667.15 (Dec 17 high), then $760.65 (Nov 4 high). After the fiscal Q1 report, steady mortgage Scores revenue with a close above $667.15, or a base above $586.05, would be the first structure to assess. Falling Scores revenue from a year earlier, or a close below $586.05, ends the watch.",
       "next": "2027-01-28"
+    },
+    {
+      "record": "VIG-OD-20270102-001",
+      "ticker": "UNH",
+      "exchange": "NYSE",
+      "name": "UnitedHealth Group",
+      "lane": "Tactical",
+      "first_seen": "2027-01-02",
+      "decide_by": "2027-01-16",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (tactical, pre-Jan 15 results): about 15x the company's 2027 earnings floor with margins recovering; but Washington can change its Medicare revenue this month, a federal criminal and civil probe is open, and membership is shrinking, so no entry level",
+      "thesis": "Largest U.S. health insurer, in the middle of a margin repair. Q3 2026 adjusted EPS $4.69 against $2.92, medical care ratio 88.4% against 89.9%, revenue $112.7B against $113.2B (issuer release, Oct 13, 2026). On Dec 15 it raised 2026 adjusted EPS guidance to about $20.75 and guided 2027 to more than $23.50 on revenue above $457B (reported). The Jan 15 report tests whether medical costs are still under control going into 2027.",
+      "bull": "Price is about 14.9x the 2027 guidance floor; profit per share is guided up about 13% or more; total debt fell to $74.3B from $78.4B in nine months (10-Q); on Dec 14 a judge dismissed the government's $2.1B Medicare overpayment case (reported); Q4 consensus is $2.40 against $2.11 a year earlier (reported)",
+      "bear": "The stock fell 10.2% on Nov 18 after a proposed Medicare audit rule, and a second proposal would cut quality-bonus payments from 2028; comments on both close Jan 19; a separate criminal and civil probe is still open; Medicare Advantage membership fell by 935,000 in nine months; Q3 was helped by $610M of favorable reserve development (reported); last January the stock fell about 20% in one day on results and Medicare rates (reported)",
+      "levels": "Dec 31 close $350.10 (ChartExchange). Observation only; no entry level. Resistance: $356.07 (Dec 29 high), then $370.83 (Dec 4 high). Reference low: $325.25 (Dec 16). After Jan 15, a close above $370.83 with the 2027 guide intact would be the first structure to assess. A 2027 adjusted EPS guide below $23.50, or a close below $325.25, ends the watch.",
+      "next": "2027-01-15"
+    },
+    {
+      "record": "VIG-OD-20270102-002",
+      "ticker": "TMUS",
+      "exchange": "NASDAQ",
+      "name": "T-Mobile US",
+      "lane": "Long-term",
+      "first_seen": "2027-01-02",
+      "decide_by": "2027-01-16",
+      "status": "AWAITING CEO DECISION",
+      "proposed": "WATCH (long-term, pre-Jan 28 results): about 12x forward earnings and a free cash flow yield near 10%; but SpaceX is buying spectrum to become a mobile competitor, churn is rising and debt is large, so no entry level",
+      "thesis": "U.S. wireless carrier with growing accounts and cash flow, priced for a new competitor. Q3 2026: service revenue $19.4B (+6%), core adjusted EBITDA $9.6B (+11%), EPS $3.22 (+34%), adjusted free cash flow $5.1B (+5%); 2026 free cash flow guide raised to $18.7-18.8B (issuer release, Oct 28, 2026). The stock fell 13.3% in one day in October after SpaceX agreed to buy nationwide 800 MHz spectrum for Starlink mobile service. The question is how much growth that takes, and when.",
+      "bull": "About 12x forward earnings (reported); free cash flow yield near 10% (VIG arithmetic); plans to authorize up to $15B of buybacks and dividends for 2027 (reported); average analyst target $235 (reported); Wells Fargo, the most negative broker found, does not expect Starlink mobile service before 2028",
+      "bear": "Postpaid account churn rose to 1.09% from 0.97%, and management expects a further rise in the holiday quarter; Wells Fargo cut the stock to Underweight with a $156 target and calls T-Mobile the carrier most at risk, because home internet is its clearest growth source; spectrum auctions could cost about $8B (reported); about $118B of total debt (aggregator figure)",
+      "levels": "Dec 31 close $168.81 (ChartExchange). Observation only; no entry level. Resistance: $174.36 (Dec 2 high; $174.30 on Dec 28). Reference low: $152.37 (Dec 16). After Jan 28, a close above $174.36 with 2027 free cash flow guided at or above 2026 would be the first structure to assess. Lower 2027 free cash flow guidance, or a close below $152.37, ends the watch.",
+      "next": "2027-01-28"
     }
   ],
   "prices": {
@@ -957,6 +989,18 @@
         "price": 599.32,
         "as_of": "2026-12-31 close",
         "source": "ChartExchange historical table, Dec 31 daily bar, read Jan 1"
+      },
+      {
+        "ticker": "UNH",
+        "price": 350.1,
+        "as_of": "2026-12-31 close",
+        "source": "ChartExchange historical table, Dec 31 daily bar, read Jan 2"
+      },
+      {
+        "ticker": "TMUS",
+        "price": 168.81,
+        "as_of": "2026-12-31 close",
+        "source": "ChartExchange historical table, Dec 31 daily bar, read Jan 2"
       }
     ],
     "symbols": {
@@ -1000,14 +1044,16 @@
       "LW": "NYSE:LW",
       "NUE": "NYSE:NUE",
       "SNX": "NYSE:SNX",
-      "FICO": "NYSE:FICO"
+      "FICO": "NYSE:FICO",
+      "UNH": "NYSE:UNH",
+      "TMUS": "NASDAQ:TMUS"
     },
     "backbone": {
       "source": "IMP-012, approved by the CEO 2026-12-02",
       "pilot_start": "2026-12-02",
       "pilot_end": "2026-12-16",
       "target_pct": 95,
-      "data_source": "Jan 1 run (Friday, market holiday; latest completed session Thu Dec 31). Dec 31 marked 41 of 41 (SPY + 40 tracked), all closes; FICO added with its Dec 31 close on top. ChartExchange daily-bar tables: A, AEHR, AGLT, AIR, AYI, BKR, CAH, CTAS, DCI, DIS, DLTR, EE, FDS, FICO, FITB, GTLB, IESC, LNG, LW, NDAQ, NDSN, NUE, NVT, ORA, PAYX, SNX, STZ, WCC. massive.com 'At close' pages (Polygon data): AMZN, INTU, MRVL, MU, NVDA. FinancialContent and its Chronicle Journal mirror: ACN, CPRT, DKS, GIS, MSM, REGN, VICR. Motley Fool, last close dated Dec 31: COST. StockAnalysis daily table: SPY. Same-day fresh-mark share Dec 3-31: about 91.6%. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
+      "data_source": "Jan 2 run (Saturday, markets closed; latest completed session Thu Dec 31). No new session to mark: Dec 31 was already marked 41 of 41 closes on Jan 1. UNH and TMUS added with their Dec 31 closes from ChartExchange daily-bar tables. Dec 31 sources for the rest: ChartExchange (28 tickers), massive.com 'At close' pages (AMZN, INTU, MRVL, MU, NVDA), FinancialContent and its Chronicle Journal mirror (ACN, CPRT, DKS, GIS, MSM, REGN, VICR), Motley Fool (COST), StockAnalysis (SPY). Same-day fresh-mark share Dec 3-31: about 91.6%, unchanged. Stooq remains blocked by network policy. No price estimated. Not a Monday: no spot check.",
       "note": "One completed-session close per trading day for every case, watch name, candidate, passed stock and SPY, from one documented source, with a weekly second-source spot check. 10-year daily history is pulled on request for backtests (first: the IMP-007 holiday-window test). The first pilot run records which source it used here."
     }
   },
@@ -3670,6 +3716,132 @@
           }
         ],
         "price_used": "Dec 31 close $599.32 (ChartExchange)"
+      },
+      {
+        "ticker": "UNH",
+        "o": 3,
+        "o_unknown": 0,
+        "r": 4,
+        "r_unknown": 0,
+        "complete": true,
+        "as_of": "2027-01-02",
+        "note": "Shadow-pilot score, not Annex A. All twelve categories assessed. No call from Jacob before the Jan 15 report.",
+        "o_categories": [
+          {
+            "v": 0,
+            "e": "Q3 revenue $112.7B against $113.2B; 2027 revenue guide implies under 2% growth. Profit growth is margin repair."
+          },
+          {
+            "v": 0,
+            "e": "Shrinking on purpose: 48.3M medical members against 50.1M a year earlier."
+          },
+          {
+            "v": 1,
+            "e": "Largest U.S. health insurer, with pharmacy and care businesses that earned $3.7B in Q3 against $2.5B."
+          },
+          {
+            "v": 1,
+            "e": "About 14.9x the 2027 adjusted EPS guidance floor of $23.50 (VIG arithmetic)."
+          },
+          {
+            "v": 1,
+            "e": "Results Jan 15 (company-confirmed), after 2026 and 2027 guidance both moved up on Dec 15."
+          },
+          {
+            "v": 0,
+            "e": "Recovered from $325.25 but still below the $370.83 Dec 4 high; no defined entry. Trading volume is ample."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 0,
+            "e": "Total debt $74.3B, down from $78.4B; debt-to-capital 41.7% against a 40% target; operating cash flow above $25B guided for 2027."
+          },
+          {
+            "v": 1,
+            "e": "Turnaround in progress: cutting members, contracts and clinics; Q3 had $610M of favorable reserve development (reported)."
+          },
+          {
+            "v": 0,
+            "e": "Below the market's forward multiple of about 17x (reported); above Elevance at about 14x (reported, October)."
+          },
+          {
+            "v": 1,
+            "e": "Fell 10.2% on Nov 18 and about 20% in one day last January (reported)."
+          },
+          {
+            "v": 1,
+            "e": "Medicare audit and bonus-payment proposals pending; separate criminal and civil probe open."
+          },
+          {
+            "v": 1,
+            "e": "Medicare payment rates for 2028 and the final audit rule are unknown."
+          }
+        ],
+        "price_used": "Dec 31 close $350.10 (ChartExchange)"
+      },
+      {
+        "ticker": "TMUS",
+        "o": 3,
+        "o_unknown": 1,
+        "r": 3,
+        "r_unknown": 1,
+        "complete": false,
+        "as_of": "2027-01-02",
+        "note": "Shadow-pilot score, not Annex A. INCOMPLETE (competitive position and regulation cannot be judged yet). No call from Jacob before the Jan 28 report.",
+        "o_categories": [
+          {
+            "v": 1,
+            "e": "Q3 service revenue +6%, core adjusted EBITDA +11%; 2026 guidance raised at the midpoint."
+          },
+          {
+            "v": 1,
+            "e": "Home internet growth: management targets about 15 million fixed wireless customers by 2030 (reported)."
+          },
+          {
+            "v": null,
+            "e": "Account growth leads, but the effect of a SpaceX mobile entry cannot be judged yet."
+          },
+          {
+            "v": 1,
+            "e": "About 12x forward earnings (reported) and a free cash flow yield near 10% (VIG arithmetic)."
+          },
+          {
+            "v": 0,
+            "e": "Results Jan 28 (company-confirmed), but management flagged a less predictable holiday quarter and higher churn."
+          },
+          {
+            "v": 0,
+            "e": "Rebounded from $152.37 to just under $174.36, where it has stalled twice; no defined entry."
+          }
+        ],
+        "r_categories": [
+          {
+            "v": 1,
+            "e": "About $118B of total debt (aggregator figure), roughly 3x core adjusted EBITDA, with spectrum auctions ahead."
+          },
+          {
+            "v": 0,
+            "e": "Guidance raised and met through Q3; capital spending held at about $10B."
+          },
+          {
+            "v": 0,
+            "e": "Below the market's forward multiple of about 17x (reported)."
+          },
+          {
+            "v": 1,
+            "e": "Fell 13.3% in one day in October; traded between $152.37 and $174.36 in December."
+          },
+          {
+            "v": null,
+            "e": "Spectrum auction rules and approval of the SpaceX spectrum deal not assessed."
+          },
+          {
+            "v": 1,
+            "e": "Timing, price and reach of a Starlink mobile service are unknown."
+          }
+        ],
+        "price_used": "Dec 31 close $168.81 (ChartExchange)"
       }
     ]
   },
@@ -7890,6 +8062,36 @@
             "src": "close"
           }
         ]
+      },
+      {
+        "ticker": "UNH",
+        "name": "UnitedHealth",
+        "group": "candidate",
+        "since": "2027-01-02",
+        "since_price": 350.1,
+        "since_label": "Discovered Jan 2 (Dec 31 close)",
+        "marks": [
+          {
+            "date": "2026-12-31",
+            "price": 350.1,
+            "src": "close"
+          }
+        ]
+      },
+      {
+        "ticker": "TMUS",
+        "name": "T-Mobile US",
+        "group": "candidate",
+        "since": "2027-01-02",
+        "since_price": 168.81,
+        "since_label": "Discovered Jan 2 (Dec 31 close)",
+        "marks": [
+          {
+            "date": "2026-12-31",
+            "price": 168.81,
+            "src": "close"
+          }
+        ]
       }
     ],
     "events": [
@@ -8949,6 +9151,27 @@
         "ticker": "FICO",
         "title": "New candidate: FICO (long-term, pre-catalyst)",
         "detail": "Fair Isaac, proposed WATCH before its fiscal Q1 report, expected Jan 27 but not confirmed by the company. Software / IT services. Decide by Jan 15. Jacob makes no call before the report."
+      },
+      {
+        "date": "2027-01-02",
+        "type": "catalyst",
+        "ticker": "AGLT",
+        "title": "Early lockup release: about 8 or 9 of 15 days counted",
+        "detail": "FourWeekMBA's count through Dec 30, citing the bylaws: eight days with an average price of $12 or more, nine if Dec 17 counts. Earliest end Jan 8 or Jan 11; otherwise about May 3. It puts the locked shares at about 206M of 242.1M. Separately, M. Klein Associates fell below 5% (to 4.90%) after distributing 700,000 shares on Dec 29, with no open-market sale reported. Disposition unchanged (MORE EVIDENCE REQUIRED)."
+      },
+      {
+        "date": "2027-01-02",
+        "type": "tracking",
+        "ticker": "UNH",
+        "title": "New candidate: UNH (tactical, pre-catalyst)",
+        "detail": "UnitedHealth, proposed WATCH before its Jan 15 results. Health care. Decide by Jan 16. Jacob makes no call before the report."
+      },
+      {
+        "date": "2027-01-02",
+        "type": "tracking",
+        "ticker": "TMUS",
+        "title": "New candidate: TMUS (long-term, pre-catalyst)",
+        "detail": "T-Mobile US, proposed WATCH before its Jan 28 results. Communications, a theme VIG had not covered. Decide by Jan 16. Jacob makes no call before the report."
       }
     ],
     "accuracy": {
@@ -9558,7 +9781,9 @@
       "LW": "Consumer staples",
       "NUE": "Industrials",
       "SNX": "AI / data-center",
-      "FICO": "Software / IT services"
+      "FICO": "Software / IT services",
+      "UNH": "Health care",
+      "TMUS": "Communications"
     },
     "under_covered": [
       "Financials",
@@ -9813,9 +10038,9 @@
         "type": "lockup",
         "title": "UNVERIFIED: earliest date the 180-day lockup could end early, if daily average prices stay at or above $12",
         "state": "DISCOVERED",
-        "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960",
+        "source": "Early-release trigger (average price of $12 or more on 15 trading days): merger proxy, SEC, Oct 13, 2026. Day count and earliest date: AI Stock Wire, Dec 2026 (six qualifying days through Dec 24; Jan 11 if Dec 17 does not count). Resale registration effective Nov 19: SEC notice, file 333-299960. Update Jan 2, 2027: FourWeekMBA count through Dec 30 (8 of 15 days, 9 if Dec 17 counts; Jan 11 or Jan 8), citing bylaws section 7.13",
         "first_seen": "2026-12-26",
-        "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
+        "watch_for": "About 160.8M shares, roughly two-thirds of the company, are registered for resale and held back mainly by this lockup. FourWeekMBA (Dec 31 count) puts all locked shares at about 206M of 242.1M. An early release would add large selling capacity days after CES. Otherwise the lockup runs to about May 3."
       },
       {
         "date": "2027-01-11",
@@ -9828,6 +10053,16 @@
         "watch_for": "2027 pipeline and Dupixent/EYLEA HD commentary; a reset of 2027 expectations would weigh on the case, which waits for a pullback to the $928-950 zone."
       },
       {
+        "date": "2027-01-15",
+        "ticker": "UNH",
+        "type": "earnings",
+        "title": "Q4 and FY 2026 results before the open; call 8:00 AM ET",
+        "state": "VERIFIED",
+        "source": "UnitedHealth Group release via Business Wire, Dec 21, 2026",
+        "first_seen": "2027-01-02",
+        "watch_for": "Q4 medical care ratio, adjusted EPS against the $2.40 consensus, and the 2027 floor of $23.50. A lower 2027 guide ends the watch."
+      },
+      {
         "date": "2027-01-19",
         "ticker": "FITB",
         "type": "earnings",
@@ -9836,6 +10071,16 @@
         "source": "Fifth Third investor relations event page (ir.53.com), read Dec 25, 2026 (page undated)",
         "first_seen": "2026-12-25",
         "watch_for": "2027 EPS guidance against the $5+ expectation, deposit costs and net interest income, and any restart of buybacks; guidance below $5 ends the watch."
+      },
+      {
+        "date": "2027-01-19",
+        "ticker": "UNH",
+        "type": "other",
+        "title": "Comments close on two Medicare Advantage proposals (audits; 2028 quality bonuses)",
+        "state": "VERIFIED",
+        "source": "Holland & Knight, Nov 2026 (2028 rule); FinChannel, Nov 19, 2026 (audit rule)",
+        "first_seen": "2027-01-02",
+        "watch_for": "Any sign that the audit method or the bonus cuts will be softened or finalized as written. The 2028 payment-rate notice is also due early in the year; VIG has not confirmed its date (last year: Jan 26)."
       },
       {
         "date": "2027-01-20",
@@ -9906,6 +10151,16 @@
         "source": "Accenture proxy statement (DEF 14A), SEC, Dec 2026",
         "first_seen": "2026-12-28",
         "watch_for": "Share plan, share-issuance authority and one shareholder proposal. Not a thesis event unless a proposal fails."
+      },
+      {
+        "date": "2027-01-28",
+        "ticker": "TMUS",
+        "type": "earnings",
+        "title": "Q4 and FY 2026 results about 4:05 PM ET; call 4:30 PM ET",
+        "state": "VERIFIED",
+        "source": "T-Mobile release, Dec 10, 2026 (investor.t-mobile.com)",
+        "first_seen": "2027-01-02",
+        "watch_for": "2027 free cash flow and account guidance, holiday-quarter churn against 1.09% in Q3, and spectrum spending. Lower 2027 free cash flow guidance ends the watch."
       },
       {
         "date": "2027-01-29",
